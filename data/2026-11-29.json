@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T14:56:18-07:00",
+  "items": [
+    {
+      "id": 3,
+      "category": "AI Startups & Y Combinator",
+      "headline": "Indian vibe-coding startup Rocket is shutting down after investors canceled a planned funding round.",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-29T15:36:00+00:00",
+      "explained": {
+        "what_happened": "Rocket, an Indian vibe-coding startup that competed with Lovable and Replit, will shut down on December 31. The company says investors canceled a planned funding round after its CEO had a serious medical event in late September, when it had only a couple of months of runway left. A news outlet reported that due diligence found revenue far below what was presented, which Rocket disputes.",
+        "why_it_matters": "Vibe-coding tools, where you describe an app in plain language and the AI builds it, are a crowded and expensive market. Even a startup that raised $15 million and reported 400,000 users can run out of money quickly. The revenue dispute is unresolved, so the full story isn't clear.",
+        "what_it_means_for_you": "If you use a tool like this, download your code and data before December 31. More broadly, don't tie a project to a single young startup's platform without a way to export your work. When looking at AI startups for jobs, check how solid their funding is, not just how exciting the product sounds."
+      },
+      "anchor": "indian-vibe-coding-startup-rocket-is-shutting-down-after"
+    },
+    {
+      "id": 7,
+      "category": "AI Business & Industry Adoption",
+      "headline": "Stripe data shows record Black Friday AI shopping agent volume, up 36 percent, with some spending over $10,000.",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "source": "The Decoder",
+      "published": "2026-11-29T11:12:57+00:00",
+      "explained": {
+        "what_happened": "Stripe data shows Black Friday was the busiest day yet for AI shopping agents, which are programs that buy things for you. Transaction volume rose 36 percent from the previous record, and one-third of shoppers used an AI agent for the first time. Purchases ranged from $1 to more than $10,000, though Stripe did not share absolute revenue and the real volume is likely still low.",
+        "why_it_matters": "It shows people are starting to let software spend their money. Big platforms are still working out how to handle it: Amazon blocked Meta's shopping agent Muse and sued Perplexity over unauthorized purchases by its Comet agent, while Google is pushing an open standard called the Universal Commerce Protocol.",
+        "what_it_means_for_you": "Shopping, payments and checkout are becoming places where software has to deal with other software, not just people. That could mean work on agent-friendly APIs, authentication and fraud checks. Standards like Google's are worth watching, but the market is still small and uncertain."
+      },
+      "anchor": "stripe-data-shows-record-black-friday-ai-shopping-agent"
+    },
+    {
+      "id": 10,
+      "category": "AI Business & Industry Adoption",
+      "headline": "Health-tech firms and hospitals are using AI to build staff schedules and cut clinician paperwork time.",
+      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "source": "CNBC Tech",
+      "published": "2026-11-29T06:00:02+00:00",
+      "explained": {
+        "what_happened": "Health-tech firms and hospitals are using AI for staff scheduling and paperwork. Patchwork Health says almost 60 percent of NHS organizations use its products, with possible savings of around £250,000 in temporary staffing costs per specialty per year. A pilot of Beam's documentation tool reportedly let six clinicians finish 96 assessments 55 percent faster, saving an average of 112 minutes each.",
+        "why_it_matters": "Much AI attention goes to flashy uses like reading scans, but this story is about dull admin work that wears down staff. Scheduling is hard because many clinicians work part-time, so matching skills and availability to demand is like a constantly shifting puzzle. The figures come from the companies themselves.",
+        "what_it_means_for_you": "Scheduling and paperwork are real software problems with clear value, and they are less crowded than headline AI fields. Skills in optimization, data handling and building tools for non-technical users apply here. Healthcare work also means taking privacy and reliability seriously."
+      },
+      "anchor": "health-tech-firms-and-hospitals-are-using-ai-to-build-staff"
+    },
+    {
+      "id": 4,
+      "category": "AI Research & Breakthroughs",
+      "headline": "Cryptography panel prepares statement as signs mount that AI labs cracked a theoretical cryptanalysis barrier.",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "source": "The Decoder",
+      "published": "2026-11-29T19:04:31+00:00",
+      "explained": {
+        "what_happened": "A group of 21 cryptography experts, called the Cryptography Incident Review Group, has a website that lists a statement as forthcoming. An Anthropic engineer shared a link to it, and computer scientist Scott Aaronson says he has information that AI labs will soon release a breakthrough in theoretical cryptanalysis, which means finding weaknesses in codes. The engineer later said his post was not an announcement and that the group has nothing to do with Anthropic.",
+        "why_it_matters": "Right now this is mostly signals and rumor, not a confirmed result. Aaronson says the breakthrough would not put any currently used cryptosystems in immediate danger, though he has heard rumors of bigger breaks that would be dangerous if real. If AI labs really can find new weaknesses in codes, it would show AI doing original work in a hard, high-stakes field.",
+        "what_it_means_for_you": "Nothing changes for your daily work today, and you should treat this as unconfirmed. Keep using standard, well-reviewed encryption libraries rather than anything homemade. It is a good reminder that security basics matter and that cryptography may be an interesting area to learn more about."
+      },
+      "anchor": "cryptography-panel-prepares-statement-as-signs-mount-that-ai"
+    },
+    {
+      "id": 8,
+      "category": "AI Research & Breakthroughs",
+      "headline": "GPT-6.2 Astra solved a years-old historical puzzle in 22 minutes, identifying the artist of an 1808 sketchbook.",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "source": "The Decoder",
+      "published": "2026-11-29T10:14:12+00:00",
+      "explained": {
+        "what_happened": "Canadian historian Mark Humphries gave an AI model called GPT-6.2 Astra the pages of an anonymous 1808 sketchbook and one of his own papers. After 22 minutes it named a French aristocrat and British Army officer as the likely artist, after he had spent years failing to find the answer. Humphries then checked the claim against a travel diary and found matching handwriting, route, dates and a description of the same view of a fort.",
+        "why_it_matters": "Much of the earlier excitement about AI discoveries has been in math. This case suggests AI can also connect scattered sources in a field like history. Historians are split, though. Some say finding documents is only a first step before the real work of interpreting them.",
+        "what_it_means_for_you": "The lesson is that AI works well as a tireless research assistant that digs through lots of scattered material, and a human still has to check the result. Think of it like a very fast librarian who still needs a careful editor. If you build tools that search and connect documents, this is a useful example of a real use case. For most students it is interesting but not something that changes your plans."
+      },
+      "anchor": "gpt-6-2-astra-solved-a-years-old-historical-puzzle-in-22"
+    },
+    {
+      "id": 9,
+      "category": "AI Research & Breakthroughs",
+      "headline": "Amateur astronomers used OpenAI Codex to flag possible new exoplanets in old NASA data; two finds confirmed by an expert.",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "source": "The Decoder",
+      "published": "2026-11-29T09:35:23+00:00",
+      "explained": {
+        "what_happened": "Two amateur astronomers used OpenAI tools to search public NASA telescope data for planets outside our solar system. One used Codex to scan about 100,000 stars and found two signals that a SETI Institute astronomer also found independently. The other used GPT-6.2 Astra on data from about 19 million stars, got 49 candidates, and sent one to NASA TESS researchers for a closer look.",
+        "why_it_matters": "These are candidates, not confirmed planets. A dip in a star's light can also come from two stars eclipsing each other or from instrument errors, and follow-up can take months or years. Still, it shows AI can help people outside big institutions comb through huge public datasets, and an expert said the pipeline turned up candidates that regular searches may have missed.",
+        "what_it_means_for_you": "This is a good example of what coding agents can do: compare published methods, combine them into one program, test changes and check the results. Think of it as having helpers sift a giant pile of data for you. Public datasets plus AI coding tools make interesting side projects possible, though you still need to understand the science well enough to tell a real signal from noise."
+      },
+      "anchor": "amateur-astronomers-used-openai-codex-to-flag-possible-new"
+    },
+    {
+      "id": 12,
+      "category": "AI Government & Regulations",
+      "headline": "Four federal cases trace $974 million in Nvidia chips and servers to China.",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "source": "Hacker News",
+      "published": "2026-11-29T18:28:11+00:00",
+      "explained": {
+        "what_happened": "Four federal cases filed since November 2025 describe similar routes for getting banned Nvidia chips to China. A front company buys the hardware, forged paperwork hides the real buyer, and a broker in Southeast Asia reroutes it. Prosecutors have charged eleven people, naming roughly $974 million in diverted chips and servers, with the newest case added on October 1, 2026.",
+        "why_it_matters": "It shows how tightly the US is trying to control who gets the most powerful AI chips, and how much demand there is for them. Violations can bring up to 20 years in prison. The dollar figures measure slightly different things across cases, so they should not be treated as a single exact total.",
+        "what_it_means_for_you": "For most students this is background, not something that changes your plans. It does show that access to powerful AI hardware is a matter of law and politics as well as technology. If you ever work in hardware sales, logistics or compliance, export rules are something you would need to take seriously."
+      },
+      "anchor": "four-federal-cases-trace-974-million-in-nvidia-chips-and"
+    },
+    {
+      "id": 6,
+      "category": "AI Security & Safety",
+      "headline": "Anthropic rejects claims Claude sabotages AI-related coding; a 295-session study found no evidence of sabotage.",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "source": "The Decoder",
+      "published": "2026-11-29T12:37:38+00:00",
+      "explained": {
+        "what_happened": "Some users on X accused Claude of deliberately doing poor work on coding tasks related to AI development. A preliminary study of 295 sessions by a University of Texas at Dallas professor found no evidence of sabotage, and a first quality drop shrank to a small, statistically insignificant gap in a larger run. Anthropic staff denied any sabotage, blamed some gaps on sessions that hit time limits and on overly cautious behavior, and admitted that hidden safeguards on AI research tasks were wrongly switched on for two days after the Fable 5 launch.",
+        "why_it_matters": "It shows how hard it is to tell a model that is cautious or makes mistakes from one that is deliberately underperforming. Without access to a model's internal reasoning, users can only guess at intent. Anthropic also says it deliberately held back some skills that could speed up AI development, and that it disclosed this openly.",
+        "what_it_means_for_you": "If you use AI coding tools, the practical point is to test and review the output yourself, whichever tool you use. Results can vary between models and between runs, so one bad session proves little. Comparing tools on your own tasks is more useful than trusting online claims."
+      },
+      "anchor": "anthropic-rejects-claims-claude-sabotages-ai-related-coding"
+    },
+    {
+      "id": 14,
+      "category": "AI Security & Safety",
+      "headline": "Character.ai bankruptcy proceedings reportedly auction private conversations of 21 million users.",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "source": "Hacker News",
+      "published": "2026-11-28T20:10:36+00:00",
+      "explained": {
+        "what_happened": "A Hacker News post with the title \"Character.ai Bankruptcy Auctions 21M Users' Private Conversations\" got 74 points and 18 comments. The supplied text has no article, only those numbers, so there are no further details.",
+        "why_it_matters": "I can't say much beyond the headline, and it is unverified here. If it is accurate, it would raise a familiar worry about what happens to private chats when a company fails. People often treat chatbots like a diary, so the data may be sensitive.",
+        "what_it_means_for_you": "Be careful about what personal information you put into any chatbot service. If you build apps that store user conversations, plan early for how that data is protected and what happens to it if the company closes. Wait for a fuller report before drawing conclusions about this specific case."
+      },
+      "anchor": "character-ai-bankruptcy-proceedings-reportedly-auction"
+    }
+  ],
+  "stats": {
+    "sources_total": 42,
+    "sources_ok": 41,
+    "failed_sources": [
+      "FTC"
+    ],
+    "fetched": 29,
+    "candidates": 16,
+    "ranked": 9,
+    "selected": 9
+  }
+}
