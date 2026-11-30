@@ -2,7 +2,8 @@ name: Daily AI briefing
 
 on:
   schedule:
-    - cron: '45 14 * * *'   # 07:45 America/Phoenix (no DST); scheduler lag lands it near 08:00
+    - cron: '0 13 * * *'   # 06:00 America/Phoenix (no DST)
+    - cron: '0 16 * * *'   # 09:00 Phoenix safety net: no-op if the 06:00 run already posted; lands before 10:00
   workflow_dispatch:
     inputs:
       force:

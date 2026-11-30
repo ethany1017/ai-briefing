@@ -1,6 +1,6 @@
 # ai-briefing
 
-A small daily AI news briefing. Every morning around 8:00 Phoenix time a GitHub Action
+A small daily AI news briefing. Every morning at 6:00 Phoenix time (posted by 10:00) a GitHub Action
 fetches AI news from known feeds, has Claude pick and categorize the most important
 stories (up to 5 per category, never padded, so at most 60), publishes a plain-English
 "Explained" page on GitHub Pages, and posts one-line bullets to Slack.
@@ -64,8 +64,11 @@ footer: at most 14 blocks); it only splits past Slack's 50-block limit.
 
 ### Daily schedule (`.github/workflows/daily.yml`)
 
-Cron `45 14 * * *` UTC (07:45 Phoenix, so GitHub's usual scheduler lag lands near 08:00),
-plus a "Run now" `workflow_dispatch` button with `force`, `dry_run` and `ignore_seen`.
+Cron `0 13 * * *` UTC (06:00 Phoenix, no DST) does the morning run. A second cron
+`0 16 * * *` (09:00 Phoenix) is a safety net so the post lands by 10:00 even if the first
+run was late, skipped or failed: it exits as a no-op when the day is already posted, or
+posts the already-built briefing. Plus a "Run now" `workflow_dispatch` button with `force`,
+`dry_run` and `ignore_seen`.
 
 1. Install Python 3.12 deps and `@anthropic-ai/claude-code`.
 2. `python -m briefing run` (`--force` / `--no-seen` from the inputs).
@@ -192,8 +195,8 @@ deploy can take longer.
 
 **Cron didn't fire, or fired late.** GitHub's scheduled runs are best-effort and are
 often 5–30 min late at busy times. They're also disabled after 60 days without repo
-activity (the daily commits normally prevent that). Use "Run now"; re-runs never
-double-post.
+activity (the daily commits normally prevent that). The 09:00 Phoenix safety-net cron
+retries automatically; otherwise use "Run now". Re-runs never double-post.
 
 **Bad JSON from Claude.** Each call gets one retry with the parse error appended. A
 second failure ends the run with `rank: Claude returned invalid JSON twice (...)` (or
