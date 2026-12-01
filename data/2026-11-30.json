@@ -1,0 +1,283 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:38:15-07:00",
+  "items": [
+    {
+      "id": 24,
+      "category": "AI Agents & Automation",
+      "headline": "Amazon launches AI-native Docs, Sheets and Slides with built-in Quick agents to rival Microsoft and Google.",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T13:47:50+00:00",
+      "explained": {
+        "what_happened": "AWS announced Quick Docs, Quick Sheets and Quick Slides, AI-native alternatives to word processors, spreadsheets and presentation tools. Built-in Quick agents can update content, leave comments and make tracked changes, and they have their own cursor so you can see where they work. Quick Docs enters preview in December, with Sheets and Slides in January 2027. Pricing starts at $20 per user per month.",
+        "why_it_matters": "More companies are trying to challenge Microsoft and Google in office software by making AI agents act like coworkers inside documents. Amazon's earlier try, WorkDocs, struggled and was shut down, so success is not certain.",
+        "what_it_means_for_you": "This is mostly a business tool story, so it matters little for your studies. It does show a trend: software where humans and AI agents edit the same files. Building tools like that could be a useful area to know."
+      },
+      "anchor": "amazon-launches-ai-native-docs-sheets-and-slides-with-built"
+    },
+    {
+      "id": 29,
+      "category": "AI Coding & Developer Tools",
+      "headline": "SpaceXSI folds Cursor into the new Grok Build brand with a rewritten Agents Window and computer use.",
+      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+      "source": "The Decoder",
+      "published": "2026-11-30T20:00:35+00:00",
+      "explained": {
+        "what_happened": "SpaceXSI is merging Cursor with its own AI coding products under the name Grok Build. Cursor becomes the Grok Build desktop app, and the existing terminal tool becomes its companion. The Agents Window was rebuilt and new features include multiplayer projects, hosted apps and computer use. Teams using Cursor in Slack or GitHub should switch to Build starting December 7.",
+        "why_it_matters": "AI coding tools are a crowded and fast-moving market, and big players are consolidating. The terminal app also supports models from Anthropic and Google, so tools are mixing models from different companies.",
+        "what_it_means_for_you": "If you use Cursor, expect branding and workflow changes, and check the December 7 switch if your team uses it in Slack or GitHub. The lesson is not to depend too much on one tool. Learn the core ideas of working with coding agents, since they carry across products."
+      },
+      "anchor": "spacexsi-folds-cursor-into-the-new-grok-build-brand-with-a"
+    },
+    {
+      "id": 27,
+      "category": "AI Startups & Y Combinator",
+      "headline": "Zurich startup Enact Intelligence closes a $30 million pre-seed to give robots a sense of touch.",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source": "MIT Technology Review",
+      "published": "2026-11-30T13:00:00+00:00",
+      "explained": {
+        "what_happened": "A Zurich startup called Enact Intelligence closed a $30 million pre-seed round. Backers include Yann LeCun, Arthur Mensch and Thomas Wolf. Its bet is giving robots a sense of touch. The text is a sponsored piece about the Greater Zurich region, which it says links university labs, precision engineering and testing in one area.",
+        "why_it_matters": "Seeing an object is one thing. Handling it well is another. A robot can spot a glass quickly, but gripping it firmly without breaking it is the hard part of physical AI. The piece says Zurich is trying to solve this by keeping research, building and testing close together.",
+        "what_it_means_for_you": "Robotics is a field where software meets hardware, and it is growing in places like Zurich. Skills in machine learning, simulation and embedded systems could help if you like that mix. Keep in mind this is sponsored content promoting the region, so treat the big claims with some caution."
+      },
+      "anchor": "zurich-startup-enact-intelligence-closes-a-30-million-pre"
+    },
+    {
+      "id": 21,
+      "category": "AI Business & Industry Adoption",
+      "headline": "Apple strikes deals with news publishers to make Siri's AI more useful.",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T15:05:53+00:00",
+      "explained": {
+        "what_happened": "Apple announced deals with many news publishers so its Siri AI can give more up-to-date answers. Terms were not disclosed, though one report says publishers are paid from a revenue pool. The list includes the Associated Press, BBC, CNN, The Guardian and local papers, and more will be added.",
+        "why_it_matters": "Other AI companies face lawsuits from news publishers over use of their content. Apple is taking a more cooperative route by striking deals. Many other tech companies also have publisher agreements, so paying for news seems to be becoming normal. Apple also hopes this helps Siri's reputation after years of lagging behind chatbots.",
+        "what_it_means_for_you": "This barely changes your day-to-day work. It does show that where an AI gets its data, and whether it has permission, is now a real business and legal issue. If you build AI products, thinking about data licensing early is a smart habit."
+      },
+      "anchor": "apple-strikes-deals-with-news-publishers-to-make-siri-s-ai"
+    },
+    {
+      "id": 36,
+      "category": "AI Business & Industry Adoption",
+      "headline": "Valve cancels February's Steam Next Fest as its review process is swamped by AI-generated games.",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "source": "Ars Technica AI",
+      "published": "2026-11-30T22:19:21+00:00",
+      "explained": {
+        "what_happened": "Valve canceled the Steam Next Fest demo event planned for February 2027. It says a big rise in games shipping on Steam is slowing its review process. Reviews meant to take 3-5 business days are sometimes taking weeks. Valve plans to improve the submission process and hire more staff.",
+        "why_it_matters": "Valve does not mention AI directly, but the article points to it as the likely cause. One Reddit analysis found just over 40 percent of 2026 Steam games disclosed AI content. SteamDB shows releases jumped from about 2,000 in October 2025 to 3,765 in October 2026. Easier creation can flood the gatekeepers who check the work.",
+        "what_it_means_for_you": "If you want to ship a game or app, AI tools make building easier but make standing out harder. Everyone can now make something, so quality, polish and finding an audience matter more. Expect slower review times if you publish on busy platforms."
+      },
+      "anchor": "valve-cancels-february-s-steam-next-fest-as-its-review"
+    },
+    {
+      "id": 16,
+      "category": "AI Research & Breakthroughs",
+      "headline": "Google and Molecule.one use AI to discover a commercially relevant chemical reaction via automated labs.",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T17:00:00+00:00",
+      "explained": {
+        "what_happened": "Google and Molecule.one paired an AI model with an automated lab. In one month, the AI team helped pick a promising area of chemistry, planned experiments, ran them with lab equipment and analyzed the results. Humans were still needed, but the AI cut out a significant part of their work.",
+        "why_it_matters": "Science has long worked by people forming ideas and testing them. If AI can do more of that loop, finding new materials or drugs could get faster. Earlier robot labs needed scientists to supply the first idea, so this is a step toward more independence. It is not fully autonomous yet.",
+        "what_it_means_for_you": "For most software engineers this is a distant story. It does show that AI tools tied to real equipment need people who can build the software connecting them. If you are curious about science, mixing coding with chemistry or biology could be a niche worth watching."
+      },
+      "anchor": "google-and-molecule-one-use-ai-to-discover-a-commercially"
+    },
+    {
+      "id": 25,
+      "category": "AI Research & Breakthroughs",
+      "headline": "AI has helped crack a top open problem in math, according to Fields medalist Timothy Gowers.",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "MIT Technology Review",
+      "published": "2026-11-30T18:19:07+00:00",
+      "explained": {
+        "what_happened": "Fields medalist Timothy Gowers called it an amazing moment that a mathematician at Anthropic, Levent Alpöge, used Claude to help crack the Riemann hypothesis, a famous unsolved math problem. Gowers said the line of ever-harder math problems may have reached its end. The article also covers hopes that AI labs will now go after disease, and warnings that this will be much slower.",
+        "why_it_matters": "Math answers can be checked quickly by a computer. Medicine cannot, because testing a drug in human bodies takes years. Yann LeCun is quoted saying that fast progress in areas with automated checking does not carry over to real-world experiments. So hype about curing diseases soon deserves skepticism.",
+        "what_it_means_for_you": "The lesson is that AI improves fastest where results can be checked automatically, such as code with tests. That is useful to know when deciding where AI tools will help you most. Learning to verify and test work carefully is a skill that stays valuable."
+      },
+      "anchor": "ai-has-helped-crack-a-top-open-problem-in-math-according-to"
+    },
+    {
+      "id": 35,
+      "category": "AI Hardware & Infrastructure",
+      "headline": "Amazon plans to sell Trainium AI chips directly to outside data centers starting in late 2027.",
+      "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+      "source": "The Decoder",
+      "published": "2026-11-30T13:56:35+00:00",
+      "explained": {
+        "what_happened": "Amazon plans to sell its Trainium AI chips directly to outside data centers, with first shipments expected in late 2027. Until now it only rented them through AWS. To compete with Nvidia's CUDA software platform, Amazon used AI coding agents to build two new tools, including one that automatically translates PyTorch code for Trainium. It is also acquiring the technology and team of startup Decart AI for $7.5 billion.",
+        "why_it_matters": "Nvidia dominates AI chips partly because of its software platform, so rivals need good software as well as good hardware. Amazon says supply capacity at its manufacturer, TSMC, is still a major hurdle. More chip competition could eventually change prices and choices.",
+        "what_it_means_for_you": "Most engineers will keep writing normal PyTorch code, and tools like this aim to make switching chips easier. Understanding how code maps to hardware is a niche but valuable skill. Cloud and AI infrastructure roles may grow as chips diversify."
+      },
+      "anchor": "amazon-plans-to-sell-trainium-ai-chips-directly-to-outside"
+    },
+    {
+      "id": 20,
+      "category": "AI Hardware & Infrastructure",
+      "headline": "Gigabyte says Nvidia servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T15:45:19+00:00",
+      "explained": {
+        "what_happened": "Gigabyte, a Taiwanese server maker, said shipping records show AI servers with advanced Nvidia equipment, reportedly found in Shanghai, were first delivered to a Malaysian buyer in late 2025. It has not named the customer and says it does not know how the equipment reached China. It says it had export permits and considers itself a victim, and will halt supplies if a contract violation is confirmed. Nvidia has put server deliveries to Malaysia, Singapore, Thailand and Indonesia on hold.",
+        "why_it_matters": "It shows how hard it is to track advanced chips once they leave the factory. Chips can pass through several companies and countries. This is the kind of case that drives tighter rules and more monitoring.",
+        "what_it_means_for_you": "This has little direct effect on your studies or job search. It is useful background on why AI hardware supply can be disrupted by politics. It may also explain delays or price changes in cloud GPU access."
+      },
+      "anchor": "gigabyte-says-nvidia-servers-reportedly-found-in-china-were"
+    },
+    {
+      "id": 23,
+      "category": "AI Finance & Investments",
+      "headline": "Eight-month-old CPU startup Nuvacore raises a $200 million Series A led by Coatue at a $2.2B valuation.",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T14:11:43+00:00",
+      "explained": {
+        "what_happened": "Nuvacore, founded eight months ago by former Apple engineers, raised more than $200 million in a Series A led by Coatue, at a valuation above $2.2 billion. The founders previously sold Nuvia to Qualcomm for $1.4 billion in 2021. The company plans to build an energy-efficient CPU and is very early in chip design. It has about 140 employees across four offices.",
+        "why_it_matters": "Most AI chip attention has gone to GPUs. The founders bet that AI agents, which search the web and run code, will increase demand for general-purpose CPUs. Building a new chip is very hard, and the company has no product yet.",
+        "what_it_means_for_you": "You will not feel this soon. It does suggest that chip design and low-level performance work still attract big money. If you enjoy computer architecture or systems programming, those skills have real demand."
+      },
+      "anchor": "eight-month-old-cpu-startup-nuvacore-raises-a-200-million"
+    },
+    {
+      "id": 32,
+      "category": "AI Government & Regulations",
+      "headline": "Anthropic delays its next model's pretraining at least six weeks as Amodei urges binding AI legislation.",
+      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+      "source": "The Decoder",
+      "published": "2026-11-30T14:55:18+00:00",
+      "explained": {
+        "what_happened": "Anthropic is delaying the start of pretraining for its next generation of models by at least six weeks, from November to January. It is moving more than 100 staff into safety work and has built isolated compute clusters to make model weights harder to steal. CEO Dario Amodei also proposed five principles for binding AI legislation, and the company is testing a 14-day wait before a new frontier model can be used to research its own successors.",
+        "why_it_matters": "Leading AI labs are rarely more than a few months apart, so a six-week delay is a real cost. Amodei says the pause is a precaution, not a reaction to an incident. Most of the measures are experiments for now, but a top lab publicly asking for laws that could block releases is a notable step.",
+        "what_it_means_for_you": "Day to day, this changes little for you. It does hint that safety, security and evaluation work is becoming a bigger part of AI jobs, and Anthropic itself moved many technical staff into it. If you like security or reliability work, that area is worth learning about."
+      },
+      "anchor": "anthropic-delays-its-next-model-s-pretraining-at-least-six"
+    },
+    {
+      "id": 30,
+      "category": "AI Government & Regulations",
+      "headline": "OpenAI proposes shared superintelligence standards including adjustable capability caps and proof of safety.",
+      "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+      "source": "The Decoder",
+      "published": "2026-11-30T19:38:08+00:00",
+      "explained": {
+        "what_happened": "OpenAI published a blog post, signed by Sam Altman, Greg Brockman and the company, calling for shared standards on building superintelligence. It has two core ideas: adjustable limits on how far AI can surpass human intelligence, and a requirement to prove adequate safeguards before passing certain capability thresholds. OpenAI says it paused training on its most capable models in September to focus on safety. The post came hours after Anthropic's CEO announced a delay of his own.",
+        "why_it_matters": "Two of the biggest labs are now talking publicly about slowing down or setting rules. OpenAI argues shared standards would stop careful companies from falling behind rivals. It is a proposal, not a rule, and the text gives few details on how it would work.",
+        "what_it_means_for_you": "This is mostly policy talk and will not change your daily work soon. It is a sign that rules and safety checks may shape how AI products get built. Knowing the basics of how AI is tested and governed could be a useful extra skill."
+      },
+      "anchor": "openai-proposes-shared-superintelligence-standards-including"
+    },
+    {
+      "id": 44,
+      "category": "AI Government & Regulations",
+      "headline": "Nvidia tightens AI chip export safeguards as Jensen Huang heads to Congress over China diversion concerns.",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+      "source": "CNBC Tech",
+      "published": "2026-11-30T16:01:13+00:00",
+      "explained": {
+        "what_happened": "Nvidia expanded its export control and national security programs to curb possible smuggling and diversion of its chips. Non-U.S. neocloud providers, which rent out AI computing power, will have to use a tool called Fleet Intelligence to help track and verify a chip's identity. Nvidia is also adding a chief compliance officer, a chief security officer and a vice president of global intelligence and national security. CEO Jensen Huang is heading to Washington to appear before House and Senate committees.",
+        "why_it_matters": "Advanced AI chips are tightly controlled, and there is growing scrutiny over whether some reach China through overseas data centers. Nvidia is trying to show Congress it can police where its chips end up. How well that works could shape future rules.",
+        "what_it_means_for_you": "This barely affects your day-to-day work. It does show that the supply of AI hardware is tied to politics, which can affect cloud prices and availability. Compliance and security roles in tech are also growing, if that interests you."
+      },
+      "anchor": "nvidia-tightens-ai-chip-export-safeguards-as-jensen-huang"
+    },
+    {
+      "id": 37,
+      "category": "AI Government & Regulations",
+      "headline": "China's new export rules may block US access to robotics hardware that companies like Tesla rely on.",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "source": "Ars Technica AI",
+      "published": "2026-11-30T22:07:30+00:00",
+      "explained": {
+        "what_happened": "China announced new export controls on certain robots and robotics hardware and software, taking effect on December 29, 2026. They cover some legged and wheeled robots, parts such as integrated joints for robot arms and legs, and software for things like simulation, AI training and navigation. Chinese companies will need a government license to export them.",
+        "why_it_matters": "US companies such as Tesla rely heavily on Chinese-made robotics parts, including for its Optimus humanoid robot. Limits on parts and software could make building robots harder and slower for foreign firms. It also shows that trade fights are moving beyond chips into robotics.",
+        "what_it_means_for_you": "If you are interested in robotics, expect supply chain and policy issues to affect which companies can build what. For most software engineers this is a distant story. It may matter if you work near hardware or robotics startups."
+      },
+      "anchor": "china-s-new-export-rules-may-block-us-access-to-robotics"
+    },
+    {
+      "id": 17,
+      "category": "AI Government & Regulations",
+      "headline": "Google reverses a controversial AI training policy after criticism from consumer advocates.",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T16:44:41+00:00",
+      "explained": {
+        "what_happened": "Google is reversing a policy that let it train AI models on users' search history unless they turned off search history entirely. It will now let users opt out of AI training without giving up their search history. The new setting will roll out globally over the coming months. Google did not say why it changed course, but advocacy groups had criticized the policy and a law firm had opened an investigation.",
+        "why_it_matters": "AI companies want lots of user data, and people want control over it. This shows public and legal pressure can push companies to offer clearer choices. The change is a separate switch instead of an all-or-nothing choice.",
+        "what_it_means_for_you": "As a builder, it is a reminder to design privacy controls that are separate and easy to understand. For your own accounts, check the new setting when it arrives. Knowing basic data privacy rules is a useful skill for any developer."
+      },
+      "anchor": "google-reverses-a-controversial-ai-training-policy-after"
+    },
+    {
+      "id": 12,
+      "category": "AI Open Source",
+      "headline": "Mistral releases Clipstral, a 1.2B open-weight multimodal embedding model for images, video and text.",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source": "Mistral",
+      "published": "2026-11-30T12:00:18+00:00",
+      "explained": {
+        "what_happened": "Mistral released Mistral Multimodal Embed, nicknamed Clipstral. It is an open-weight model with 1.2 billion parameters. It turns images, videos and text in many languages into one shared kind of numeric fingerprint, called an embedding. The weights and code are on Hugging Face under the Apache 2.0 licence.",
+        "why_it_matters": "With a shared fingerprint space, you can search a pile of images and videos using a sentence, or another image. Mistral says it beats other open models of up to 4 billion parameters on image and video search and classification. Its text side has no fixed length limit and handles many languages. It is small, so more teams can run it.",
+        "what_it_means_for_you": "Think of it as a library where every photo and clip is filed by meaning, not by file name. You could use it in a side project, such as searching your own photos or videos by description. Since it is open and freely licensed, it is a low-cost way to practice building search features."
+      },
+      "anchor": "mistral-releases-clipstral-a-1-2b-open-weight-multimodal"
+    },
+    {
+      "id": 7,
+      "category": "AI Open Source",
+      "headline": "Olmicro introduces small, efficient hybrid models built in the open.",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face",
+      "published": "2026-11-30T16:17:39+00:00",
+      "explained": {
+        "what_happened": "The Olmicro project released five fully open base language models, ranging from 275 million to 2.7 billion parameters. They mix two kinds of layers and support up to 64K tokens of context. Along with the models, the team released training data, code, evaluation results and 1,707 intermediate checkpoints.",
+        "why_it_matters": "Researchers want small open models they can study on modest hardware. Sharing the whole training process, not just the final models, lets others see how models learn. The largest model is said to roughly match a similar-size model while training on fewer tokens. The smallest takes about a day on a single eight-GPU machine.",
+        "what_it_means_for_you": "This is a good learning resource. You can study how a language model is built and trained without needing a giant budget. If you want to understand AI beyond calling an API, small open models like these are a practical place to start."
+      },
+      "anchor": "olmicro-introduces-small-efficient-hybrid-models-built-in"
+    },
+    {
+      "id": 31,
+      "category": "AI Security & Safety",
+      "headline": "Claude reportedly found a potential flaw in lattice-based post-quantum encryption including ML-KEM, Falcon and ML-DSA.",
+      "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+      "source": "The Decoder",
+      "published": "2026-11-30T19:10:31+00:00",
+      "explained": {
+        "what_happened": "Reports say Anthropic plans to publish a result, apparently found by prompting Claude, about a possible weakness in lattice-based encryption methods such as ML-KEM, Falcon and ML-DSA. These are designed to eventually replace RSA and resist quantum computers. Researchers who have seen or discussed it say it does not affect RSA or major cryptocurrencies, and that widely used encryption remains safe for now. The details come from posts on X and a blog, and the paper itself has not been published yet.",
+        "why_it_matters": "If an AI helped find a real flaw in encryption, that would show AI can contribute to hard research in security. For now it matters for long-term planning, not for today's networks. Since the paper is not out, the full picture is unclear.",
+        "what_it_means_for_you": "Do not worry about your current projects. Keep using standard, well-reviewed cryptography libraries and never invent your own. If you like math and security, this shows AI tools are becoming part of research in that field."
+      },
+      "anchor": "claude-reportedly-found-a-potential-flaw-in-lattice-based"
+    },
+    {
+      "id": 11,
+      "category": "AI Security & Safety",
+      "headline": "Microsoft Research finds AI models that appear to have unlearned information can still be made to reveal it.",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "source": "Microsoft Research",
+      "published": "2026-11-30T17:00:54+00:00",
+      "explained": {
+        "what_happened": "Microsoft Research and the University of Massachusetts Amherst tested six methods for making AI models forget specific information. Models that looked good on standard forgetting tests still revealed the supposedly forgotten facts in 72.8% to 84.3% of adversarial attempts. A model that never tried to forget leaked 87.5% of the time. Tricks like claiming authority or slipping in system-style instructions worked best, while asking in seven other languages leaked far less, about 3%.",
+        "why_it_matters": "Removing sensitive or harmful data from a trained model is hard, and normal tests can give a false sense of safety. It is like a student who dodges plain questions but spills the answer when asked a sneaky way. This matters for privacy and legal requirements about deleting data.",
+        "what_it_means_for_you": "If you build with AI, do not assume a model has forgotten something just because it passes simple checks. Testing with tricky, adversarial prompts is a practical skill. Do not put sensitive data into a model's training in the first place."
+      },
+      "anchor": "microsoft-research-finds-ai-models-that-appear-to-have"
+    }
+  ],
+  "stats": {
+    "sources_total": 42,
+    "sources_ok": 41,
+    "failed_sources": [
+      "FTC"
+    ],
+    "fetched": 128,
+    "candidates": 124,
+    "ranked": 19,
+    "selected": 19
+  }
+}
