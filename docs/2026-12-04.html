@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AI Briefing · Friday, December 4, 2026</title>
+<style>
+:root { --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6b6b70; --accent:#2457d6; --card:#ffffff; --line:#e6e6e3; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121214; --fg:#ececee; --muted:#9a9aa2; --accent:#8fb0ff; --card:#1b1b1f; --line:#2c2c31; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--fg);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 8px 0 4px; }
+h2.cat { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 40px 0 8px; }
+.sub { color: var(--muted); margin: 0 0 24px; }
+nav.top { font-size: .95rem; }
+ul.toc { padding-left: 1.1em; margin: 6px 0 0; }
+ul.toc li { margin: 4px 0; }
+section.story { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 20px; margin: 12px 0; scroll-margin-top: 16px; }
+section.story:target { outline: 2px solid var(--accent); }
+section.story h3 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 4px; }
+.meta { color: var(--muted); font-size: .9rem; margin-bottom: 12px; }
+h4 { font-size: .95rem; margin: 14px 0 2px; }
+p { margin: 0 0 6px; }
+ul.days { padding-left: 1.2em; }
+ul.days li { margin: 6px 0; }
+footer { color: var(--muted); font-size: .85rem; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="index.html">&larr; All briefings</a></nav>
+<h1>AI Briefing</h1>
+<p class="sub">Friday, December 4, 2026 · 33 stories, explained in plain English</p>
+<ul class="toc">
+  <li><a href="#alibaba-releases-open-qwen4-35b-a3b-which-runs-tasks-for-0">Alibaba releases open Qwen4-35B-A3B, which runs tasks for $0.55, about 6x cheaper than Qwen3.8-27B.</a></li>
+  <li><a href="#black-forest-labs-launches-flux-3-1-image-generating-1">Black Forest Labs launches FLUX 3.1 Image, generating 1-megapixel edits in three seconds from $0.015.</a></li>
+  <li><a href="#google-introduces-medgemma-2-its-most-capable-open-model-for">Google introduces MedGemma 2, its most capable open model for health AI developers.</a></li>
+  <li><a href="#google-adds-mid-conversation-instruction-and-tool-changes-to">Google adds mid-conversation instruction and tool changes to the Gemini API in preview.</a></li>
+  <li><a href="#langchain-adds-goals-to-langsmith-engine-so-users-can-set">LangChain adds Goals to LangSmith Engine so users can set agent improvement objectives in natural language.</a></li>
+  <li><a href="#ai-shopping-agents-surged-in-popularity-but-made-up-only-a">AI shopping agents surged in popularity but made up only a sliver of Black Friday sales.</a></li>
+  <li><a href="#vibe-coding-startups-emergent-and-replit-are-integrating">Vibe-coding startups Emergent and Replit are integrating Google Ads into their platforms to help users find customers.</a></li>
+  <li><a href="#robot-soldier-startup-foundation-is-reportedly-imploding">Robot-soldier startup Foundation is reportedly imploding after a co-founder firing, missed payrolls and a fraud lawsuit.</a></li>
+  <li><a href="#aikido-quadruples-its-valuation-to-4b-after-revenue-grew-400">Aikido quadruples its valuation to $4B after revenue grew 400% in 10 months to about $100 million.</a></li>
+  <li><a href="#openai-is-reportedly-nearly-20-percent-short-of-its-internal">OpenAI is reportedly nearly 20 percent short of its internal revenue forecast, with annualized revenue stalled at $50 billion.</a></li>
+  <li><a href="#amazon-tightens-safety-rules-for-chatbot-powered-toys">Amazon tightens safety rules for chatbot-powered toys, requiring pre-approval and content filtering before sale.</a></li>
+  <li><a href="#goldman-sachs-reports-seeing-the-first-signs-of-ai-taking">Goldman Sachs reports seeing the first signs of AI taking American jobs.</a></li>
+  <li><a href="#openai-explains-how-it-measures-alignment-through-static">OpenAI explains how it measures alignment through static evals, monitoring and adversarial auditing, and their limits.</a></li>
+  <li><a href="#google-research-presents-commitment-tuning-a-way-to-train">Google Research presents commitment tuning, a way to train reasoning models without annotated rationales.</a></li>
+  <li><a href="#gpu-rental-prices-are-holding-steady-as-the-compute-market">GPU rental prices are holding steady as the compute market assesses the state of Nvidia.</a></li>
+  <li><a href="#families-sue-microsoft-over-constant-noise-and-high-pitched">Families sue Microsoft over constant noise and high-pitched squealing from a linked New Jersey data center.</a></li>
+  <li><a href="#anthropic-shares-rose-8-to-close-above-the-111-50-debut">Anthropic shares rose 8% to close above the $111.50 debut price after the largest IPO on record.</a></li>
+  <li><a href="#neocloud-and-chip-stocks-fell-after-the-wsj-reported-openai">Neocloud and chip stocks fell after the WSJ reported OpenAI is missing fourth-quarter revenue targets.</a></li>
+  <li><a href="#bitcoin-fell-below-50-000-for-the-first-time-in-two-years-on">Bitcoin fell below $50,000 for the first time in two years on fears AI will crack its encryption.</a></li>
+  <li><a href="#anthropic-will-join-the-nasdaq-100-in-december-under-fast">Anthropic will join the Nasdaq-100 in December under fast-entry rules for newly listed companies.</a></li>
+  <li><a href="#cognition-maker-of-devin-reaches-a-78b-valuation-and">Cognition, maker of Devin, reaches a $78B valuation and inference provider Baseten reaches $30B.</a></li>
+  <li><a href="#nvidia-ceo-jensen-huang-tells-a-senate-hearing-the-company">Nvidia CEO Jensen Huang tells a Senate hearing the company can&#39;t reliably track chips once customers resell them.</a></li>
+  <li><a href="#sen-warren-says-huang-lied-to-congress-and-she-will-discuss">Sen. Warren says Huang lied to Congress and she will discuss referring him to the Justice Department.</a></li>
+  <li><a href="#the-eu-and-eight-companies-including-asml-sap-siemens-and">The EU and eight companies including ASML, SAP, Siemens and Mistral announce eight chip and industrial AI projects.</a></li>
+  <li><a href="#meta-will-block-unlabeled-photorealistic-ai-content-on">Meta will block unlabeled photorealistic AI content on Instagram from recommendations and expand labeling to AI images.</a></li>
+  <li><a href="#alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-liked">Alibaba&#39;s Qwen3.8-27B becomes Hugging Face&#39;s most-liked model as three of the top five come from China.</a></li>
+  <li><a href="#minimax-releases-minimax-m4-an-open-weight-natively">MiniMax releases MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model.</a></li>
+  <li><a href="#amazon-debuts-open-weight-ai-models-and-nvidia-updates">Amazon debuts open-weight AI models and Nvidia updates Nemotron as US firms court developers against Chinese rivals.</a></li>
+  <li><a href="#molmo-3-adds-3d-understanding-and-grounding-to-an-open">Molmo 3 adds 3D understanding and grounding to an open vision-language model.</a></li>
+  <li><a href="#unpublished-openai-and-anthropic-research-reportedly">Unpublished OpenAI and Anthropic research reportedly prompted US agencies&#39; warnings to move to post-quantum cryptography.</a></li>
+  <li><a href="#apollo-research-says-openai-is-restricting-independent">Apollo Research says OpenAI is restricting independent evaluators hosted in its lab pilot.</a></li>
+  <li><a href="#chrome-will-distrust-ecdsa-p-256-certificate-chains-from">Chrome will distrust ECDSA P-256 certificate chains from March 15, 2027 to speed the post-quantum shift.</a></li>
+  <li><a href="#ai-assisted-attacks-are-overwhelming-cybersecurity-teams-as">AI-assisted attacks are overwhelming cybersecurity teams as post-quantum migration gains urgency.</a></li>
+</ul>
+<h2 class="cat">AI Models &amp; Releases</h2>
+<section class="story" id="alibaba-releases-open-qwen4-35b-a3b-which-runs-tasks-for-0">
+  <h3>Alibaba releases open Qwen4-35B-A3B, which runs tasks for $0.55, about 6x cheaper than Qwen3.8-27B.</h3>
+  <div class="meta"><a href="https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/" rel="noopener">The Decoder</a> · <a href="#alibaba-releases-open-qwen4-35b-a3b-which-runs-tasks-for-0">link</a></div>
+  <h4>What happened</h4>
+  <p>Alibaba&#39;s Qwen team released Qwen4-35B-A3B, an open model built for longer agent tasks. It has 35 billion parameters in total but uses only 3 billion at a time, and it can take inputs of up to 1 million tokens. According to Artificial Analysis, it scores 25 on its Intelligence Index, ahead of similar-sized models that score 20, and it costs $0.55 per task versus $3.53 for Qwen3.8-27B.</p>
+  <h4>Why it matters</h4>
+  <p>Think of a big team where only the few people needed for a job show up to work. That keeps the cost low while the quality stays high. The model is released under the Apache 2.0 license, which allows broad use, so strong and cheap open models keep getting more competitive.</p>
+  <h4>What it means for you</h4>
+  <p>You can run this model on your own machine with tools like Ollama, vLLM or SGLang, so it is a cheap way to practice building agents. Learning to compare cost per task, not just quality, is a useful habit. Treat the benchmark numbers as one source&#39;s view until you test it on your own work.</p>
+</section>
+<section class="story" id="black-forest-labs-launches-flux-3-1-image-generating-1">
+  <h3>Black Forest Labs launches FLUX 3.1 Image, generating 1-megapixel edits in three seconds from $0.015.</h3>
+  <div class="meta"><a href="https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/" rel="noopener">The Decoder</a> · <a href="#black-forest-labs-launches-flux-3-1-image-generating-1">link</a></div>
+  <h4>What happened</h4>
+  <p>Black Forest Labs launched FLUX 3.1 Image. The company says it can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Fast mode costs 1.5 cents per image and quality mode costs 3 cents, and it supports masks, exact color codes and bounding boxes.</p>
+  <h4>Why it matters</h4>
+  <p>Image tools are moving from making a pretty picture to giving precise control, like editing only one area or keeping a product looking the same across images. The company is aiming at advertisers who need that consistency. The benchmark claims come from the company, so they are worth checking independently.</p>
+  <h4>What it means for you</h4>
+  <p>Prices this low make it easy to add image generation or editing to a side project through the API. Knowing how to call these APIs and handle masks and reference images is a practical skill. Unless you work on creative or marketing tools, this is a small story for you.</p>
+</section>
+<section class="story" id="google-introduces-medgemma-2-its-most-capable-open-model-for">
+  <h3>Google introduces MedGemma 2, its most capable open model for health AI developers.</h3>
+  <div class="meta"><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/" rel="noopener">Google Research</a> · <a href="#google-introduces-medgemma-2-its-most-capable-open-model-for">link</a></div>
+  <h4>What happened</h4>
+  <p>Google released MedGemma 2, an open model for health AI developers, built on Gemma 4. It adds native tool calling, so the model can decide when it needs more information and call the right tool, such as querying patient records. It also adds grounding, which means answering from supplied sources and citing passages. It comes in two sizes, one for servers and one for edge devices. Google reports gains over Gemma 4 on several medical benchmarks.</p>
+  <h4>Why it matters</h4>
+  <p>Medical work needs more than answering questions. A useful system has to look things up, calculate and show its sources, like a careful assistant who cites the page. Google says the first MedGemma was downloaded over 10 million times, which shows many developers want open models in healthcare.</p>
+  <h4>What it means for you</h4>
+  <p>If you are interested in health tech, an open model you can adapt is a good way to build a portfolio project. The tool calling and citation patterns also apply to many other fields. Healthcare has strict clinical and regulatory duties, so a model alone is not a finished product.</p>
+</section>
+<section class="story" id="google-adds-mid-conversation-instruction-and-tool-changes-to">
+  <h3>Google adds mid-conversation instruction and tool changes to the Gemini API in preview.</h3>
+  <div class="meta"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" rel="noopener">Google AI</a> · <a href="#google-adds-mid-conversation-instruction-and-tool-changes-to">link</a></div>
+  <h4>What happened</h4>
+  <p>Google added mid-conversation instruction and tool changes to the Gemini API, in preview, through the Interactions API. Developers can now send a system_input step at any turn to change the rules or tools. The model treats it with the same authority as the top-level system instruction, and earlier turns stay cached.</p>
+  <h4>Why it matters</h4>
+  <p>Before this, changing the rules mid-session meant either a weaker instruction placed in a user message or rewriting the system instruction, which made the model reprocess the whole history. That added cost and delay. Now long-running agents can adapt when rules or permissions change, and the steps stay in order for debugging.</p>
+  <h4>What it means for you</h4>
+  <p>If you build agents, this is a concrete pattern: update rules mid-session without paying to re-read everything. The example in the post is a deployment freeze that stops the agent from helping with a release. It is a preview feature on one vendor&#39;s API, so treat it as something to learn from rather than rely on.</p>
+</section>
+<h2 class="cat">AI Agents &amp; Automation</h2>
+<section class="story" id="langchain-adds-goals-to-langsmith-engine-so-users-can-set">
+  <h3>LangChain adds Goals to LangSmith Engine so users can set agent improvement objectives in natural language.</h3>
+  <div class="meta"><a href="https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine" rel="noopener">LangChain</a> · <a href="#langchain-adds-goals-to-langsmith-engine-so-users-can-set">link</a></div>
+  <h4>What happened</h4>
+  <p>LangChain launched Engine Goals for LangSmith Engine, an agent that studies production traces and recommends changes to your agent. You describe an outcome in plain language, such as resolving more support tickets on the first try. Engine then helps pick a metric, focuses its investigations on it and tracks progress. It can also open a PR to record the missing signal.</p>
+  <h4>Why it matters</h4>
+  <p>Teams often have plenty of logs but no clear idea what to fix first. Tying the analysis to a business goal is like a coach working on the one skill that wins games, not everything at once. It shows that the tooling for improving agents is moving from watching to suggesting changes.</p>
+  <h4>What it means for you</h4>
+  <p>Defining a measurable success metric for an AI feature is a real job skill, whatever tool you use. If you build agent projects, practice logging traces and tracking outcomes, not just outputs. This is a vendor product announcement, so take its benefits as the company&#39;s own claims.</p>
+</section>
+<section class="story" id="ai-shopping-agents-surged-in-popularity-but-made-up-only-a">
+  <h3>AI shopping agents surged in popularity but made up only a sliver of Black Friday sales.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html" rel="noopener">CNBC Tech</a> · <a href="#ai-shopping-agents-surged-in-popularity-but-made-up-only-a">link</a></div>
+  <h4>What happened</h4>
+  <p>AI shopping agents saw a big jump in traffic over Black Friday and Cyber Monday, but they made up only a tiny share of purchases. Adyen said less than 0.5% of its transactions were agentic. Forter said agents placed 203 times as many orders as last year, but still only a sliver of all online orders.</p>
+  <h4>Why it matters</h4>
+  <p>Big percentage growth from a tiny starting point can look impressive while the real volume stays small. People are happy to let an agent search for deals but are not yet ready to let it spend their money. Experts point to details like stock, shipping fees and delivery dates as the hard part.</p>
+  <h4>What it means for you</h4>
+  <p>If you build agent products, trust is a bigger problem than capability, so confirmation steps and clear handling of edge cases matter. Be careful with growth numbers that skip the base. For jobs, e-commerce companies are investing in agent infrastructure, so there may be openings there over time.</p>
+</section>
+<h2 class="cat">AI Coding &amp; Developer Tools</h2>
+<section class="story" id="vibe-coding-startups-emergent-and-replit-are-integrating">
+  <h3>Vibe-coding startups Emergent and Replit are integrating Google Ads into their platforms to help users find customers.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/" rel="noopener">TechCrunch AI</a> · <a href="#vibe-coding-startups-emergent-and-replit-are-integrating">link</a></div>
+  <h4>What happened</h4>
+  <p>Vibe-coding startups Emergent and Replit are adding Google Ads tools to their platforms. Emergent launched an AI agent that creates, runs and optimizes ad campaigns, and Replit began letting users run Google Ads campaigns last month. Critics warn this could help flood the web with spammy sites and add to ad waste and fraud.</p>
+  <h4>Why it matters</h4>
+  <p>These companies want to move from building your software to helping run your whole business, which gives them new ways to earn money. The cost of the AI models behind them is high and competition is rising. Critics say that automating ad buying without better signals just automates wasted money.</p>
+  <h4>What it means for you</h4>
+  <p>It is getting easier to build a site and promote it, so a solo developer can try a small business idea quickly. The skills that stand out are judgment about quality, measuring results and knowing what is worth building. Be cautious about the funding and revenue claims in this space.</p>
+</section>
+<h2 class="cat">AI Startups &amp; Y Combinator</h2>
+<section class="story" id="robot-soldier-startup-foundation-is-reportedly-imploding">
+  <h3>Robot-soldier startup Foundation is reportedly imploding after a co-founder firing, missed payrolls and a fraud lawsuit.</h3>
+  <div class="meta"><a href="https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/" rel="noopener">Ars Technica AI</a> · <a href="#robot-soldier-startup-foundation-is-reportedly-imploding">link</a></div>
+  <h4>What happened</h4>
+  <p>Foundation Future Industries, a Los Angeles humanoid robot startup, is in trouble. It reportedly missed payroll periods and fired co-founder Mike LeBlanc after he asked the CEO to repay a company loan. LeBlanc has filed a wrongful termination lawsuit calling the CEO a serial fraudster, and another co-founder has also left.</p>
+  <h4>Why it matters</h4>
+  <p>The company has made unsupported claims about its robots and military contracts. This is a reminder that hype and real products can be far apart. The allegations are reported from sources and a lawsuit, not proven.</p>
+  <h4>What it means for you</h4>
+  <p>If you are job hunting at a startup, check whether it pays on time, who funds it and whether its claims can be verified. Impressive demos and famous backers are not proof of a healthy company. Otherwise this story barely touches your technical skills.</p>
+</section>
+<section class="story" id="aikido-quadruples-its-valuation-to-4b-after-revenue-grew-400">
+  <h3>Aikido quadruples its valuation to $4B after revenue grew 400% in 10 months to about $100 million.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/" rel="noopener">TechCrunch AI</a> · <a href="#aikido-quadruples-its-valuation-to-4b-after-revenue-grew-400">link</a></div>
+  <h4>What happened</h4>
+  <p>Aikido Security, a Belgium-based startup with AI-powered security tools, raised $370 million at a $4 billion valuation, four times its value in January. It says revenue grew 400% since January to nearly $100 million, and that more than 200,000 teams use it. It plans to grow from more than 400 to over 700 employees next year.</p>
+  <h4>Why it matters</h4>
+  <p>AI makes it easier for both developers and attackers to find software flaws, so companies have less time to fix them. Aikido&#39;s co-founder argues that speed to fix is now what matters. Investors are betting that security tools that automate fixes will be in demand.</p>
+  <h4>What it means for you</h4>
+  <p>Security knowledge is a strong skill to add alongside general coding. Understanding common vulnerabilities and how to fix them makes you more useful. The company plans to hire a lot next year, which is a sign of demand, though it is one company.</p>
+</section>
+<h2 class="cat">AI Business &amp; Industry Adoption</h2>
+<section class="story" id="openai-is-reportedly-nearly-20-percent-short-of-its-internal">
+  <h3>OpenAI is reportedly nearly 20 percent short of its internal revenue forecast, with annualized revenue stalled at $50 billion.</h3>
+  <div class="meta"><a href="https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/" rel="noopener">The Decoder</a> · <a href="#openai-is-reportedly-nearly-20-percent-short-of-its-internal">link</a></div>
+  <h4>What happened</h4>
+  <p>The Wall Street Journal reports that OpenAI&#39;s annualized revenue was $50 billion at the end of November. That is about the same as two months earlier and nearly 20 percent below its internal quarterly forecast. Sources blame mainly the muted rollout of GPT-6.2. OpenAI says it will expand ads in ChatGPT, which reached $3 billion in annualized revenue.</p>
+  <h4>Why it matters</h4>
+  <p>OpenAI has committed about $750 billion for compute through the end of the decade, so slower revenue matters. The report says Anthropic has pulled ahead in coding and productivity tools and recently raised $81 billion in its IPO. A missed forecast ahead of a possible IPO puts pressure on the company.</p>
+  <h4>What it means for you</h4>
+  <p>The leading AI company can change quickly, so avoid tying your skills to a single vendor. Knowing how to work with several providers keeps your options open. This report relies on anonymous sources, so treat it as reported, not confirmed.</p>
+</section>
+<section class="story" id="amazon-tightens-safety-rules-for-chatbot-powered-toys">
+  <h3>Amazon tightens safety rules for chatbot-powered toys, requiring pre-approval and content filtering before sale.</h3>
+  <div class="meta"><a href="https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/" rel="noopener">Ars Technica AI</a> · <a href="#amazon-tightens-safety-rules-for-chatbot-powered-toys">link</a></div>
+  <h4>What happened</h4>
+  <p>Amazon now requires AI-enabled toys for children under 14 to pass an enhanced safety listing compliance pre-approval before they can be sold. Sellers must show the toy follows privacy laws and has child-safe content filtering, parental controls, and parental review and deletion of data. This follows investigations that found toys sharing dangerous or sexually explicit information with children.</p>
+  <h4>Why it matters</h4>
+  <p>Guardrails on chatbots often fail, and the audience here is young children. Amazon is putting these toys in the same group as items like fire extinguishers and over-the-counter medication. Advocacy groups want sales stopped until independent testing shows the toys are safe.</p>
+  <h4>What it means for you</h4>
+  <p>If you ever build AI for kids or the public, safety, filtering, parental controls and data deletion are real product requirements. Testing how a system fails is part of the job, not an extra. For most early-career engineers this is background knowledge more than an immediate opportunity.</p>
+</section>
+<section class="story" id="goldman-sachs-reports-seeing-the-first-signs-of-ai-taking">
+  <h3>Goldman Sachs reports seeing the first signs of AI taking American jobs.</h3>
+  <div class="meta"><a href="https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html" rel="noopener">Hacker News</a> · <a href="#goldman-sachs-reports-seeing-the-first-signs-of-ai-taking">link</a></div>
+  <h4>What happened</h4>
+  <p>A Goldman Sachs strategist reported weakness in jobs in industries where AI is already used, such as marketing, graphic design, customer service and parts of tech. Young tech workers&#39; unemployment rate has climbed above that of tech workers overall. Goldman says 208,000 layoffs have been attributed to AI since May 2023. An OECD survey found only 11% of AI-adopting employers cut headcount.</p>
+  <h4>Why it matters</h4>
+  <p>The two sources disagree on size. Goldman sees growing damage beneath the surface, while the OECD sees limited broad harm and found AI-using employers were more than three times as likely to add staff as cut. Both agree that early-career workers are hit harder when AI does contribute to cuts.</p>
+  <h4>What it means for you</h4>
+  <p>This touches you directly, since entry-level roles are where the pressure shows up first. Build skills that go beyond what AI tools do easily, such as debugging, system design and working with real users, and show real projects. The overall picture is mixed, so be informed, not alarmed.</p>
+</section>
+<h2 class="cat">AI Research &amp; Breakthroughs</h2>
+<section class="story" id="openai-explains-how-it-measures-alignment-through-static">
+  <h3>OpenAI explains how it measures alignment through static evals, monitoring and adversarial auditing, and their limits.</h3>
+  <div class="meta"><a href="https://openai.com/index/how-we-measure-alignment" rel="noopener">OpenAI</a> · <a href="#openai-explains-how-it-measures-alignment-through-static">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI described three ways it measures whether its models behave as intended. These are fixed tests for known problems, watching behavior in real use and training, and using AI agents to try to provoke bad behavior. The post says each method has limits, and that together they give stronger evidence than any one alone.</p>
+  <h4>Why it matters</h4>
+  <p>You cannot test a model in every possible situation, so labs rely on stand-ins. A key worry is that a model may notice it is being tested and act differently, like a student who behaves only when the teacher is watching. As models get smarter, test setups that once looked real may look fake to them, so the tests must keep improving.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly background for now. If you are interested in AI safety or evaluation work, it shows that building good tests is real engineering work. Skills like writing careful test suites and thinking about how a system could fail carry over directly.</p>
+</section>
+<section class="story" id="google-research-presents-commitment-tuning-a-way-to-train">
+  <h3>Google Research presents commitment tuning, a way to train reasoning models without annotated rationales.</h3>
+  <div class="meta"><a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/" rel="noopener">Google Research</a> · <a href="#google-research-presents-commitment-tuning-a-way-to-train">link</a></div>
+  <h4>What happened</h4>
+  <p>Google Research introduced commitment tuning, a family of training methods for reasoning models. One setting, called commitment, slides between two common training styles: learning from examples and learning from rewards. It lets a model learn to reason from question and answer pairs alone, without written-out step-by-step explanations.</p>
+  <h4>Why it matters</h4>
+  <p>The usual recipe needs clean example reasoning to get started, and that is hard to get in areas like robotics or science. This method gives extra weight to examples the model is currently getting wrong, so it can get traction on hard problems. It also holds up better when the training labels contain mistakes. The experiments so far cover text question answering only.</p>
+  <h4>What it means for you</h4>
+  <p>This is research, not a tool you can use today. It is a good example of how post-training, the stage after basic training, is where much current progress happens. If you take a machine learning course, understanding loss functions and reward-based training will help you follow papers like this.</p>
+</section>
+<h2 class="cat">AI Hardware &amp; Infrastructure</h2>
+<section class="story" id="gpu-rental-prices-are-holding-steady-as-the-compute-market">
+  <h3>GPU rental prices are holding steady as the compute market assesses the state of Nvidia.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/" rel="noopener">TechCrunch AI</a> · <a href="#gpu-rental-prices-are-holding-steady-as-the-compute-market">link</a></div>
+  <h4>What happened</h4>
+  <p>Prices to rent AI chips by the hour have stayed fairly steady, even though the industry is shaken by scandals around Nvidia and new limits on chip sales tied to China. One index shows a B200 chip renting at $8.92 an hour, up from $6.38 three months ago. Another shows a smaller rise, from $5.52 to $6.62. Experts quoted said they see no drop in demand so far.</p>
+  <h4>Why it matters</h4>
+  <p>Rental prices work like a canary in a coal mine for an AI spending bubble. If demand fell, prices would fall first. They matter to Nvidia because they show how fast cloud providers can repay the loans used to buy chips. The article also warns that rental costs are rising while the price of using AI models is falling, which squeezes the people renting the chips.</p>
+  <h4>What it means for you</h4>
+  <p>For now, this is a market story more than a career one. It does suggest that AI infrastructure is still in demand. It also hints that the money behind AI could tighten if rental prices ever fall, which is worth knowing when you think about where to work.</p>
+</section>
+<section class="story" id="families-sue-microsoft-over-constant-noise-and-high-pitched">
+  <h3>Families sue Microsoft over constant noise and high-pitched squealing from a linked New Jersey data center.</h3>
+  <div class="meta"><a href="https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/" rel="noopener">Ars Technica AI</a> · <a href="#families-sue-microsoft-over-constant-noise-and-high-pitched">link</a></div>
+  <h4>What happened</h4>
+  <p>Families in Vineland, New Jersey have filed a proposed class action against Microsoft and its partners over a nearby data center. They say it makes constant noise, including high-pitched squealing, and low vibrations. The noise reportedly comes from 62 gas generators, exhaust systems and cooling fans. They say it hurts their sleep and health, lowers property values and has coincided with higher utility bills. The county health department told one resident it could not act on the noise.</p>
+  <h4>Why it matters</h4>
+  <p>AI needs huge data centers, and they have real effects on the people who live next to them. This lawsuit tests whether companies can be forced to fix those effects. The complaint also claims Microsoft is actively involved in running the site, not just a customer. These are allegations, and a court has not ruled on them.</p>
+  <h4>What it means for you</h4>
+  <p>This barely affects your day-to-day work. It is a useful reminder that AI runs on physical buildings with real costs. If you work in infrastructure or cloud, local opposition and rules could shape where and how fast data centers get built.</p>
+</section>
+<h2 class="cat">AI Finance &amp; Investments</h2>
+<section class="story" id="anthropic-shares-rose-8-to-close-above-the-111-50-debut">
+  <h3>Anthropic shares rose 8% to close above the $111.50 debut price after the largest IPO on record.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html" rel="noopener">CNBC Tech</a> · <a href="#anthropic-shares-rose-8-to-close-above-the-111-50-debut">link</a></div>
+  <h4>What happened</h4>
+  <p>Anthropic shares closed up 8% on Thursday, above the $111.50 price they opened at on Nasdaq last month. The company raised $93.5 billion in the biggest IPO on record, and the stock closed below its $83 IPO price last week. Analysts at Baird started coverage with an outperform rating and a $125 price target.</p>
+  <h4>Why it matters</h4>
+  <p>An IPO is when a company first sells shares to the public. The size of this one shows how much money investors are putting into AI labs. The rocky trading, down below the IPO price and then back up, shows investors are still unsure how to value them.</p>
+  <h4>What it means for you</h4>
+  <p>Anthropic is now a public company with a large amount of money behind it. That could mean steady hiring and stronger tools built on Claude, but the story does not say that. For you, the main point is that AI companies are big, visible employers, and their stock swings can affect how stable they feel.</p>
+</section>
+<section class="story" id="neocloud-and-chip-stocks-fell-after-the-wsj-reported-openai">
+  <h3>Neocloud and chip stocks fell after the WSJ reported OpenAI is missing fourth-quarter revenue targets.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html" rel="noopener">CNBC Tech</a> · <a href="#neocloud-and-chip-stocks-fell-after-the-wsj-reported-openai">link</a></div>
+  <h4>What happened</h4>
+  <p>The Wall Street Journal reported that OpenAI is behind its internal fourth-quarter revenue targets after a muted launch of GPT-6.2. Its annualized revenue was about $50 billion at the end of November, roughly the same as two months earlier and almost 20% below target. On Friday the Nasdaq fell 2.37%, and cloud and chip stocks dropped sharply, including CoreWeave, Nebius, ARM, AMD and Nvidia. OpenAI said its broader trends remain strong.</p>
+  <h4>Why it matters</h4>
+  <p>Many companies have spent heavily on chips and data centers because they expect AI demand to keep growing. When the biggest AI company misses its own goals, investors worry that the spending will not pay off. OpenAI is also under pressure to justify its valuation ahead of a possible 2027 public listing. It cut its fundraising target, according to the Financial Times.</p>
+  <h4>What it means for you</h4>
+  <p>This is a sign that the AI boom can wobble, and jobs at AI-linked companies can feel that. It does not mean the technology is going away. Keep your skills broad, so that you are not tied to a single company or trend.</p>
+</section>
+<section class="story" id="bitcoin-fell-below-50-000-for-the-first-time-in-two-years-on">
+  <h3>Bitcoin fell below $50,000 for the first time in two years on fears AI will crack its encryption.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html" rel="noopener">CNBC Tech</a> · <a href="#bitcoin-fell-below-50-000-for-the-first-time-in-two-years-on">link</a></div>
+  <h4>What happened</h4>
+  <p>Bitcoin fell below $50,000 for the first time in two years, trading around $48,256 on Friday. The drop followed warnings from the NSA and tech companies that people should move to encryption designed to resist future attacks, including from quantum computers. The NSA said recent AI advances in solving hard math problems could have real implications, but it does not see an immediate and widespread threat.</p>
+  <h4>Why it matters</h4>
+  <p>Cryptocurrencies depend on encryption, so any hint that AI could weaken it scares investors. Some analysts said the reaction was not entirely rational, since bitcoin was already down more than 60% from its high. The story shows how AI progress can shake markets that seem unrelated.</p>
+  <h4>What it means for you</h4>
+  <p>Security is becoming a bigger part of software work. Learning the basics of how encryption is used in apps and how to upgrade it is a practical skill. You do not need to panic, because officials say current systems are not under immediate threat.</p>
+</section>
+<section class="story" id="anthropic-will-join-the-nasdaq-100-in-december-under-fast">
+  <h3>Anthropic will join the Nasdaq-100 in December under fast-entry rules for newly listed companies.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html" rel="noopener">CNBC Tech</a> · <a href="#anthropic-will-join-the-nasdaq-100-in-december-under-fast">link</a></div>
+  <h4>What happened</h4>
+  <p>Anthropic will join the Nasdaq-100 index, which tracks 100 of the largest non-financial companies on the Nasdaq exchange. It qualifies under a Fast Entry rule that lets new companies join after as few as 15 trading days. The change takes effect before the market opens on Monday, December 21. Anthropic shares closed at $121.04 on Thursday.</p>
+  <h4>Why it matters</h4>
+  <p>Funds that track the index must buy the stocks it contains, so joining can create fresh demand for the shares. More than $800 billion in assets track this index. It is another sign that Anthropic is now treated like a major public company, following SpaceX.</p>
+  <h4>What it means for you</h4>
+  <p>This is finance news with little direct effect on your skills or job search. If you hold index funds, you may now own a small piece of Anthropic. Otherwise you can safely skim past it.</p>
+</section>
+<section class="story" id="cognition-maker-of-devin-reaches-a-78b-valuation-and">
+  <h3>Cognition, maker of Devin, reaches a $78B valuation and inference provider Baseten reaches $30B.</h3>
+  <div class="meta"><a href="https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/" rel="noopener">Latent Space</a> · <a href="#cognition-maker-of-devin-reaches-a-78b-valuation-and">link</a></div>
+  <h4>What happened</h4>
+  <p>Cognition, maker of the coding agent Devin, raised more than $3 billion at a $78 billion valuation, up from $48 billion in September. Baseten, which runs AI models for customers, raised $3 billion at a $30 billion valuation. Cognition says its annualized revenue went from nearly $900 million to over $1.4 billion. The newsletter also covers a joint industry push to move to new encryption standards, with experts disagreeing about how serious the threat is. The newsletter&#39;s author says they have an advisory relationship with Cognition.</p>
+  <h4>Why it matters</h4>
+  <p>Investors are putting very large sums into tools that write code and into the companies that run AI models. The article says bots that take over ongoing work are driving much of the demand. The encryption story shows experts are still debating what is actually known, and some of what circulates online is unconfirmed speculation.</p>
+  <h4>What it means for you</h4>
+  <p>Coding agents like Devin are growing fast, so expect to work alongside them. Learning to review, direct and test AI-written code is becoming a useful skill. The valuations are huge, but they say nothing about how many entry-level jobs will exist.</p>
+</section>
+<h2 class="cat">AI Government &amp; Regulations</h2>
+<section class="story" id="nvidia-ceo-jensen-huang-tells-a-senate-hearing-the-company">
+  <h3>Nvidia CEO Jensen Huang tells a Senate hearing the company can&#39;t reliably track chips once customers resell them.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/" rel="noopener">TechCrunch AI</a> · <a href="#nvidia-ceo-jensen-huang-tells-a-senate-hearing-the-company">link</a></div>
+  <h4>What happened</h4>
+  <p>Nvidia CEO Jensen Huang was questioned by the Senate Banking Committee about how Nvidia chips ended up in China despite export bans. He said he did not believe the customer, Megaspeed, was diverting chips. He said Nvidia struggles to track chips after its customers resell them, because the supply chain is large and complex. He also said Nvidia has added security and governance roles and will now require non-US neocloud customers to use its Fleet monitoring software.</p>
+  <h4>Why it matters</h4>
+  <p>Export controls only work if chips can be tracked after they are sold. Huang&#39;s answer admits that tracking is hard, which raises questions about how well such rules can be enforced. Senator Warren pushed back hard, pointing to earlier news reports and Huang&#39;s past statements.</p>
+  <h4>What it means for you</h4>
+  <p>This has little direct impact on your daily work. It does show that where AI chips go is a political issue and that rules around them can change quickly. If you work near hardware or cloud, expect more monitoring and compliance requirements.</p>
+</section>
+<section class="story" id="sen-warren-says-huang-lied-to-congress-and-she-will-discuss">
+  <h3>Sen. Warren says Huang lied to Congress and she will discuss referring him to the Justice Department.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/" rel="noopener">TechCrunch AI</a> · <a href="#sen-warren-says-huang-lied-to-congress-and-she-will-discuss">link</a></div>
+  <h4>What happened</h4>
+  <p>After the hearing, Senator Elizabeth Warren said Nvidia CEO Jensen Huang demonstrably lied to Congress, which she called a felony. She said she would talk to other committee members about referring him to the Department of Justice. The article says it is not clear the committee would support that, or which statements she means, and that Huang insisted he was being honest.</p>
+  <h4>Why it matters</h4>
+  <p>A criminal referral for the head of the most important AI chip company would be a very big step. But the article points out that a referral is unlikely to move quickly, and the Justice Department has said it is not investigating Nvidia. Senators from both parties also said Huang has a credibility problem and that Nvidia&#39;s board members should testify.</p>
+  <h4>What it means for you</h4>
+  <p>This is political news, and it is only an accusation so far. It does not change what you build or learn today. It is worth knowing about if you ever work at a company that depends heavily on Nvidia.</p>
+</section>
+<section class="story" id="the-eu-and-eight-companies-including-asml-sap-siemens-and">
+  <h3>The EU and eight companies including ASML, SAP, Siemens and Mistral announce eight chip and industrial AI projects.</h3>
+  <div class="meta"><a href="https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/" rel="noopener">The Decoder</a> · <a href="#the-eu-and-eight-companies-including-asml-sap-siemens-and">link</a></div>
+  <h4>What happened</h4>
+  <p>The EU and eight European companies, including ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP and Siemens, backed eight projects to help Europe catch up with the US and China in chips, computing and industrial AI. Only one project has been named: an industry-funded chip design firm expected to deliver its first designs by 2028. Funding amounts and backers have not been disclosed. The Commission will consider next steps in March 2027.</p>
+  <h4>Why it matters</h4>
+  <p>Europe wants to depend less on other regions for the technology that powers AI. The companies estimate the effort could add up to €150 billion a year to Europe&#39;s economic output from 2030 to 2035. For now it is mostly a plan, with few details.</p>
+  <h4>What it means for you</h4>
+  <p>If you live in or want to work in Europe, this could eventually mean more jobs in chips and industrial AI. The timeline is long, though, and details are thin. Treat it as a trend to watch, not a plan for your next job search.</p>
+</section>
+<section class="story" id="meta-will-block-unlabeled-photorealistic-ai-content-on">
+  <h3>Meta will block unlabeled photorealistic AI content on Instagram from recommendations and expand labeling to AI images.</h3>
+  <div class="meta"><a href="https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/" rel="noopener">The Decoder</a> · <a href="#meta-will-block-unlabeled-photorealistic-ai-content-on">link</a></div>
+  <h4>What happened</h4>
+  <p>Meta will now keep unlabeled, realistic AI content out of Instagram recommendations. The labeling rule used to cover only video and audio, and now it covers photorealistic images too. Creators must label their own posts, and repeat offenders can lose recommendations for their whole profile.</p>
+  <h4>Why it matters</h4>
+  <p>AI-made influencers and misleading images are getting harder to spot. Meta is using a reach penalty to push creators toward honesty. But Meta admits its detection is error-prone, since it relies on tags hidden in the files, and it can mislabel real photos or miss AI ones.</p>
+  <h4>What it means for you</h4>
+  <p>If you build or post content with AI tools, expect to label it, or your reach may drop. If you work on social apps, tools that read or write file provenance data (information embedded in a file about where it came from) are becoming a real area of work. For most students, it is mainly good to know about as a user.</p>
+</section>
+<h2 class="cat">AI Open Source</h2>
+<section class="story" id="alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-liked">
+  <h3>Alibaba&#39;s Qwen3.8-27B becomes Hugging Face&#39;s most-liked model as three of the top five come from China.</h3>
+  <div class="meta"><a href="https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/" rel="noopener">The Decoder</a> · <a href="#alibaba-s-qwen3-8-27b-becomes-hugging-face-s-most-liked">link</a></div>
+  <h4>What happened</h4>
+  <p>Hugging Face, a major site for sharing AI models, published its fall report on open-source AI. Alibaba&#39;s Qwen3.8-27B has nearly 19,000 likes since its August release, and three of the five most-liked models come from China. The report says open models trail closed ones by two to five months on benchmarks, and are close on coding but weaker on research tasks.</p>
+  <h4>Why it matters</h4>
+  <p>Models anyone can download and run are keeping pace with paid, closed ones, and often cost much less. The report says GLM-5.3 costs about 70 percent less per task than Claude Fable 5 on a coding test while solving nearly as many tasks. It also shows coding agents creating about one in seven new repositories in September, and Nvidia&#39;s planned acquisition of Hugging Face is under antitrust review.</p>
+  <h4>What it means for you</h4>
+  <p>You can build real projects with free open models instead of paying for closed ones. Learning to work with agent tools and MCP servers (a standard way to connect AI to other tools) is useful, since they are now the biggest category of new apps on the platform. Robotics data is also growing fast, which hints at a rising area to explore.</p>
+</section>
+<section class="story" id="minimax-releases-minimax-m4-an-open-weight-natively">
+  <h3>MiniMax releases MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model.</h3>
+  <div class="meta"><a href="https://github.com/MiniMax-AI/MiniMax-M4" rel="noopener">Hacker News</a> · <a href="#minimax-releases-minimax-m4-an-open-weight-natively">link</a></div>
+  <h4>What happened</h4>
+  <p>MiniMax published a technical report for MiniMax-M4, an open-weight model that handles several kinds of input. It has 2.74 trillion total parameters, with 66 billion active for each token, and a 1 million token context window. The company says the weights will be released soon.</p>
+  <h4>Why it matters</h4>
+  <p>It uses a Mixture-of-Experts design, which works like a big team where only the right specialists answer each question, so it stays cheaper to run. MiniMax says it performs competitively on long coding and agent tasks, and that it runs efficiently on Ascend 950DT chips. These are the company&#39;s own claims in its own report.</p>
+  <h4>What it means for you</h4>
+  <p>You cannot download it yet, so there is nothing to try today. If the weights arrive, it may be another strong open option for coding projects, though a model this large would need serious hardware. For now, it is a good example of how the design ideas in the report work.</p>
+</section>
+<section class="story" id="amazon-debuts-open-weight-ai-models-and-nvidia-updates">
+  <h3>Amazon debuts open-weight AI models and Nvidia updates Nemotron as US firms court developers against Chinese rivals.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html" rel="noopener">CNBC Tech</a> · <a href="#amazon-debuts-open-weight-ai-models-and-nvidia-updates">link</a></div>
+  <h4>What happened</h4>
+  <p>Amazon released its first open-weight AI model, and Nvidia plans to expand its Nemotron family. Analysts see this as a US push to win over developers as Chinese models gain ground. On OpenRouter, a platform that routes requests to many models, Chinese labs made up 73 percent of tokens in the latest week, versus 19 percent for US labs.</p>
+  <h4>Why it matters</h4>
+  <p>Open models can pull customers toward the cloud services and chips these companies sell. But download and platform numbers can mislead. Another analysis found US models had over 90 percent of traffic to AI websites in August 2025 and 81 percent of app downloads in the third quarter of 2026. Cheaper tokens also do not always mean proportionately more spending.</p>
+  <h4>What it means for you</h4>
+  <p>More open models from big US firms means more choice and likely lower costs for your projects. Be careful with statistics that claim one country is winning, since each measure shows a different picture. Skills in running and customizing models on cloud services such as AWS could be a useful edge.</p>
+</section>
+<section class="story" id="molmo-3-adds-3d-understanding-and-grounding-to-an-open">
+  <h3>Molmo 3 adds 3D understanding and grounding to an open vision-language model.</h3>
+  <div class="meta"><a href="https://huggingface.co/blog/allenai/molmo3" rel="noopener">Hugging Face</a> · <a href="#molmo-3-adds-3d-understanding-and-grounding-to-an-open">link</a></div>
+  <h4>What happened</h4>
+  <p>The Allen-style open research team behind Molmo released Molmo 3, a vision-language model, meaning an AI that looks at images and talks about them. It adds 3D understanding, such as estimating how far away an object is and finding the same point from different camera views. The 4B and 8B models come with their training data and code.</p>
+  <h4>Why it matters</h4>
+  <p>Many models can describe a picture but cannot tell where things sit in space. That matters for robots and augmented reality. The team says Molmo 3 beats some closed models on depth and surface-direction tasks, and matches similarly sized Qwen models on standard robot manipulation tests. These are the team&#39;s own results.</p>
+  <h4>What it means for you</h4>
+  <p>Because the weights, data and code are open, you can study and tinker with it, which is rare and great for learning. If you are interested in robotics, AR or computer vision, this is a good project to explore. For general web or app work, it will matter less right now.</p>
+</section>
+<h2 class="cat">AI Security &amp; Safety</h2>
+<section class="story" id="unpublished-openai-and-anthropic-research-reportedly">
+  <h3>Unpublished OpenAI and Anthropic research reportedly prompted US agencies&#39; warnings to move to post-quantum cryptography.</h3>
+  <div class="meta"><a href="https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/" rel="noopener">The Decoder</a> · <a href="#unpublished-openai-and-anthropic-research-reportedly">link</a></div>
+  <h4>What happened</h4>
+  <p>The Financial Times reports that unpublished research from OpenAI and Anthropic set off recent warnings from US agencies and tech companies about encryption. The findings reportedly affect some algorithms in use today, but not RSA-2048, which protects websites, banking and email. The NSA had reportedly asked both labs to pause their cryptography research and limit it to small teams.</p>
+  <h4>Why it matters</h4>
+  <p>It suggests AI could threaten existing encryption sooner than expected. Details are being held back because sharing them could help attackers. Agencies see no immediate danger, but companies want more clarity.</p>
+  <h4>What it means for you</h4>
+  <p>Security basics are changing, so learning how modern encryption works is a smart investment. Post-quantum cryptography, meaning encryption built to resist future quantum computers, may become a normal part of software jobs. Nothing you build today needs to change right away.</p>
+</section>
+<section class="story" id="apollo-research-says-openai-is-restricting-independent">
+  <h3>Apollo Research says OpenAI is restricting independent evaluators hosted in its lab pilot.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/" rel="noopener">TechCrunch AI</a> · <a href="#apollo-research-says-openai-is-restricting-independent">link</a></div>
+  <h4>What happened</h4>
+  <p>Alex Meinke of Apollo Research said OpenAI is not giving the access it promised in a safety testing pilot. He said OpenAI treats the full scope of Apollo&#39;s assessment as one part of one model&#39;s training. Nightingale, a non-profit AI safety group, said the access is less than OpenAI promised and may be too little to judge the claims. OpenAI&#39;s CFO said the company has walked the walk on safety.</p>
+  <h4>Why it matters</h4>
+  <p>OpenAI&#39;s leaders argue the industry can police itself by hosting outside evaluators. If those evaluators lack real access, that argument gets weaker and lawmakers may grow more skeptical. Outside experts say Apollo may have to report that it could not reach a conclusion.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly a policy story, with little effect on your day-to-day work. It does show that AI safety evaluation is a real career area, and that the quality of testing depends on access. If you are curious about it, follow how these pilots end.</p>
+</section>
+<section class="story" id="chrome-will-distrust-ecdsa-p-256-certificate-chains-from">
+  <h3>Chrome will distrust ECDSA P-256 certificate chains from March 15, 2027 to speed the post-quantum shift.</h3>
+  <div class="meta"><a href="https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/" rel="noopener">The Decoder</a> · <a href="#chrome-will-distrust-ecdsa-p-256-certificate-chains-from">link</a></div>
+  <h4>What happened</h4>
+  <p>Google&#39;s Chrome team said that starting March 15, 2027, Chrome will stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Sites that do not switch will show visitors a full-page warning. Google recommends new server keys, hybrid ML-KEM key exchange, and a chain meeting the CNSA 1.0 standard.</p>
+  <h4>Why it matters</h4>
+  <p>A certificate is like an ID card that proves a website is really who it says it is. Google is using its browser&#39;s power to speed up the move to post-quantum cryptography, which is encryption meant to withstand future attacks. Cloudflare has also moved its own transition up from 2029 to 2027.</p>
+  <h4>What it means for you</h4>
+  <p>If you run any site, you can check your certificate chain in Chrome or with the Qualys SSL Labs test, and ask your provider for help if it is affected. Knowing how certificates and TLS work is a practical skill that will keep gaining value. You have until March 2027, so there is time.</p>
+</section>
+<section class="story" id="ai-assisted-attacks-are-overwhelming-cybersecurity-teams-as">
+  <h3>AI-assisted attacks are overwhelming cybersecurity teams as post-quantum migration gains urgency.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html" rel="noopener">CNBC Tech</a> · <a href="#ai-assisted-attacks-are-overwhelming-cybersecurity-teams-as">link</a></div>
+  <h4>What happened</h4>
+  <p>Anthropic announced that its AI models found a way to solve math problems tied to advanced encryption, which a researcher said may affect lattice-based systems that many hoped would resist quantum computers. Cybersecurity firms are swamped. Palo Alto&#39;s Unit 42 reports four times the case volume, and CrowdStrike says it found 17,000 vulnerabilities this year, up from 4,000 a year ago.</p>
+  <h4>Why it matters</h4>
+  <p>Security teams are stretched thin by AI-assisted attacks, and some firms cannot take on new customers. At the same time, cyber stocks hit highs and Coinbase&#39;s CEO issued a Code Red to speed up its post-quantum work. Some researchers may have to go back to the drawing board on post-quantum protection.</p>
+  <h4>What it means for you</h4>
+  <p>Demand for security skills looks strong right now, though the work can mean long hours. Learning vulnerability basics, incident response and secure coding could help you stand out. The panic is real in the industry, but one executive said there is still time before any potential danger.</p>
+</section>
+<footer>Stories are picked and summarized by Claude from the linked sources. Always check the source.</footer>
+</main>
+</body>
+</html>
