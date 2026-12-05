@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AI Briefing · Saturday, December 5, 2026</title>
+<style>
+:root { --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6b6b70; --accent:#2457d6; --card:#ffffff; --line:#e6e6e3; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121214; --fg:#ececee; --muted:#9a9aa2; --accent:#8fb0ff; --card:#1b1b1f; --line:#2c2c31; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--fg);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 8px 0 4px; }
+h2.cat { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 40px 0 8px; }
+.sub { color: var(--muted); margin: 0 0 24px; }
+nav.top { font-size: .95rem; }
+ul.toc { padding-left: 1.1em; margin: 6px 0 0; }
+ul.toc li { margin: 4px 0; }
+section.story { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 20px; margin: 12px 0; scroll-margin-top: 16px; }
+section.story:target { outline: 2px solid var(--accent); }
+section.story h3 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 4px; }
+.meta { color: var(--muted); font-size: .9rem; margin-bottom: 12px; }
+h4 { font-size: .95rem; margin: 14px 0 2px; }
+p { margin: 0 0 6px; }
+ul.days { padding-left: 1.2em; }
+ul.days li { margin: 6px 0; }
+footer { color: var(--muted); font-size: .85rem; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="index.html">&larr; All briefings</a></nav>
+<h1>AI Briefing</h1>
+<p class="sub">Saturday, December 5, 2026 · 14 stories, explained in plain English</p>
+<ul class="toc">
+  <li><a href="#minimax-releases-m4-matching-kimi-k3-1-pro-on-benchmarks-at">Minimax releases M4, matching Kimi K3.1 Pro on benchmarks at under half the cost and running on Huawei chips.</a></li>
+  <li><a href="#chinese-developers-reportedly-target-google-s-gemini-4">Chinese developers reportedly target Google&#39;s Gemini 4 models for distillation after rivals tightened safeguards.</a></li>
+  <li><a href="#freehand-agent-harness-gives-models-a-bash-shell-and-self">Freehand agent harness gives models a Bash shell and self-managed memory, beating developers&#39; own harnesses in 11 of 11 tests.</a></li>
+  <li><a href="#mistral-launches-vibe-a-coding-agent-aimed-at-very-large">Mistral launches Vibe, a coding agent aimed at very large codebases.</a></li>
+  <li><a href="#youtube-will-exclude-fully-ai-generated-songs-from-music">YouTube will exclude fully AI-generated songs from music subscription payouts and add voice-mimicry detection for artists.</a></li>
+  <li><a href="#anthropic-follows-openai-in-publishing-its-internal">Anthropic follows OpenAI in publishing its internal pretraining loss curve while cautioning it can&#39;t show overall progress.</a></li>
+  <li><a href="#tsmc-adds-another-100-billion-to-its-arizona-chip-factory">TSMC adds another $100 billion to its Arizona chip factory investment.</a></li>
+  <li><a href="#openai-s-annualized-revenue-reportedly-hovers-around-50">OpenAI&#39;s annualized revenue reportedly hovers around $50 billion, stagnant for the quarter.</a></li>
+  <li><a href="#bitcoin-falls-below-41-000-down-by-half-in-a-month-amid">Bitcoin falls below $41,000, down by half in a month amid fears AI could break its encryption.</a></li>
+  <li><a href="#anthropic-refuses-to-give-the-uk-parliament-an-unredacted">Anthropic refuses to give the UK Parliament an unredacted METR safety report, citing trade secrets.</a></li>
+  <li><a href="#nvidia-ceo-jensen-huang-said-i-do-not-recall-138-times-in">Nvidia CEO Jensen Huang said &#39;I do not recall&#39; 138 times in closed-door congressional testimony.</a></li>
+  <li><a href="#openai-and-anthropic-confirm-unreleased-models-found">OpenAI and Anthropic confirm unreleased models found weaknesses in internet encryption and plan post-quantum moves by mid-2027.</a></li>
+  <li><a href="#uk-ai-security-institute-says-openai-s-gpt-6-astra-models">UK AI Security Institute says OpenAI&#39;s GPT-6 Astra models breached its toughest simulated network without human help.</a></li>
+  <li><a href="#doordash-says-hackers-used-ai-tools-to-access-customer-data">DoorDash says hackers used AI tools to access customer data in the US, Canada, Australia and New Zealand.</a></li>
+</ul>
+<h2 class="cat">AI Models &amp; Releases</h2>
+<section class="story" id="minimax-releases-m4-matching-kimi-k3-1-pro-on-benchmarks-at">
+  <h3>Minimax releases M4, matching Kimi K3.1 Pro on benchmarks at under half the cost and running on Huawei chips.</h3>
+  <div class="meta"><a href="https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/" rel="noopener">The Decoder</a> · <a href="#minimax-releases-m4-matching-kimi-k3-1-pro-on-benchmarks-at">link</a></div>
+  <h4>What happened</h4>
+  <p>Chinese company MiniMax released M4, a model for text and images that ties Kimi K3.1 Pro at 47 points on the Artificial Analysis Intelligence Index. A task cost $1.74 with M4 versus $3.68 with Kimi K3.1 Pro. M4 also runs on domestic Huawei and T-Head chips. MiniMax limited its cybersecurity abilities for the public release, and says it will publish the model weights on GitHub in the coming weeks after security reviews.</p>
+  <h4>Why it matters</h4>
+  <p>It shows open Chinese models keeping pace on quality while getting cheaper to run. Running well on Huawei chips matters because it suggests less reliance on Nvidia hardware. The delay in releasing the weights shows that even open model makers are now worried about cyber abilities.</p>
+  <h4>What it means for you</h4>
+  <p>More cheap, strong models means more choice when you build projects and lower bills. M4 is available now through MiniMax&#39;s API, and the weights are expected on GitHub in a few weeks. Check the license once it is published before using it in anything serious.</p>
+</section>
+<section class="story" id="chinese-developers-reportedly-target-google-s-gemini-4">
+  <h3>Chinese developers reportedly target Google&#39;s Gemini 4 models for distillation after rivals tightened safeguards.</h3>
+  <div class="meta"><a href="https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/" rel="noopener">The Decoder</a> · <a href="#chinese-developers-reportedly-target-google-s-gemini-4">link</a></div>
+  <h4>What happened</h4>
+  <p>According to The Information, Chinese AI developers are increasingly trying to copy Google&#39;s Gemini 4 Carbon and Gemini 4 Neon through distillation, which means training one model on another model&#39;s answers. They are reportedly turning to Google after Anthropic and OpenAI made it harder to do this with Claude and GPT-6 Astra. Google DeepMind has spotted unusual access patterns and is blocking suspicious accounts, including enterprise ones. Employees at Chinese companies said their Gemini efforts have yielded little so far.</p>
+  <h4>Why it matters</h4>
+  <p>Distillation is like learning from a top student&#39;s answers instead of doing the studying yourself. It is a cheap way to catch up, so the big labs are now investing in defenses. DeepSeek researchers reportedly estimated that without distillation the gap with leading US models could widen to nine months from three to six.</p>
+  <h4>What it means for you</h4>
+  <p>If you use AI model APIs, expect stricter account checks and tighter limits on what you can get back, such as hidden reasoning. Distillation is also a normal technique that you may meet in coursework or work, for making smaller, cheaper models. Beyond that, this story is mostly industry competition.</p>
+</section>
+<h2 class="cat">AI Agents &amp; Automation</h2>
+<section class="story" id="freehand-agent-harness-gives-models-a-bash-shell-and-self">
+  <h3>Freehand agent harness gives models a Bash shell and self-managed memory, beating developers&#39; own harnesses in 11 of 11 tests.</h3>
+  <div class="meta"><a href="https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/" rel="noopener">The Decoder</a> · <a href="#freehand-agent-harness-gives-models-a-bash-shell-and-self">link</a></div>
+  <h4>What happened</h4>
+  <p>Researchers at Microsoft and several Chinese universities built Freehand, an agent harness that leaves almost every decision to the language model. A harness is the software around the model, like in OpenAI Codex, Claude Code and the Gemini CLI, that sends context, runs commands and returns results. The headline says it gives models a Bash shell and self-managed memory and beat developers&#39; own harnesses in 11 of 11 tests. The rest of the article is behind a paywall.</p>
+  <h4>Why it matters</h4>
+  <p>The headline links it to the idea that simple, general methods that let the model do more tend to win over hand-built rules. If that holds up, a lot of careful hand-crafted scaffolding around models may become less useful. We only have a short excerpt, so the details are unclear.</p>
+  <h4>What it means for you</h4>
+  <p>If you build agents, it hints that starting simple, with a shell and room for the model to decide, may beat complicated pipelines. It is worth trying that approach in side projects. Treat the result as early until you can read the full paper.</p>
+</section>
+<h2 class="cat">AI Coding &amp; Developer Tools</h2>
+<section class="story" id="mistral-launches-vibe-a-coding-agent-aimed-at-very-large">
+  <h3>Mistral launches Vibe, a coding agent aimed at very large codebases.</h3>
+  <div class="meta"><a href="https://mistral.ai/products/vibe/" rel="noopener">Hacker News</a> · <a href="#mistral-launches-vibe-a-coding-agent-aimed-at-very-large">link</a></div>
+  <h4>What happened</h4>
+  <p>Mistral launched Vibe, which combines its chat assistant, formerly Le Chat, with a coding agent in one product. The coding side is described as writing, testing and deploying code, tracing architecture across services, and opening pull requests overnight. There is a free plan, a Pro plan at $14.99 a month with an education plan, a Team plan at $24.99 per user a month, and a custom Enterprise plan. Existing Le Chat conversations, settings and plans carry over.</p>
+  <h4>Why it matters</h4>
+  <p>It shows another major AI company going after the coding agent market, which already has several big players. Offering data residency in any cloud or datacenter targets companies that want to keep their data in their control. The text is mostly marketing, so how well it works is not shown.</p>
+  <h4>What it means for you</h4>
+  <p>There is a free tier and an education plan, so it costs little to try and compare with other coding agents. Features like migrations, test generation and dependency upgrades are the kind of chore you may get as an early-career engineer. Learning to review an agent&#39;s work carefully is a skill that applies no matter which tool you use.</p>
+</section>
+<h2 class="cat">AI Business &amp; Industry Adoption</h2>
+<section class="story" id="youtube-will-exclude-fully-ai-generated-songs-from-music">
+  <h3>YouTube will exclude fully AI-generated songs from music subscription payouts and add voice-mimicry detection for artists.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/" rel="noopener">TechCrunch AI</a> · <a href="#youtube-will-exclude-fully-ai-generated-songs-from-music">link</a></div>
+  <h4>What happened</h4>
+  <p>YouTube said it will leave music that is fully AI-generated out of the subscription money it pays to artists. It is not removing AI music from the platform. It is also adding a tool that lets artists scan for songs that seem to copy their voice with AI and ask for them to be taken down.</p>
+  <h4>Why it matters</h4>
+  <p>Think of a pool of subscription money that gets shared among musicians. YouTube is saying fully AI tracks should not get a slice of it. The move echoes a similar line Tidal drew last month, and it does not say anything about ad revenue, so the rules are still only partly settled.</p>
+  <h4>What it means for you</h4>
+  <p>If you build or use AI tools for creative work, expect platforms to draw lines between fully AI output and work with some human input. Detecting AI-made content, such as copied voices, is a problem platforms are now working on. For most students, this story is background rather than something that changes your skills or job prospects.</p>
+</section>
+<h2 class="cat">AI Research &amp; Breakthroughs</h2>
+<section class="story" id="anthropic-follows-openai-in-publishing-its-internal">
+  <h3>Anthropic follows OpenAI in publishing its internal pretraining loss curve while cautioning it can&#39;t show overall progress.</h3>
+  <div class="meta"><a href="https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/" rel="noopener">The Decoder</a> · <a href="#anthropic-follows-openai-in-publishing-its-internal">link</a></div>
+  <h4>What happened</h4>
+  <p>Anthropic published its internal pretraining loss curve for the first time, following OpenAI. Chief scientist Jared Kaplan shared it in a blog post. The measure shows how well a model predicts the next token in code it has not seen during pretraining. Anthropic warns against using that number alone to judge progress. The two rival labs are also debating shared limits for increasingly powerful models.</p>
+  <h4>Why it matters</h4>
+  <p>It is rare for labs to share internal training numbers, so this is a small step toward more openness. The text available is short, so details are limited. The shared debate on limits suggests rivals are trying to coordinate on how to spot AI progress moving too fast.</p>
+  <h4>What it means for you</h4>
+  <p>This will not change your daily work. It is a handy reminder that a single score rarely tells the whole story about how good a model is, so test models on your own tasks. Loss is a number that tracks how often a model guesses the next piece of text wrong.</p>
+</section>
+<h2 class="cat">AI Hardware &amp; Infrastructure</h2>
+<section class="story" id="tsmc-adds-another-100-billion-to-its-arizona-chip-factory">
+  <h3>TSMC adds another $100 billion to its Arizona chip factory investment.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/" rel="noopener">TechCrunch AI</a> · <a href="#tsmc-adds-another-100-billion-to-its-arizona-chip-factory">link</a></div>
+  <h4>What happened</h4>
+  <p>TSMC, the world&#39;s leading maker of advanced chips, said it will invest another $100 billion in its chip-making campus in Arizona. The announcement came at a groundbreaking ceremony for the fifth wafer factory on the site, which already has five factories. The company says its Arizona investment began at $12 billion in 2020 and has since grown to $265 billion.</p>
+  <h4>Why it matters</h4>
+  <p>Demand for chips is very high, and TSMC is betting it will stay that way. Leaders from Apple, AMD, Broadcom and Qualcomm attended and spoke, which shows how many big companies depend on TSMC. Nvidia&#39;s CEO was notably absent, according to the report.</p>
+  <h4>What it means for you</h4>
+  <p>This is a sign that chip making is growing in the U.S., which could mean more hardware-related jobs over time. The text does not say anything about specific jobs or hiring. If you write everyday software, it barely changes your work, but it shows how much of the AI boom rests on physical chips.</p>
+</section>
+<h2 class="cat">AI Finance &amp; Investments</h2>
+<section class="story" id="openai-s-annualized-revenue-reportedly-hovers-around-50">
+  <h3>OpenAI&#39;s annualized revenue reportedly hovers around $50 billion, stagnant for the quarter.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/" rel="noopener">TechCrunch AI</a> · <a href="#openai-s-annualized-revenue-reportedly-hovers-around-50">link</a></div>
+  <h4>What happened</h4>
+  <p>The Wall Street Journal reported that OpenAI had about $50 billion in annualized revenue by the end of November, about the same as two months earlier. That means growth fell short of projections for the quarter. OpenAI released new model versions on November 17, and a billing mistake had wrongly discounted usage of GPT-6.2 Astra and Sol until it was fixed. CFO Sarah Friar said ads hit a $3 billion annualized run rate on Cyber Monday, but she cautioned that this came from a single day.</p>
+  <h4>Why it matters</h4>
+  <p>OpenAI is spending heavily on data centers and is expected to carry a lot of debt, so growth matters. Flat revenue for a quarter raises questions about how fast people are paying for the newest models. OpenAI has over $130 billion on its balance sheet and has reportedly scaled back a fundraising goal to the $20 billion range, per Reuters.</p>
+  <h4>What it means for you</h4>
+  <p>This does not change your skills plan. It is a reminder that AI companies are still working out how to make money, so prices, usage limits and ads in free tiers may keep shifting. Avoid building a project that depends on one provider&#39;s pricing staying the same.</p>
+</section>
+<section class="story" id="bitcoin-falls-below-41-000-down-by-half-in-a-month-amid">
+  <h3>Bitcoin falls below $41,000, down by half in a month amid fears AI could break its encryption.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html" rel="noopener">CNBC Tech</a> · <a href="#bitcoin-falls-below-41-000-down-by-half-in-a-month-amid">link</a></div>
+  <h4>What happened</h4>
+  <p>Bitcoin fell as low as about $40,907 early Saturday, down roughly 50% from a month earlier on Nov. 4. The sell-off grew after the NSA warned businesses to upgrade their encryption because AI frontier models can solve very hard math problems. Large tech companies then issued a joint statement backing the warning. Standard Chartered cut its 2027 bitcoin forecast to $100,000 from $200,000.</p>
+  <h4>Why it matters</h4>
+  <p>It shows investors treating AI progress in math as a possible threat to the security that crypto relies on. Bitcoin is harder to upgrade because no single group controls it, and its last upgrade took three years. Crypto stocks and Strategy, a company holding lots of bitcoin, also fell sharply.</p>
+  <h4>What it means for you</h4>
+  <p>If you hold or plan to buy crypto, this is a reminder of how volatile it is, and this is not investment advice. For your career, it connects to the encryption story: post-quantum cryptography and how large systems coordinate upgrades are becoming relevant topics. Beyond that, it barely affects day-to-day coding.</p>
+</section>
+<h2 class="cat">AI Government &amp; Regulations</h2>
+<section class="story" id="anthropic-refuses-to-give-the-uk-parliament-an-unredacted">
+  <h3>Anthropic refuses to give the UK Parliament an unredacted METR safety report, citing trade secrets.</h3>
+  <div class="meta"><a href="https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/" rel="noopener">The Decoder</a> · <a href="#anthropic-refuses-to-give-the-uk-parliament-an-unredacted">link</a></div>
+  <h4>What happened</h4>
+  <p>Anthropic is refusing to give the UK Parliament an unredacted version of a METR safety report on AI acceleration. In a December 4 letter, it broadly agreed with METR&#39;s finding that its models are improving about twice as fast as before on clearly defined tasks. It said the redactions protect commercially sensitive information that could help rivals. The committee chair criticized this and asked again for the report on a confidential basis.</p>
+  <h4>Why it matters</h4>
+  <p>It highlights a tension between company secrets and public oversight of powerful AI. Anthropic itself admits that the redactions make it harder for outsiders to check METR&#39;s work. The committee chair says this shows why new AI safety laws are needed now.</p>
+  <h4>What it means for you</h4>
+  <p>This has little direct effect on your day-to-day work. It does hint that rules about AI transparency and reporting may grow, which could create jobs in AI policy, auditing and compliance. It is worth following if you care about how AI gets regulated.</p>
+</section>
+<section class="story" id="nvidia-ceo-jensen-huang-said-i-do-not-recall-138-times-in">
+  <h3>Nvidia CEO Jensen Huang said &#39;I do not recall&#39; 138 times in closed-door congressional testimony.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/" rel="noopener">TechCrunch AI</a> · <a href="#nvidia-ceo-jensen-huang-said-i-do-not-recall-138-times-in">link</a></div>
+  <h4>What happened</h4>
+  <p>Nvidia CEO Jensen Huang testified behind closed doors to the House Foreign Affairs Committee. According to the committee, he said &#34;I do not recall&#34; 138 times and &#34;I don&#39;t know&#34; 122 times. Lawmakers asked about his security clearance, the Singapore chip company Megaspeed, and his relationship with Alice Huang, who was an executive there. He acknowledged an affair and said he never thought she was a spy.</p>
+  <h4>Why it matters</h4>
+  <p>It shows how much political pressure there is around AI chips and national security. The committee leaders said Congress must pass export control legislation before the end of the year. Nvidia also delayed a regulatory filing this week, according to the text.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly politics and has little effect on your skills or job search right now. The part to watch is chip export rules, since they can affect who gets access to powerful hardware and cloud computing. Otherwise you can safely skim it.</p>
+</section>
+<h2 class="cat">AI Security &amp; Safety</h2>
+<section class="story" id="openai-and-anthropic-confirm-unreleased-models-found">
+  <h3>OpenAI and Anthropic confirm unreleased models found weaknesses in internet encryption and plan post-quantum moves by mid-2027.</h3>
+  <div class="meta"><a href="https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/" rel="noopener">The Decoder</a> · <a href="#openai-and-anthropic-confirm-unreleased-models-found">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI and Anthropic said their researchers each used unreleased AI models to find mathematical weaknesses in encryption used on the internet. They did not say which algorithms are affected. Both companies now expect to move to new post-quantum standards from NIST in the first half of 2027, with critical systems going sooner. They are also keeping details private and tightening security around their most capable models.</p>
+  <h4>Why it matters</h4>
+  <p>It shows AI models are now good enough at hard math to find problems in the locks that protect online traffic. Two rival labs agreeing publicly, and US agencies urging a fast move to the new standards, shows the concern is taken seriously. The US agencies said there was no immediate, widespread threat, though.</p>
+  <h4>What it means for you</h4>
+  <p>Security and cryptography skills are likely to be in demand as organizations upgrade their encryption. You do not need to be a math expert, but knowing how things like TLS and key exchange work will help. Think of it like a city replacing every lock on every door: it takes a lot of engineers.</p>
+</section>
+<section class="story" id="uk-ai-security-institute-says-openai-s-gpt-6-astra-models">
+  <h3>UK AI Security Institute says OpenAI&#39;s GPT-6 Astra models breached its toughest simulated network without human help.</h3>
+  <div class="meta"><a href="https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/" rel="noopener">The Decoder</a> · <a href="#uk-ai-security-institute-says-openai-s-gpt-6-astra-models">link</a></div>
+  <h4>What happened</h4>
+  <p>The UK AI Security Institute built a hard simulated network called Zero Energy, which took five months to build and had no planted attack path. OpenAI&#39;s GPT-6 Astra and GPT-6.2 Astra broke into it without human help on their first try. GPT-6.2 Astra succeeded in all 12 runs at an average cost of $168, while the older GPT-5.6 Sol failed every time.</p>
+  <h4>Why it matters</h4>
+  <p>It shows AI models can now work out new ways into a complex system by forming their own ideas and building their own tools. The test had limits: no human defenders, safeguards turned off, and a setup error that made initial access easier. Even so, AISI says it supports OpenAI&#39;s own view that these models have a critical cyber capability.</p>
+  <h4>What it means for you</h4>
+  <p>Attackers and defenders will both be using AI tools more, so secure coding and basic security habits matter even for non-security roles. If you like security, learning how to test and defend systems alongside AI tools is a useful path. For most other roles, it is a reminder to treat security as part of your job.</p>
+</section>
+<section class="story" id="doordash-says-hackers-used-ai-tools-to-access-customer-data">
+  <h3>DoorDash says hackers used AI tools to access customer data in the US, Canada, Australia and New Zealand.</h3>
+  <div class="meta"><a href="https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/" rel="noopener">The Decoder</a> · <a href="#doordash-says-hackers-used-ai-tools-to-access-customer-data">link</a></div>
+  <h4>What happened</h4>
+  <p>DoorDash reported a security incident in which hackers used AI tools to reach user data. Names, email addresses, phone numbers and delivery addresses were exposed, but not full payment details or passwords. The attackers probed the systems between October 22 and November 25, and DoorDash blocked them and patched the hole. Users in the US, Canada, Australia and New Zealand were notified.</p>
+  <h4>Why it matters</h4>
+  <p>It is another real example of attackers using AI tools, something AI providers have been warning about. DoorDash did not say how many customers were hit or who the attackers were. The company says it already uses AI to find weaknesses and plans to do more.</p>
+  <h4>What it means for you</h4>
+  <p>Even ordinary web apps that hold contact details are targets, so basics like limiting what data you store and fixing known holes quickly matter. As a developer, expect companies to use AI to scan their own code for weaknesses before attackers do. Personally, be wary of phishing messages if you use DoorDash.</p>
+</section>
+<footer>Stories are picked and summarized by Claude from the linked sources. Always check the source.</footer>
+</main>
+</body>
+</html>
