@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T14:07:56-07:00",
+  "items": [
+    {
+      "id": 18,
+      "category": "AI Models & Releases",
+      "headline": "Microsoft releases MAI Transcribe 2.5, a new speech recognition model.",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News",
+      "published": "2026-12-06T04:03:56+00:00",
+      "explained": {
+        "what_happened": "Microsoft released MAI Transcribe 2.5, a speech recognition model that turns audio into text. It covers 65 languages, supports up to 10,000 keywords, and costs $0.10 per hour of audio. Microsoft says it transcribes an hour of audio in under 6 seconds and ranks first on several benchmarks. It is available through Microsoft Foundry, OpenRouter, Microsoft Labs, and Vercel.",
+        "why_it_matters": "Speech to text is a building block for meeting notes, call center tools, and captions. Better speed, lower cost, and better speaker labeling (diarization means working out who said what) make these products easier to build. These are Microsoft's own claims, so independent testing will tell more.",
+        "what_it_means_for_you": "This is a cheap, easy tool you can try in a side project, such as a meeting summarizer or podcast captioner. It is available through services developers already use, like OpenRouter and Vercel. Learning to wire a speech model into an app is a practical skill that is useful in many jobs."
+      },
+      "anchor": "microsoft-releases-mai-transcribe-2-5-a-new-speech"
+    },
+    {
+      "id": 13,
+      "category": "AI Agents & Automation",
+      "headline": "Datasette Agent, an AI assistant for exploring and analyzing data in SQLite databases, is demonstrated in a new video.",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison",
+      "published": "2026-12-05T23:57:34+00:00",
+      "explained": {
+        "what_happened": "Simon Willison shared a video introduction to Datasette Agent, an AI assistant that helps analyze and explore data in a SQLite database. The demo also shows it working with Datasette Charts, including asking the agent to add notes to a chart explaining a gap in the data. A preview instance can be tried by signing in with GitHub.",
+        "why_it_matters": "It is an example of AI helping people ask questions of their data in plain language instead of writing every query by hand. The text is short, so there is not much more to say.",
+        "what_it_means_for_you": "SQLite is a common, beginner-friendly database, so this is an easy tool to try on your own data. It is a good small way to see how an AI assistant can sit on top of a database. It is a nice-to-know rather than a must-know."
+      },
+      "anchor": "datasette-agent-an-ai-assistant-for-exploring-and-analyzing"
+    },
+    {
+      "id": 6,
+      "category": "AI Research & Breakthroughs",
+      "headline": "Clay Mathematics Institute calls Anthropic researcher's verified Riemann proof historic but withholds the $1M prize pending human review.",
+      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "source": "The Decoder",
+      "published": "2026-12-06T13:00:23+00:00",
+      "explained": {
+        "what_happened": "The Clay Mathematics Institute responded to a proof of the Riemann hypothesis by Anthropic mathematician Levent Alpöge, which has been formally verified. The institute called it a moment of enormous historic significance. But it says formal verification alone is not enough to win the $1 million prize. Mathematicians must also understand the proof, and it must gain broad acceptance.",
+        "why_it_matters": "The prize rules were written when computers were far weaker and formal proof checking was less advanced. The institute says it is keeping its principles despite the big jump in AI power. So a machine-checked proof is not yet the same as a result people trust and understand. The institute expects the work of understanding it to be arduous.",
+        "what_it_means_for_you": "This is mostly a story to watch, not something that changes your day-to-day work. It does show that checking a result by machine and understanding it as a human are two different jobs. Think of a calculator that gives the right answer but cannot explain why. If you are curious about proof assistants, learning one like Lean is a niche but real skill."
+      },
+      "anchor": "clay-mathematics-institute-calls-anthropic-researcher-s"
+    },
+    {
+      "id": 9,
+      "category": "AI Research & Breakthroughs",
+      "headline": "An OpenAI model reportedly disproved the generalized Poincaré conjecture, with one proof approach verified in Lean.",
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "source": "The Decoder",
+      "published": "2026-12-06T09:57:43+00:00",
+      "explained": {
+        "what_happened": "OpenAI says its AI model disproves the smooth four-dimensional Poincaré conjecture, a long-standing open problem in topology. The company shared six manuscripts dated Dec. 4, including a preprint on alphaXiv. Independent review is still pending, though one of the team's two arguments appears to have been verified in Lean, a proof assistant. Nature also reports that Anthropic researcher Levent Alpöge has similar results that are not yet published online.",
+        "why_it_matters": "If the claim holds up, it would close a chapter in topology that has run for more than a century. It would also be a second major math claim tied to AI, with two rival labs appearing to reach similar results. Expert review will decide how much of this stands.",
+        "what_it_means_for_you": "For a software career, this is far from your daily work. The useful lesson is that claims from AI labs need checking, and tools like Lean are how that checking can be done. Treat it as interesting background, not a reason to change what you study."
+      },
+      "anchor": "an-openai-model-reportedly-disproved-the-generalized-poincar"
+    },
+    {
+      "id": 8,
+      "category": "AI Research & Breakthroughs",
+      "headline": "Stanford researchers transferred internal signals between 12 language models, suggesting a shared universal space for knowledge.",
+      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+      "source": "The Decoder",
+      "published": "2026-12-06T11:10:17+00:00",
+      "explained": {
+        "what_happened": "Stanford researchers moved certain internal signals from one language model to another without retraining either one. They tested 12 models from eight families, ranging from 1.5 billion to 27 billion parameters. The text says this could eventually make it easier for models to share knowledge or help each other recall facts, but for now it is basic research.",
+        "why_it_matters": "It hints that different models may store knowledge in similar ways, like different languages describing the same world. If that holds, models might one day share what they know directly. The source is thin, so it is too early to say how far this goes.",
+        "what_it_means_for_you": "This barely matters for you right now. It is early research, not a tool you can use. If you like understanding how models work inside, it is a good thread to follow."
+      },
+      "anchor": "stanford-researchers-transferred-internal-signals-between-12"
+    },
+    {
+      "id": 10,
+      "category": "AI Research & Breakthroughs",
+      "headline": "Ai2's 4B-parameter DR Tulu 2 research agent, trained in a $17.52 simulated search environment, beat larger open rivals on nine of 10 tests.",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "source": "The Decoder",
+      "published": "2026-12-06T09:47:05+00:00",
+      "explained": {
+        "what_happened": "Ai2 released DR Tulu 2, a 4-billion-parameter research agent, which beat every other open research agent it was compared with on nine of 10 tests. It was trained in a simulated search environment that cost $17.52 to build. Running the same training queries through a commercial search API would have cost about $4,548. Agents trained in the simulation also scored 38.2 on the real web, versus 35.4 for agents trained on the live web.",
+        "why_it_matters": "Training on the live web is slow and expensive because every search costs money and takes time. A practice setup that is fast and cheap lets agents take far more steps per task. It also shows a small model can beat much larger ones when trained well. Think of a flight simulator that is cheaper and faster than real flights, yet produces better pilots.",
+        "what_it_means_for_you": "This shows that good training setups can matter as much as model size, and that small open models can be competitive. That makes serious AI work more reachable for students and small teams without huge budgets. If you want a project idea, building a small simulated environment to test an agent is a realistic one."
+      },
+      "anchor": "ai2-s-4b-parameter-dr-tulu-2-research-agent-trained-in-a-17"
+    },
+    {
+      "id": 2,
+      "category": "AI Government & Regulations",
+      "headline": "Attorney General Todd Blanche says on Sunday news shows he does not think Nvidia committed any crimes.",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-06T20:29:22+00:00",
+      "explained": {
+        "what_happened": "U.S. Attorney General Todd Blanche said on several Sunday news shows that he has seen no evidence that Nvidia is breaking criminal laws. This follows Jensen Huang's appearances before the House and Senate this week, where some lawmakers criticized him. Blanche said the Justice Department is running multiple investigations into how servers get to China.",
+        "why_it_matters": "Nvidia makes the chips that most AI systems run on, so questions about where those chips end up are important. The story shows the political pressure around AI hardware and national security. The text gives only a short view, so the full picture is not clear.",
+        "what_it_means_for_you": "This has little direct effect on your skills or job search. It is a reminder that AI hardware is tied up in politics and rules, which can affect costs and supply over time. You can follow it as industry background."
+      },
+      "anchor": "attorney-general-todd-blanche-says-on-sunday-news-shows-he"
+    },
+    {
+      "id": 20,
+      "category": "AI Government & Regulations",
+      "headline": "Brazil sends Google a bill over fake AI doctors appearing on YouTube.",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "source": "Hacker News",
+      "published": "2026-12-05T21:20:56+00:00",
+      "explained": {
+        "what_happened": "A headline says Brazil sent Google a bill over fake AI doctors appearing on YouTube. The supplied text only says the post got 197 points and 89 comments on Hacker News. No further details are given.",
+        "why_it_matters": "From the headline alone, it suggests governments are starting to hold platforms responsible for harmful AI-made content. We cannot say more without the article.",
+        "what_it_means_for_you": "The details are not available, so there is not much to take from it yet. In general, it is a reminder that building tools that make convincing fake content comes with legal and ethical risk."
+      },
+      "anchor": "brazil-sends-google-a-bill-over-fake-ai-doctors-appearing-on"
+    },
+    {
+      "id": 15,
+      "category": "AI Jobs & Career Opportunities",
+      "headline": "The OpenAI Foundation is funding nonprofit AI jobs.",
+      "url": "https://www.theneurondaily.com/p/openai-foundation-funds-nonprofit-ai-jobs",
+      "source": "The Neuron",
+      "published": "2026-12-06T18:30:00+00:00",
+      "explained": {
+        "what_happened": "The OpenAI Foundation committed $100 million to Frontier for All, a program that funds two-year AI engineering jobs at nonprofits. The Foundation screens candidates and pairs them with OpenAI mentors, while the nonprofits do the hiring and choose the work. Thirty organizations were invited to host the first group, and applications close January 6.",
+        "why_it_matters": "It puts engineers inside organizations that serve people directly, such as farmers, parents, and corrections staff. This style of working, with an engineer sitting beside the people doing the job, is called forward-deployed engineering. Similar programs are appearing across other companies.",
+        "what_it_means_for_you": "This is a real job path for early-career engineers who want meaningful work. The program is built around fitting software to messy real-world needs, so people skills and curiosity about the problem count as much as coding. Check the January 6 deadline and the eligibility details if it interests you, since the text does not list them."
+      },
+      "anchor": "the-openai-foundation-is-funding-nonprofit-ai-jobs"
+    },
+    {
+      "id": 11,
+      "category": "AI Security & Safety",
+      "headline": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks after their unreleased models found weaknesses.",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "source": "CNBC Tech",
+      "published": "2026-12-06T10:24:14+00:00",
+      "explained": {
+        "what_happened": "OpenAI and Anthropic said in a joint statement that they are speeding up their move to newer cryptography standards, now aiming for the first half of 2027, with critical systems finishing earlier. They said their researchers found weaknesses in some of the cryptography that protects the internet while testing unreleased models. They say the weaknesses are not an immediate threat to the public, and they reported them to the U.S. government. They are also restricting access to the findings and tightening security around their most capable models.",
+        "why_it_matters": "It shows that AI models are getting good enough at math to find real weaknesses in security systems. The labs say they test these abilities before release. The news also hit markets, with bitcoin falling to its lowest level since January 2024. The companies say the newer standards rely on different math that does not share the same weaknesses.",
+        "what_it_means_for_you": "Security basics are getting more important, including knowing which encryption your software uses and how to update it. Moving to new standards is slow work, and companies will need people who can do it carefully. Knowing the basics of cryptography and the term post-quantum cryptography, meaning encryption built to resist future quantum computers, can help your resume."
+      },
+      "anchor": "openai-and-anthropic-say-they-are-speeding-up-efforts-to"
+    },
+    {
+      "id": 7,
+      "category": "AI Security & Safety",
+      "headline": "Pangram's CEO says its AI detector is not infallible, with only 65 percent accuracy on mixed human-AI writing in its own tests.",
+      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+      "source": "The Decoder",
+      "published": "2026-12-06T11:44:43+00:00",
+      "explained": {
+        "what_happened": "Pangram's CEO Max Spero warned that people trust its AI detector too much. Pangram is very good at spotting fully human text, with a false positive rate of one in 10,000 by his estimate. But in its own tests it correctly labeled only 65.17 percent of mixed human and AI texts. Computer scientist Eric S. Raymond criticized the tool after a post he wrote was flagged and rejected by LessWrong.",
+        "why_it_matters": "Most real writing today is a mix of human work and AI help, and that is where the detector is weakest. A wrong score can unfairly accuse someone. The company's own CEO admitting the limits is a strong signal to be careful.",
+        "what_it_means_for_you": "Do not treat an AI detector score as proof, whether it is used on you or by you. If you use AI to help with school work or writing, check the rules on disclosure and keep your drafts as evidence of your own work. In your own projects, avoid building features that make hard accusations from a single score."
+      },
+      "anchor": "pangram-s-ceo-says-its-ai-detector-is-not-infallible-with"
+    }
+  ],
+  "stats": {
+    "sources_total": 42,
+    "sources_ok": 41,
+    "failed_sources": [
+      "FTC"
+    ],
+    "fetched": 42,
+    "candidates": 28,
+    "ranked": 11,
+    "selected": 11
+  }
+}
