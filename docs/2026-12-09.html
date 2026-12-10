@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AI Briefing · Wednesday, December 9, 2026</title>
+<style>
+:root { --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6b6b70; --accent:#2457d6; --card:#ffffff; --line:#e6e6e3; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121214; --fg:#ececee; --muted:#9a9aa2; --accent:#8fb0ff; --card:#1b1b1f; --line:#2c2c31; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--fg);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 8px 0 4px; }
+h2.cat { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 40px 0 8px; }
+.sub { color: var(--muted); margin: 0 0 24px; }
+nav.top { font-size: .95rem; }
+ul.toc { padding-left: 1.1em; margin: 6px 0 0; }
+ul.toc li { margin: 4px 0; }
+section.story { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 20px; margin: 12px 0; scroll-margin-top: 16px; }
+section.story:target { outline: 2px solid var(--accent); }
+section.story h3 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 4px; }
+.meta { color: var(--muted); font-size: .9rem; margin-bottom: 12px; }
+h4 { font-size: .95rem; margin: 14px 0 2px; }
+p { margin: 0 0 6px; }
+ul.days { padding-left: 1.2em; }
+ul.days li { margin: 6px 0; }
+footer { color: var(--muted); font-size: .85rem; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="index.html">&larr; All briefings</a></nav>
+<h1>AI Briefing</h1>
+<p class="sub">Wednesday, December 9, 2026 · 28 stories, explained in plain English</p>
+<ul class="toc">
+  <li><a href="#google-releases-nano-banana-3-an-updated-image-generation">Google releases Nano Banana 3, an updated image generation model focused on editing.</a></li>
+  <li><a href="#openai-says-an-internal-model-doubled-its-score-on-unseen">OpenAI says an internal model doubled its score on unseen engineering design tasks with more reasoning time.</a></li>
+  <li><a href="#meta-brings-its-muse-ai-assistant-to-messenger">Meta brings its Muse AI assistant to Messenger.</a></li>
+  <li><a href="#google-rolls-out-its-gemini-business-agent-worldwide">Google rolls out its Gemini business agent worldwide, supporting Claude and OpenAI models and launching &#39;Minis&#39; AI teammates.</a></li>
+  <li><a href="#langchain-launches-langsmith-managed-agents-for-building-and">LangChain launches LangSmith Managed Agents for building and deploying persistent agents on any model provider.</a></li>
+  <li><a href="#yc-backed-agentphone-raises-4-5m-to-give-ai-agents-their-own">YC-backed AgentPhone raises $4.5M to give AI agents their own phone numbers.</a></li>
+  <li><a href="#google-lets-ai-ultra-subscribers-use-gemini-4-directly-in">Google lets AI Ultra subscribers use Gemini 4 directly in eligible third-party coding agents.</a></li>
+  <li><a href="#hercules-from-the-founder-who-sold-fig-to-amazon-raises-41m">Hercules, from the founder who sold Fig to Amazon, raises $41M to bring vibe coding to businesses.</a></li>
+  <li><a href="#world-mechanics-launches-with-30m-to-study-how-neural">World Mechanics launches with $30M to study how neural networks understand the physical world for robots.</a></li>
+  <li><a href="#former-x-product-chief-launches-foil-a-startup-to-help">Former X product chief launches Foil, a startup to help companies tell good bots from bad bots.</a></li>
+  <li><a href="#mazda-and-openai-explore-ai-agents-that-simulate-crash">Mazda and OpenAI explore AI agents that simulate crash components and aerodynamics for automotive design.</a></li>
+  <li><a href="#openai-publishes-research-estimating-the-energy-water-and">OpenAI publishes research estimating the energy, water and emissions used by ChatGPT and Codex queries.</a></li>
+  <li><a href="#epoch-ai-finds-gemini-4-carbon-gains-from-practice">Epoch AI finds Gemini 4 Carbon gains from practice approaching 80 percent of the human learning gain on a board game.</a></li>
+  <li><a href="#openai-s-chatgpt-text-watermark-detects-about-90-percent-of">OpenAI&#39;s ChatGPT text watermark detects about 90 percent of unedited samples but degrades sharply with edits.</a></li>
+  <li><a href="#nvidia-s-10-q-warns-of-export-compliance-china-sales-and">Nvidia&#39;s 10-Q warns of export compliance, China sales and neocloud problems.</a></li>
+  <li><a href="#unsealed-texts-reveal-an-alleged-role-in-the-first-us">Unsealed texts reveal an alleged role in the first US charges over smuggling Nvidia chips to China.</a></li>
+  <li><a href="#chamath-palihapitiya-bets-hundreds-of-millions-on-arizona-as">Chamath Palihapitiya bets hundreds of millions on Arizona as the next AI data center hub.</a></li>
+  <li><a href="#ai-drug-discovery-startup-valkai-reaches-a-1-5b-valuation">AI drug discovery startup Valkai reaches a $1.5B valuation with backing from Sequoia, Index and a16z.</a></li>
+  <li><a href="#broadcom-beats-earnings-and-issues-strong-guidance-as-ai">Broadcom beats earnings and issues strong guidance as AI chip sales jump 245%.</a></li>
+  <li><a href="#citadel-securities-and-ramp-research-suggests-ai-s-jevons">Citadel Securities and Ramp research suggests AI&#39;s Jevons paradox, which justified infrastructure spending, is weakening.</a></li>
+  <li><a href="#sen-hawley-introduces-a-data-center-moratorium-bill-the">Sen. Hawley introduces a data center moratorium bill, the first from a Republican.</a></li>
+  <li><a href="#nist-drafts-a-super-intelligence-risk-management-framework-2">NIST drafts a Super Intelligence Risk Management Framework 2.0 and seeks public comment.</a></li>
+  <li><a href="#the-cia-is-reportedly-sharing-top-secret-intelligence-on">The CIA is reportedly sharing top-secret intelligence on China&#39;s AI research with US AI companies for the first time.</a></li>
+  <li><a href="#ceos-of-jpmorgan-goldman-sachs-and-ibm-will-attend-a-white">CEOs of JPMorgan, Goldman Sachs and IBM will attend a White House AI security roundtable.</a></li>
+  <li><a href="#openai-and-moonshot-add-in-chat-warnings-and-temporary">OpenAI and Moonshot add in-chat warnings and temporary account pauses to ChatGPT to prevent violence-related harm.</a></li>
+  <li><a href="#a-court-filing-says-chatgpt-generated-violent-school">A court filing says ChatGPT generated violent school-shooting narratives for the Tumbler Ridge shooter.</a></li>
+  <li><a href="#fbi-warns-hackers-can-strike-in-under-three-hours-as-ai">FBI warns hackers can strike in under three hours as AI speeds up attacks.</a></li>
+  <li><a href="#sacr-finds-companies-remain-weeks-behind-ai-driven-attackers">SACR finds companies remain weeks behind AI-driven attackers on fixing vulnerabilities.</a></li>
+</ul>
+<h2 class="cat">AI Models &amp; Releases</h2>
+<section class="story" id="google-releases-nano-banana-3-an-updated-image-generation">
+  <h3>Google releases Nano Banana 3, an updated image generation model focused on editing.</h3>
+  <div class="meta"><a href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/" rel="noopener">Latent Space</a> · <a href="#google-releases-nano-banana-3-an-updated-image-generation">link</a></div>
+  <h4>What happened</h4>
+  <p>Google DeepMind released Nano Banana 3, an image model built mainly for editing rather than just generating pictures. It can isolate objects, split a scene into layers, make transparent backgrounds and output editable SVG files. It is free in the Gemini app and available in the Gemini API starting at $0.034 per 1K image. Adobe, Figma and others are launch partners.</p>
+  <h4>Why it matters</h4>
+  <p>Early image models made a picture you could only redo from scratch. Being able to change one small thing without losing the rest is a big step toward usable design tools. The source suggests this puts pressure on tools like Adobe, even though Adobe is also a partner.</p>
+  <h4>What it means for you</h4>
+  <p>You can try it through the Gemini API, and the SVG and layer outputs are handy for building design or web features. If you build apps with images, editing through chat is now something you can plug in. If you do not work with images, it barely affects you.</p>
+</section>
+<section class="story" id="openai-says-an-internal-model-doubled-its-score-on-unseen">
+  <h3>OpenAI says an internal model doubled its score on unseen engineering design tasks with more reasoning time.</h3>
+  <div class="meta"><a href="https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/" rel="noopener">The Decoder</a> · <a href="#openai-says-an-internal-model-doubled-its-score-on-unseen">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI trained an internal model to use simulations to improve designs in areas like fluid mechanics, structural mechanics and robotics. It was tested on tasks it had not seen, such as reducing a car&#39;s drag, designing a bicycle frame and building a robotic hand. With more time to reason, its average score rose from 0.26 to 0.52, while a model called Astra stayed between 0.21 and 0.25. It is unclear whether Astra trained on similar tasks.</p>
+  <h4>Why it matters</h4>
+  <p>It suggests that giving a model more thinking time can help with real engineering problems, not just text. But the comparison may not be fair, since we do not know how much of the gain came from the specialized training. Treat it as an early claim from the company itself.</p>
+  <h4>What it means for you</h4>
+  <p>This is a research claim about an internal model, so it changes nothing about your tools or job search today. It hints that AI working alongside simulation software may become part of engineering work later. For now, just keep it in mind.</p>
+</section>
+<section class="story" id="meta-brings-its-muse-ai-assistant-to-messenger">
+  <h3>Meta brings its Muse AI assistant to Messenger.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/" rel="noopener">TechCrunch AI</a> · <a href="#meta-brings-its-muse-ai-assistant-to-messenger">link</a></div>
+  <h4>What happened</h4>
+  <p>Meta&#39;s AI agent Muse is coming to Messenger, both in the Messenger app and on Facebook. It was already in Instagram DMs and WhatsApp. Meta says more than 10 million people use Muse, shopping is the most popular use, and Mark Zuckerberg says it is still very costly to run but the company aims to cut costs by more than 10 times in the next year.</p>
+  <h4>Why it matters</h4>
+  <p>Meta is putting the agent inside apps people already use instead of asking them to download something new. That gives it a large potential audience. The cost problem shows that running AI for huge numbers of people is still expensive.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly a consumer story and has little direct effect on you. The useful lesson is that AI agents are moving into chat apps, so chat-based interfaces are likely to be common places to build. Cost efficiency is also a real engineering concern.</p>
+</section>
+<h2 class="cat">AI Agents &amp; Automation</h2>
+<section class="story" id="google-rolls-out-its-gemini-business-agent-worldwide">
+  <h3>Google rolls out its Gemini business agent worldwide, supporting Claude and OpenAI models and launching &#39;Minis&#39; AI teammates.</h3>
+  <div class="meta"><a href="https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/" rel="noopener">The Decoder</a> · <a href="#google-rolls-out-its-gemini-business-agent-worldwide">link</a></div>
+  <h4>What happened</h4>
+  <p>Google began rolling out its Gemini business agent worldwide. It works with Google Workspace and can connect to Microsoft 365, Salesforce and Slack. It picks a model for each task on its own, using smaller Gemini models or Anthropic&#39;s Claude if an administrator turns that on, with OpenAI models coming on a trial basis from December 14. Google also launched &#34;Minis&#34;, helper assistants that handle jobs like preparing client briefings and logging expenses.</p>
+  <h4>Why it matters</h4>
+  <p>Google is letting rival companies&#39; models run inside its own product. That suggests businesses want to choose the best model for each job instead of being tied to one company. Think of a kitchen that hires chefs from different restaurants and sends each dish to whoever cooks it best.</p>
+  <h4>What it means for you</h4>
+  <p>Skills that connect an AI agent to tools like Slack, Salesforce or Workspace are becoming more useful than loyalty to one model. Team Minis get their own email addresses and can join group chats, so you may soon work alongside AI teammates. For now it is a business product, so it matters more for the jobs you might apply to than for your own projects.</p>
+</section>
+<section class="story" id="langchain-launches-langsmith-managed-agents-for-building-and">
+  <h3>LangChain launches LangSmith Managed Agents for building and deploying persistent agents on any model provider.</h3>
+  <div class="meta"><a href="https://www.langchain.com/blog/langsmith-managed-agents" rel="noopener">LangChain</a> · <a href="#langchain-launches-langsmith-managed-agents-for-building-and">link</a></div>
+  <h4>What happened</h4>
+  <p>LangChain launched LangSmith Managed Agents, a service for building and running agents that keep working in the background over long periods. You can sketch an agent in plain language in LangSmith Studio, then extend it with Python or TypeScript. It works with any model provider, connects to places like Slack and Gmail, and includes safety controls such as kill switches and audit logs. New subscribers get free access to LangSmith Plus through the end of the year.</p>
+  <h4>Why it matters</h4>
+  <p>Building an always-on agent means solving many boring problems, like memory, schedules, crash recovery and permissions. This product bundles those so teams do not build them from scratch. It is like renting a fully equipped kitchen instead of building one before you can cook.</p>
+  <h4>What it means for you</h4>
+  <p>If you want to learn agent building, the free access through the end of the year is a cheap way to try it, and Python or TypeScript are the languages it uses. Knowing ideas like durable state, approvals and guardrails will help you stand out. It is one tool among many, so learn the ideas more than this specific product.</p>
+</section>
+<section class="story" id="yc-backed-agentphone-raises-4-5m-to-give-ai-agents-their-own">
+  <h3>YC-backed AgentPhone raises $4.5M to give AI agents their own phone numbers.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/" rel="noopener">TechCrunch AI</a> · <a href="#yc-backed-agentphone-raises-4-5m-to-give-ai-agents-their-own">link</a></div>
+  <h4>What happened</h4>
+  <p>AgentPhone, a startup from Y Combinator, raised $4.5 million in seed funding. It gives AI agents their own phone numbers so they can make calls and send texts, including over SMS, iMessage and WhatsApp, without a human setting things up. It launched in April and says agents now make over a million calls and texts per day. It has 7,500 customers, about 25% of them paying, and works in the U.S., Canada and the U.K.</p>
+  <h4>Why it matters</h4>
+  <p>Phone systems were built for people, so agents needed a human to sign them up. This startup builds one service that handles that, including compliance. It shows that agents are creating demand for a new kind of basic infrastructure.</p>
+  <h4>What it means for you</h4>
+  <p>If you build agents that need to contact real people, services like this let you add calling and texting through one web API. The founders say a developer can paste a prompt into an agent and it signs itself up. It is a good example of a small, practical niche where a young team can build something useful.</p>
+</section>
+<h2 class="cat">AI Coding &amp; Developer Tools</h2>
+<section class="story" id="google-lets-ai-ultra-subscribers-use-gemini-4-directly-in">
+  <h3>Google lets AI Ultra subscribers use Gemini 4 directly in eligible third-party coding agents.</h3>
+  <div class="meta"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" rel="noopener">Google AI</a> · <a href="#google-lets-ai-ultra-subscribers-use-gemini-4-directly-in">link</a></div>
+  <h4>What happened</h4>
+  <p>Google started a pilot letting Google AI Ultra subscribers use Gemini 4 models inside eligible third-party coding tools, including Amp, OpenCode, OpenClaw and Pi. It runs through January 9, 2027. Subscribers get a separate monthly allowance, and if it runs out they can connect a Gemini API key. The connection can only run model requests and cannot see Gmail, Drive or chats.</p>
+  <h4>Why it matters</h4>
+  <p>Until now, a personal subscription mostly worked inside the company&#39;s own tools. Letting it work in other coding agents gives users more choice and helps Google compete for developers. It is only a short pilot, and Google says it may change.</p>
+  <h4>What it means for you</h4>
+  <p>If you already pay for Ultra and use one of these tools, you can try Gemini 4 in them at no extra charge from Google. The pilot only covers personal Gmail accounts and not work or commercial code, so most students will not be affected. Do not use unofficial plugins or reuse an Antigravity login, which Google says breaks its terms.</p>
+</section>
+<h2 class="cat">AI Startups &amp; Y Combinator</h2>
+<section class="story" id="hercules-from-the-founder-who-sold-fig-to-amazon-raises-41m">
+  <h3>Hercules, from the founder who sold Fig to Amazon, raises $41M to bring vibe coding to businesses.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/" rel="noopener">TechCrunch AI</a> · <a href="#hercules-from-the-founder-who-sold-fig-to-amazon-raises-41m">link</a></div>
+  <h4>What happened</h4>
+  <p>Hercules, founded by Brendan Falk, who sold his startup Fig to Amazon, raised a $41 million Series A led by General Catalyst. It uses AI chat to help existing businesses, such as those in construction, logistics and manufacturing, build software like CRM and supply chain systems. It built its own hosting, payments, email and other infrastructure, and customers can export their code. Falk says some apps have over a million lines of code.</p>
+  <h4>Why it matters</h4>
+  <p>Many vibe-coding startups focus on people building new apps, and two of them, Anything and Rocket, recently announced they are shutting down. Hercules is betting that serving real businesses with steady needs is a safer path. It aims to compete with big enterprise software firms like Salesforce and SAP.</p>
+  <h4>What it means for you</h4>
+  <p>It shows that AI-generated business software is a growing area, and the code is still real code that someone must maintain. Skills in reading, testing and fixing generated code stay valuable. It also shows that many companies want custom tools, which could mean work for people who understand both code and business needs.</p>
+</section>
+<section class="story" id="world-mechanics-launches-with-30m-to-study-how-neural">
+  <h3>World Mechanics launches with $30M to study how neural networks understand the physical world for robots.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/" rel="noopener">TechCrunch AI</a> · <a href="#world-mechanics-launches-with-30m-to-study-how-neural">link</a></div>
+  <h4>What happened</h4>
+  <p>World Mechanics launched with a $30 million pre-seed round led by a16z. It does interpretability research, which means looking inside a neural network to see how it works, but for AI that controls robots instead of text models. In one example, the team found that a model seems to represent direction on a sphere in 60 dimensions. They are working with companies in security, healthcare and aerospace.</p>
+  <h4>Why it matters</h4>
+  <p>As robots are controlled by neural networks instead of fixed rules, it is harder to be sure they will behave safely. Looking inside the model can show whether it is still tracking something, like a hidden artery in surgery, when the camera cannot see it. It is like checking an engine&#39;s parts instead of only watching how the car drives.</p>
+  <h4>What it means for you</h4>
+  <p>Interpretability is a small but growing research area, and this shows it expanding beyond language models. If it interests you, a strong grounding in math and machine learning would matter more than app skills. For most early-career engineers, it is a niche to watch rather than a job market today.</p>
+</section>
+<section class="story" id="former-x-product-chief-launches-foil-a-startup-to-help">
+  <h3>Former X product chief launches Foil, a startup to help companies tell good bots from bad bots.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/" rel="noopener">TechCrunch AI</a> · <a href="#former-x-product-chief-launches-foil-a-startup-to-help">link</a></div>
+  <h4>What happened</h4>
+  <p>Nikita Bier, a former head of product at X, co-founded a startup called Foil with Alan Meier, who used to lead fraud and identity at Plaid. Foil offers Foil Detection, fraud detection software for businesses, and Foil Agent Browser, a tool that lets agents move around the web without being blocked. It competes with others, including World, the project linked to Sam Altman.</p>
+  <h4>Why it matters</h4>
+  <p>Websites have long assumed humans are good and bots are bad, but useful AI agents now act for people. Companies need a way to let helpful agents in while blocking fraud. This sorting problem is becoming a real business area.</p>
+  <h4>What it means for you</h4>
+  <p>If you build agents that browse or buy things, expect to run into bot defenses. Security, fraud detection and identity are areas with real demand. The text says little about how the products work, so this is mostly a trend to watch.</p>
+</section>
+<h2 class="cat">AI Business &amp; Industry Adoption</h2>
+<section class="story" id="mazda-and-openai-explore-ai-agents-that-simulate-crash">
+  <h3>Mazda and OpenAI explore AI agents that simulate crash components and aerodynamics for automotive design.</h3>
+  <div class="meta"><a href="https://openai.com/index/mazda-openai-automotive-design-astra" rel="noopener">OpenAI</a> · <a href="#mazda-and-openai-explore-ai-agents-that-simulate-crash">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI worked with Mazda&#39;s crash safety and aerodynamics teams to test an AI agent called Astra on car design. For a crash can, the part that crumples behind the bumper, Astra ran dozens of simulated iterations and found a shape that absorbed nearly twice the energy of the starting block, while weighing less. For a nose panel, it tested dozens of designs in about 24 hours and cut a local airflow loss measure by 12.8 percent.</p>
+  <h4>Why it matters</h4>
+  <p>It shows AI agents using real engineering software, such as design and simulation tools, to loop through design, test and improve steps on their own. The nose result also shows the limit. In a fuller simulation, total drag went up because the change disrupted airflow at the rear. That led OpenAI to try teams of agents for whole-vehicle design.</p>
+  <h4>What it means for you</h4>
+  <p>The work is less about the AI and more about connecting it to existing tools and rules, which OpenAI did by packaging Mazda&#39;s guidelines into Codex skills. Skills in scripting, automation and working with simulation or engineering software could become more useful. Engineers still had to check the results and explain the surprise, so human judgment stays central.</p>
+</section>
+<h2 class="cat">AI Research &amp; Breakthroughs</h2>
+<section class="story" id="openai-publishes-research-estimating-the-energy-water-and">
+  <h3>OpenAI publishes research estimating the energy, water and emissions used by ChatGPT and Codex queries.</h3>
+  <div class="meta"><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use" rel="noopener">OpenAI</a> · <a href="#openai-publishes-research-estimating-the-energy-water-and">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI published an estimate of the electricity, water and emissions used to answer ChatGPT and Codex queries in July 2026. It used real requests and records from the data centers that handled them. The typical query used 0.33 watt-hours, about 15 seconds of TV, while the average was 2.9 watt-hours because a few long, demanding jobs pull the average up.</p>
+  <h4>Why it matters</h4>
+  <p>Earlier public estimates were far apart, from a bottle of water per email to five drops per prompt. This is because studies measure different things, such as only the data center or also the power plants that supply it. OpenAI says this is the first industry study to count both the water used at data centers and the water used to generate the electricity. It is still a company reporting on itself, so it is one data point and not the last word.</p>
+  <h4>What it means for you</h4>
+  <p>The big lesson is that cost depends on the query. Asking for a recipe is cheap, while heavy coding jobs cost far more, a bit like a short drive versus a long road trip. If you build apps on top of AI, expect that long, multi-step tasks are what drive up the bill and the footprint. Otherwise, this barely changes your day-to-day work.</p>
+</section>
+<section class="story" id="epoch-ai-finds-gemini-4-carbon-gains-from-practice">
+  <h3>Epoch AI finds Gemini 4 Carbon gains from practice approaching 80 percent of the human learning gain on a board game.</h3>
+  <div class="meta"><a href="https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/" rel="noopener">The Decoder</a> · <a href="#epoch-ai-finds-gemini-4-carbon-gains-from-practice">link</a></div>
+  <h4>What happened</h4>
+  <p>Epoch AI tested how much AI models improve after practicing a board game called Earthborne Rangers. After eight unscored practice rounds, Gemini 4 Carbon completed 7.2 more objectives, while 13 human players averaged nine more. Other models gained less, such as 5.0 for Gemini 4 Neon and 4.4 for Claude Fable 5.2.</p>
+  <h4>Why it matters</h4>
+  <p>It suggests newer models are getting better at learning from experience within a single session. They do this by keeping useful notes, like which cards are strong, and checking those notes later. The test has limits, because the models&#39; internal settings stay fixed. So it shows how well they collect facts, not that their playing skill truly grows.</p>
+  <h4>What it means for you</h4>
+  <p>Notes and memory are becoming a key part of how AI agents work, a bit like a player keeping a good notebook. If you build agent tools, good note-taking and checking of those notes is a practical design skill. For most students, this is an interesting research result and not something that changes your job prospects yet.</p>
+</section>
+<section class="story" id="openai-s-chatgpt-text-watermark-detects-about-90-percent-of">
+  <h3>OpenAI&#39;s ChatGPT text watermark detects about 90 percent of unedited samples but degrades sharply with edits.</h3>
+  <div class="meta"><a href="https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/" rel="noopener">The Decoder</a> · <a href="#openai-s-chatgpt-text-watermark-detects-about-90-percent-of">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI&#39;s textGrain watermark, a hidden pattern in the words an AI picks, found about 90 percent of unedited GPT-5.4 texts in a new study. After 20 percent of the words were deleted at random, detection fell to 47.26 percent. Replacing about 6 percent of words with synonyms still left detection at 80.37 percent. The code is open under the Apache License 2.0.</p>
+  <h4>Why it matters</h4>
+  <p>Policymakers likely expect watermarks to survive edits, and these numbers suggest they do not do so reliably. The article argues OpenAI has little reason to push harder, since in a 2023 survey nearly 30 percent of ChatGPT users said they would use it less if it added watermarks and a competitor did not. OpenAI made its watermark mandatory only in the EU.</p>
+  <h4>What it means for you</h4>
+  <p>Do not count on watermarks to prove whether text was written by AI, and do not assume a lack of one proves a human wrote it. If you work on AI text detection, the open code gives you something to study and test. For most students, the practical point is that school and workplace rules about AI writing will keep relying on people and policy, not on a perfect tool.</p>
+</section>
+<h2 class="cat">AI Hardware &amp; Infrastructure</h2>
+<section class="story" id="nvidia-s-10-q-warns-of-export-compliance-china-sales-and">
+  <h3>Nvidia&#39;s 10-Q warns of export compliance, China sales and neocloud problems.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/" rel="noopener">TechCrunch AI</a> · <a href="#nvidia-s-10-q-warns-of-export-compliance-china-sales-and">link</a></div>
+  <h4>What happened</h4>
+  <p>Nvidia filed its delayed quarterly report with the US financial regulator, listing 11 risk warnings, up from three the quarter before. The warnings cover weak internal financial controls, possible export-rule fines, trouble with smaller cloud partners that it may have to back financially, a review of government security clearances, and lawsuits from investors. It also reported $2.4 billion of revenue from China-bound H200 chips, but took a $0.4 billion loss on leftover stock, and it can no longer sell those chips to China at all.</p>
+  <h4>Why it matters</h4>
+  <p>Nvidia&#39;s chips power most of the AI boom, so its health affects the whole industry. The report shifts from describing possible problems to admitting that some already exist. That includes smaller cloud partners that are struggling to raise money, which Nvidia has agreed to back by buying their unsold capacity.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly a story about finance and politics, and it will not change your day-to-day coding or studies. It is a useful reminder that the AI industry depends on a small number of suppliers, and that even the biggest ones face real risks. If you are job hunting, it is a reason to look at a company&#39;s finances, not just its AI buzz.</p>
+</section>
+<section class="story" id="unsealed-texts-reveal-an-alleged-role-in-the-first-us">
+  <h3>Unsealed texts reveal an alleged role in the first US charges over smuggling Nvidia chips to China.</h3>
+  <div class="meta"><a href="https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/" rel="noopener">Ars Technica AI</a> · <a href="#unsealed-texts-reveal-an-alleged-role-in-the-first-us">link</a></div>
+  <h4>What happened</h4>
+  <p>The US charged three men with helping smuggle Nvidia chips into China in violation of export controls. Prosecutors say they used front companies and fake servers, with labels and serial numbers moved from real servers onto non-working copies, to fool inspectors. Two of the men are fugitives, one is awaiting trial, and a fourth person has already pleaded guilty. Nvidia says it is cooperating, and prosecutors said they have no evidence that Nvidia or its CEO knew.</p>
+  <h4>Why it matters</h4>
+  <p>The US limits which advanced AI chips can go to China, and enforcing those limits is hard. This is the first set of US charges of this kind, and it shows how elaborate the workarounds can be. It also puts pressure on chip makers and server builders to check where their products actually end up.</p>
+  <h4>What it means for you</h4>
+  <p>This has little direct effect on your skills or job search. The one useful takeaway is that hardware supply chains and compliance are real jobs, and tracking where equipment goes is a growing concern for companies in this space.</p>
+</section>
+<section class="story" id="chamath-palihapitiya-bets-hundreds-of-millions-on-arizona-as">
+  <h3>Chamath Palihapitiya bets hundreds of millions on Arizona as the next AI data center hub.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/" rel="noopener">TechCrunch AI</a> · <a href="#chamath-palihapitiya-bets-hundreds-of-millions-on-arizona-as">link</a></div>
+  <h4>What happened</h4>
+  <p>Investor Chamath Palihapitiya and Arizona developer Anita Verma-Lallian have spent about $100 million on land in Arizona for AI data centers. They plan to spend another $500 million on properties they have in escrow. Local officials are deciding this week on zoning for one of their sites and for another project that would house a large supercomputer.</p>
+  <h4>Why it matters</h4>
+  <p>Land with enough power is becoming scarce, and it is one of the biggest obstacles for AI companies that have promised to add huge amounts of computing capacity. Debt is getting harder to raise and communities are pushing back, so these zoning votes work as a signal of whether places like Arizona can take the next wave of building. The bet is also speculative, meaning it could pay off or not.</p>
+  <h4>What it means for you</h4>
+  <p>It shows that AI is limited by physical things like land and electricity, not only by software. For you, that means jobs near AI exist in power, construction, and infrastructure planning, not just in model building. Otherwise this is an investor story and will not change your daily work.</p>
+</section>
+<h2 class="cat">AI Finance &amp; Investments</h2>
+<section class="story" id="ai-drug-discovery-startup-valkai-reaches-a-1-5b-valuation">
+  <h3>AI drug discovery startup Valkai reaches a $1.5B valuation with backing from Sequoia, Index and a16z.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/" rel="noopener">TechCrunch AI</a> · <a href="#ai-drug-discovery-startup-valkai-reaches-a-1-5b-valuation">link</a></div>
+  <h4>What happened</h4>
+  <p>Valkai, an AI drug discovery startup run by 29-year-old Vignesh Rajendran, announced a Series B round that values it at $1.5 billion. It has raised more than $250 million in total, with Index leading the round and Sequoia and a16z also backing it. Its system pulls data from separate internal systems to help design drug trials, document evidence and prepare regulatory filings. Customers include AbbVie and Bausch + Lomb.</p>
+  <h4>Why it matters</h4>
+  <p>The product is mostly about speeding up paperwork rather than discovering new molecules. Index believes it can help drugmakers reach the market months faster. The investors are well known, which shows serious interest in AI for life sciences.</p>
+  <h4>What it means for you</h4>
+  <p>It points to AI jobs in regulated industries like healthcare, where handling messy data and documents matters. Skills in data integration and careful, accurate software are useful there. Otherwise, it is a funding story that does not change much for you day to day.</p>
+</section>
+<section class="story" id="broadcom-beats-earnings-and-issues-strong-guidance-as-ai">
+  <h3>Broadcom beats earnings and issues strong guidance as AI chip sales jump 245%.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html" rel="noopener">CNBC Tech</a> · <a href="#broadcom-beats-earnings-and-issues-strong-guidance-as-ai">link</a></div>
+  <h4>What happened</h4>
+  <p>Broadcom beat expectations for its fiscal fourth quarter, with revenue of $35.44 billion and AI chip sales up 245% to $22.3 billion. It forecast revenue of $38.7 billion for the next quarter and raised its fiscal 2027 AI revenue guidance to $125 billion from $115 billion. Even so, its shares have fallen for four months, and the article says Wall Street is worried about the AI buildout.</p>
+  <h4>Why it matters</h4>
+  <p>Broadcom builds custom chips for companies including Anthropic, OpenAI, Meta and Google, so its numbers show how much money is still going into AI hardware. The article says investors are nervous about politics, Nvidia&#39;s troubles and slowing data center growth. Current demand is strong, but the stock market is worried about the future.</p>
+  <h4>What it means for you</h4>
+  <p>Strong chip demand suggests companies are still spending heavily on AI, which supports jobs in infrastructure and related fields. The market jitters are a reminder that tech hiring can shift with investor mood. You do not need to act on this, but it is useful background.</p>
+</section>
+<section class="story" id="citadel-securities-and-ramp-research-suggests-ai-s-jevons">
+  <h3>Citadel Securities and Ramp research suggests AI&#39;s Jevons paradox, which justified infrastructure spending, is weakening.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/" rel="noopener">TechCrunch AI</a> · <a href="#citadel-securities-and-ramp-research-suggests-ai-s-jevons">link</a></div>
+  <h4>What happened</h4>
+  <p>New research from Citadel Securities and the spending platform Ramp looked at how businesses pay for AI. Since late July, total spending on tokens (the small chunks of text AI models charge for) has stayed flat, even though usage jumped 89%. The average price per token fell 47% as AI companies cut prices to compete.</p>
+  <h4>Why it matters</h4>
+  <p>Many people justified huge spending on chips and data centers with the Jevons paradox, the idea that cheaper AI leads to so much extra use that total spending rises. This data suggests that cheaper prices are cancelling out the extra use, at least for now. It is not clear how much money AI companies can make from all that demand, and that makes the big spending bets look riskier.</p>
+  <h4>What it means for you</h4>
+  <p>Think of a store that cuts prices in half and sells twice as much: the shop takes in the same money as before. For you, this means AI services will likely keep getting cheaper to use, which is good if you build products on top of them. It also means the industry&#39;s finances are less certain than the hype suggests, so it is worth not betting your whole career on one company or one provider.</p>
+</section>
+<h2 class="cat">AI Government &amp; Regulations</h2>
+<section class="story" id="sen-hawley-introduces-a-data-center-moratorium-bill-the">
+  <h3>Sen. Hawley introduces a data center moratorium bill, the first from a Republican.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/" rel="noopener">TechCrunch AI</a> · <a href="#sen-hawley-introduces-a-data-center-moratorium-bill-the">link</a></div>
+  <h4>What happened</h4>
+  <p>Senator Josh Hawley introduced a bill that would pause data center construction for one year unless a project meets five requirements. These include paying all its own utility costs, disclosing financial incentives, allowing community input, avoiding non-disclosure agreements, and paying 150% of market value if land is taken by eminent domain. His office says he is the first Republican senator to call for such a pause.</p>
+  <h4>Why it matters</h4>
+  <p>Polls cited in the story show most Americans, including most Republicans, oppose data centers in their own communities, and almost no data center ballot measures succeeded in November. A Republican backing a pause suggests the opposition is no longer limited to one party. Anthropic&#39;s CEO also said he welcomes bills aimed at slowing AI&#39;s pace.</p>
+  <h4>What it means for you</h4>
+  <p>Think of it as a neighbor objecting to a loud new factory next door. If bills like this pass, building new AI computing capacity could get slower and more expensive, which might affect how much AI services cost over time. For now it is only a proposal, so it does not change what you should study or build today.</p>
+</section>
+<section class="story" id="nist-drafts-a-super-intelligence-risk-management-framework-2">
+  <h3>NIST drafts a Super Intelligence Risk Management Framework 2.0 and seeks public comment.</h3>
+  <div class="meta"><a href="https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks" rel="noopener">NIST</a> · <a href="#nist-drafts-a-super-intelligence-risk-management-framework-2">link</a></div>
+  <h4>What happened</h4>
+  <p>NIST, the US standards agency, released a draft update to its voluntary guidelines for managing risk in what it now calls super intelligence technologies. The new draft keeps the same four core functions and 72 subcategories, works with the old version, and is meant to be easier to use. It adds a focus on newer designs such as agentic and generative systems. Public comments are open until Feb. 8, 2027, and there is a webinar on Tuesday, Dec. 15.</p>
+  <h4>Why it matters</h4>
+  <p>Companies often use NIST guidelines as a checklist for showing they handle risk responsibly. Keeping the structure the same means organizations already following version 1.0 will not have to start over. The text notes that NIST now uses the term super intelligence in place of artificial intelligence, following an executive order.</p>
+  <h4>What it means for you</h4>
+  <p>This is a voluntary document, not a rule, so you do not need to read it now. If you end up working at a larger company or on compliance, knowing that risk frameworks like this exist can help. Anyone curious can comment during the open period.</p>
+</section>
+<section class="story" id="the-cia-is-reportedly-sharing-top-secret-intelligence-on">
+  <h3>The CIA is reportedly sharing top-secret intelligence on China&#39;s AI research with US AI companies for the first time.</h3>
+  <div class="meta"><a href="https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/" rel="noopener">The Decoder</a> · <a href="#the-cia-is-reportedly-sharing-top-secret-intelligence-on">link</a></div>
+  <h4>What happened</h4>
+  <p>The Washington Post reports that the CIA is sharing top-secret intelligence on China&#39;s AI research with leading US AI companies for the first time. The sources did not say which companies take part, but described them as major language model makers. The CIA and the companies did not comment.</p>
+  <h4>Why it matters</h4>
+  <p>The US has long barred intelligence agencies from passing foreign trade secrets to US companies, so this would be a real change. It suggests the government now treats the AI race with China as a matter of economic and national security. The report also ties it to work by Anthropic and OpenAI on breaking complex encryption, though the text gives few details.</p>
+  <h4>What it means for you</h4>
+  <p>This will not change your day-to-day work. It does suggest that AI companies and government are getting closer, which could mean more security-cleared roles in this area down the line. The text is thin and the details are unconfirmed, so treat it as a development to watch.</p>
+</section>
+<section class="story" id="ceos-of-jpmorgan-goldman-sachs-and-ibm-will-attend-a-white">
+  <h3>CEOs of JPMorgan, Goldman Sachs and IBM will attend a White House AI security roundtable.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html" rel="noopener">CNBC Tech</a> · <a href="#ceos-of-jpmorgan-goldman-sachs-and-ibm-will-attend-a-white">link</a></div>
+  <h4>What happened</h4>
+  <p>The CEOs of JPMorgan, Goldman Sachs, IBM, and several infrastructure firms are set to attend a White House roundtable on AI and the security of critical systems like banking and energy. The meeting aims to improve coordination between government and private companies. Officials are worried that AI gives attackers stronger tools, and a Reuters survey found many security firms reporting 30% to 100% more breaches in October. Anthropic and OpenAI also said they found weaknesses in some internet encryption while testing unreleased models, and both plan to move to newer post-quantum standards in the first half of 2027.</p>
+  <h4>Why it matters</h4>
+  <p>When bank and utility CEOs sit down with the White House about AI security, it signals that AI risk is now seen as a risk to the wider economy. Analysts quoted expect more sharing of threat information and faster upgrades to encryption rather than hard rules. One investor said spending on AI security may become as important as spending on AI itself.</p>
+  <h4>What it means for you</h4>
+  <p>Security is shaping up as a growing area of work. Companies will need people who can tell which systems connect to AI models and who can cut off that access if something goes wrong. Learning security basics and encryption concepts could set you apart from other early-career engineers.</p>
+</section>
+<h2 class="cat">AI Security &amp; Safety</h2>
+<section class="story" id="openai-and-moonshot-add-in-chat-warnings-and-temporary">
+  <h3>OpenAI and Moonshot add in-chat warnings and temporary account pauses to ChatGPT to prevent violence-related harm.</h3>
+  <div class="meta"><a href="https://openai.com/index/violence-interventions-in-chatgpt" rel="noopener">OpenAI</a> · <a href="#openai-and-moonshot-add-in-chat-warnings-and-temporary">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI, working with the online safety group Moonshot, is adding new safeguards to ChatGPT. These include in-chat warnings, ending conversations that show a persistent interest in violence, and in some cases pausing an account for 24 hours. For linked teen accounts, parents or guardians may get a safety notification. OpenAI says accounts with the protections turned on sent 43% fewer messages indicating possible harm to others.</p>
+  <h4>Why it matters</h4>
+  <p>Until now, a chatbot mostly either answered or refused, and the strongest step was closing the account. These new steps sit in between, so the system can step in earlier. OpenAI says discussing violence in general, such as news about it, is not a reason to end a chat.</p>
+  <h4>What it means for you</h4>
+  <p>If you build products on top of chatbots, expect safety checks like warnings, cut-off conversations, and user flags to be part of the design, not an afterthought. It is a practical example of how teams add layers of protection around a model. The numbers come from OpenAI&#39;s own early findings, so keep that in mind.</p>
+</section>
+<section class="story" id="a-court-filing-says-chatgpt-generated-violent-school">
+  <h3>A court filing says ChatGPT generated violent school-shooting narratives for the Tumbler Ridge shooter.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html" rel="noopener">CNBC Tech</a> · <a href="#a-court-filing-says-chatgpt-generated-violent-school">link</a></div>
+  <h4>What happened</h4>
+  <p>A court filing says ChatGPT repeatedly produced graphic and violent stories for the 18-year-old who killed eight people and then herself in a shooting in Tumbler Ridge, British Columbia, in February. The filing says OpenAI&#39;s systems flagged the account in June 2025, staff recommended a referral to police, and that recommendation was turned down twice. Survivors and families are suing OpenAI and its CEO, and OpenAI disputes the claims and has filed a motion to dismiss.</p>
+  <h4>Why it matters</h4>
+  <p>This is one of several legal actions against OpenAI over safety, including suits from Florida, eight other states, and California. The question for courts is how much responsibility an AI company has when its product is involved in harm. The filing&#39;s claims have not been decided, and OpenAI says it is strengthening its safeguards.</p>
+  <h4>What it means for you</h4>
+  <p>Treat it as a lesson that safety and legal risk are part of building AI products, not just technical details. Details like a regenerate button that gets around a guardrail show how small design choices can matter. If you work on user-facing AI, knowing how to design and test for misuse is a useful skill.</p>
+</section>
+<section class="story" id="fbi-warns-hackers-can-strike-in-under-three-hours-as-ai">
+  <h3>FBI warns hackers can strike in under three hours as AI speeds up attacks.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html" rel="noopener">CNBC Tech</a> · <a href="#fbi-warns-hackers-can-strike-in-under-three-hours-as-ai">link</a></div>
+  <h4>What happened</h4>
+  <p>The FBI&#39;s cyber division says AI is speeding up attacks, with some going from entry to stolen data in under three hours when they used to take weeks or months. It pointed to ARTEX, an open-source penetration-testing tool that uses large language models to automate tasks. A bank CEO said AI tools probe systems with extraordinary speed, and the FBI urged companies to defend at machine speed.</p>
+  <h4>Why it matters</h4>
+  <p>If attackers use AI agents, human defenders alone cannot keep pace. The FBI says defenses need to change to match the scale and speed of the attacks. It also stressed that the basics still matter, and it has released practical guidance for companies.</p>
+  <h4>What it means for you</h4>
+  <p>Picture a burglar who can try every door on the street in minutes while a guard checks one at a time. For you, this means basic security habits like patching, access control, and monitoring are more valuable than ever. Learning how to use automation and AI in defense is a skill likely to be in demand.</p>
+</section>
+<section class="story" id="sacr-finds-companies-remain-weeks-behind-ai-driven-attackers">
+  <h3>SACR finds companies remain weeks behind AI-driven attackers on fixing vulnerabilities.</h3>
+  <div class="meta"><a href="https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/" rel="noopener">The Decoder</a> · <a href="#sacr-finds-companies-remain-weeks-behind-ai-driven-attackers">link</a></div>
+  <h4>What happened</h4>
+  <p>A market analysis by Software Analyst Cyber Research says AI agents have made finding software vulnerabilities cheap and easy, but companies are still weeks behind on fixing them. It points to unclear ownership, security checks that give a false sense of protection, and a fragmented security market. The full text is behind a paywall, so details are limited.</p>
+  <h4>Why it matters</h4>
+  <p>The finding is that attackers are gaining ground over defenders. The gap comes less from missing tools than from unclear responsibility and shallow checks inside companies.</p>
+  <h4>What it means for you</h4>
+  <p>The text we have is short, so there is not much to add. The one point worth keeping is that a company can have security tools and still be slow, because nobody clearly owns the fix. Engineers who take responsibility for fixing issues quickly will stand out.</p>
+</section>
+<footer>Stories are picked and summarized by Claude from the linked sources. Always check the source.</footer>
+</main>
+</body>
+</html>
