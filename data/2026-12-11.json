@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:52:44-07:00",
+  "items": [
+    {
+      "id": 1,
+      "category": "AI Agents & Automation",
+      "headline": "AI agent Instinct launches its own app ahead of its removal from WhatsApp, as startups like Twin face the same ban.",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-11T07:41:20+00:00",
+      "explained": {
+        "what_happened": "WhatsApp, which Meta owns, is cracking down on AI agents after earlier limiting general chatbots. Instinct says its personal agent will be removed from WhatsApp on December 14, except in places like Europe, Brazil and Turkey, where regulators have stopped Meta from shutting out rival AI assistants. Instinct has launched on RCS (an upgraded kind of text messaging) in the U.S., released an Android app, and is offering early access to an iPhone app. Another startup, Twin, has been told to leave too.",
+        "why_it_matters": "WhatsApp is like a busy shopping street where the landlord also runs a shop and is now closing the rivals' stalls. Meta wants its own agent, Muse, to grow there, and the U.K.'s competition watchdog has opened an investigation into the blocking. Meanwhile, startups face a hard task: they must win lots of users while keeping the cost of serving them under control. Instinct says it could take a 20% to 30% cut of purchases and other business deals to pay for free service.",
+        "what_it_means_for_you": "The lesson is that building a product on someone else's platform is risky, because the platform owner can change the rules and cut you off. If you build AI tools, plan for several ways to reach users, as Instinct did with its own apps, Telegram and Signal. Otherwise this story barely changes your day-to-day skills or job search, but it is a useful example of platform risk and of how startups think about making money."
+      },
+      "anchor": "ai-agent-instinct-launches-its-own-app-ahead-of-its-removal"
+    }
+  ],
+  "stats": {
+    "sources_total": 42,
+    "sources_ok": 41,
+    "failed_sources": [
+      "FTC"
+    ],
+    "fetched": 150,
+    "candidates": 1,
+    "ranked": 1,
+    "selected": 1
+  }
+}
