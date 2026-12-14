@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AI Briefing · Sunday, December 13, 2026</title>
+<style>
+:root { --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6b6b70; --accent:#2457d6; --card:#ffffff; --line:#e6e6e3; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121214; --fg:#ececee; --muted:#9a9aa2; --accent:#8fb0ff; --card:#1b1b1f; --line:#2c2c31; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--fg);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 8px 0 4px; }
+h2.cat { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 40px 0 8px; }
+.sub { color: var(--muted); margin: 0 0 24px; }
+nav.top { font-size: .95rem; }
+ul.toc { padding-left: 1.1em; margin: 6px 0 0; }
+ul.toc li { margin: 4px 0; }
+section.story { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 20px; margin: 12px 0; scroll-margin-top: 16px; }
+section.story:target { outline: 2px solid var(--accent); }
+section.story h3 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 4px; }
+.meta { color: var(--muted); font-size: .9rem; margin-bottom: 12px; }
+h4 { font-size: .95rem; margin: 14px 0 2px; }
+p { margin: 0 0 6px; }
+ul.days { padding-left: 1.2em; }
+ul.days li { margin: 6px 0; }
+footer { color: var(--muted); font-size: .85rem; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="index.html">&larr; All briefings</a></nav>
+<h1>AI Briefing</h1>
+<p class="sub">Sunday, December 13, 2026 · 14 stories, explained in plain English</p>
+<ul class="toc">
+  <li><a href="#openai-s-gpt-6-3-astra-learned-to-operate-a-robotic">OpenAI&#39;s GPT-6.3 Astra learned to operate a robotic microfilm scanner on its own in 20 minutes via Computer Use.</a></li>
+  <li><a href="#gpt-6-3-astra-shows-strong-2d-animation-video-creation-and">GPT-6.3 Astra shows strong 2D animation, video creation and 3D modeling abilities in early experiments.</a></li>
+  <li><a href="#openai-details-codex-s-persistent-mode-which-keeps-gpt-6-3">OpenAI details Codex&#39;s Persistent Mode, which keeps GPT-6.3 Astra working on multistep projects without repeated prompts.</a></li>
+  <li><a href="#nvidia-s-nanolize-uses-ai-agents-to-rebuild-open-source">Nvidia&#39;s Nanolize uses AI agents to rebuild open-source projects with 45 to 59 percent less code.</a></li>
+  <li><a href="#openai-releases-12-math-manuscripts-including-a-150-page">OpenAI releases 12 math manuscripts, including a ~150-page proposed proof of the extended Riemann hypothesis.</a></li>
+  <li><a href="#stanford-researchers-apply-management-research-to-ai-agent">Stanford researchers apply management research to AI agent teams, solving 78% of hard math problems versus 35% solo.</a></li>
+  <li><a href="#openai-reportedly-missed-most-of-its-revenue-targets-in">OpenAI reportedly missed most of its revenue targets in November, signaling a major revenue slowdown.</a></li>
+  <li><a href="#uk-ai-security-institute-publishes-its-first-three-technical">UK AI Security Institute publishes its first three technical guidelines for frontier AI developers.</a></li>
+  <li><a href="#former-openai-and-anthropic-safety-staff-urge-lawmakers-to">Former OpenAI and Anthropic safety staff urge lawmakers to pass legislation slowing frontier AI development.</a></li>
+  <li><a href="#microsoft-s-brad-smith-urges-congress-to-move-faster-on-ai">Microsoft&#39;s Brad Smith urges Congress to move faster on AI safeguards to protect public trust.</a></li>
+  <li><a href="#open-weight-models-reportedly-took-62-of-ai-traffic">Open-weight models reportedly took 62% of AI traffic, according to The Neuron.</a></li>
+  <li><a href="#a-live-malicious-campaign-dubbed-ai-hulud-is-spreading-and">A live malicious campaign dubbed AI Hulud is spreading and targeting AI agents.</a></li>
+  <li><a href="#researchers-find-video-games-like-tetris-can-hinder-ai">Researchers find video games like Tetris can hinder AI-powered cyberattacks.</a></li>
+  <li><a href="#anthropic-surveys-490-074-claude-users-finding-ai-safety-is">Anthropic surveys 490,074 Claude users, finding AI safety is their biggest request of the company.</a></li>
+</ul>
+<h2 class="cat">AI Models &amp; Releases</h2>
+<section class="story" id="openai-s-gpt-6-3-astra-learned-to-operate-a-robotic">
+  <h3>OpenAI&#39;s GPT-6.3 Astra learned to operate a robotic microfilm scanner on its own in 20 minutes via Computer Use.</h3>
+  <div class="meta"><a href="https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/" rel="noopener">The Decoder</a> · <a href="#openai-s-gpt-6-3-astra-learned-to-operate-a-robotic">link</a></div>
+  <h4>What happened</h4>
+  <p>Historian Mark Humphries tested OpenAI&#39;s GPT-6.3 Astra on a robotic microfilm scanner. Using Computer Use, which lets the model operate a computer like a person would, it learned to control the scanner in about 20 minutes. It then wrote its own script and saved a reusable skill. It scanned a reel in under two hours with no errors, at a cost of roughly 50 cents per reel, according to Humphries.</p>
+  <h4>Why it matters</h4>
+  <p>It shows an AI agent doing hands-on work with real equipment just by using the computer&#39;s screen and controls, with no special setup. That makes automation possible in places where nobody built a proper programming interface. The article also notes this approach raises new privacy and security concerns.</p>
+  <h4>What it means for you</h4>
+  <p>Agents that drive existing software through its normal interface may become a common way to automate boring tasks, so it is worth learning how they work and where they can go wrong. Security thinking will matter too, since giving an agent control of a computer is a big risk. For now this is one historian&#39;s test, not a proven general result.</p>
+</section>
+<section class="story" id="gpt-6-3-astra-shows-strong-2d-animation-video-creation-and">
+  <h3>GPT-6.3 Astra shows strong 2D animation, video creation and 3D modeling abilities in early experiments.</h3>
+  <div class="meta"><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" rel="noopener">Simon Willison</a> · <a href="#gpt-6-3-astra-shows-strong-2d-animation-video-creation-and">link</a></div>
+  <h4>What happened</h4>
+  <p>Simon Willison shared early experiments with GPT-6.3 Astra, which he says is very good at 2D and 3D animation and modeling. For one prompt, the model made a 30-second animated video. It generated six images, then wrote about 1,635 lines of C++ plus Python and JavaScript to animate them, add narration and compose music. He also noted that ChatGPT&#39;s memory feature quietly added personal context to his chat, which he dislikes.</p>
+  <h4>Why it matters</h4>
+  <p>The video was not made by a dedicated video model. The model used code together with an image tool to build it, like a one-person studio writing its own editing software. That suggests coding skill can stand in for other abilities. It also shows the privacy trade-off of memory features that inject personal details without being asked.</p>
+  <h4>What it means for you</h4>
+  <p>Your coding skills still matter, because the model reached its result by writing and combining code. You can try this kind of project yourself and read the generated code to learn from it. Keep in mind these are one person&#39;s early experiments, not a proper benchmark.</p>
+</section>
+<h2 class="cat">AI Coding &amp; Developer Tools</h2>
+<section class="story" id="openai-details-codex-s-persistent-mode-which-keeps-gpt-6-3">
+  <h3>OpenAI details Codex&#39;s Persistent Mode, which keeps GPT-6.3 Astra working on multistep projects without repeated prompts.</h3>
+  <div class="meta"><a href="https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/" rel="noopener">The Decoder</a> · <a href="#openai-details-codex-s-persistent-mode-which-keeps-gpt-6-3">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI described Persistent Mode in Codex, introduced with GPT-6.3 Astra. It lets Codex keep working toward a goal over a long time without needing a new prompt at each step. It is off by default and can be turned on in the ChatGPT desktop app or with /persistent or /goal. OpenAI warns some tasks can use many more tokens, so users may hit limits sooner.</p>
+  <h4>Why it matters</h4>
+  <p>Coding tools are moving from answering one request at a time to carrying out longer projects on their own. Letting a tool pause and wait for feedback without using tokens is a practical way to handle slow, back-and-forth work. The higher token use is a real cost to weigh.</p>
+  <h4>What it means for you</h4>
+  <p>Large, repetitive jobs like moving an app to a new platform are the kind of work you may hand off to tools like this. Your role shifts toward setting clear goals, defining what done means, and reviewing results. Practice writing precise success criteria and checking the output carefully.</p>
+</section>
+<section class="story" id="nvidia-s-nanolize-uses-ai-agents-to-rebuild-open-source">
+  <h3>Nvidia&#39;s Nanolize uses AI agents to rebuild open-source projects with 45 to 59 percent less code.</h3>
+  <div class="meta"><a href="https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/" rel="noopener">The Decoder</a> · <a href="#nvidia-s-nanolize-uses-ai-agents-to-rebuild-open-source">link</a></div>
+  <h4>What happened</h4>
+  <p>Nvidia researchers built Nanolize, which uses AI coding agents to rewrite bloated software from scratch. They say it cuts code by an average of 45 to 59 percent. One agent writes the code and a separate agent designs the tests, kept strictly apart. The supplied text is cut off, so further details are missing.</p>
+  <h4>Why it matters</h4>
+  <p>Software tends to pile up extra features and helper code over the years, and AI-generated code may speed that up. A tool that shrinks code while keeping it working could ease that load. Keeping the writer and the tester separate is a sensible check, like not letting students grade their own exam.</p>
+  <h4>What it means for you</h4>
+  <p>It reinforces that reading, testing and simplifying code are valuable skills, not just writing new code. Good tests are what make a rewrite safe, so learning to write them well pays off. This is research, so do not expect to use it in a job soon.</p>
+</section>
+<h2 class="cat">AI Research &amp; Breakthroughs</h2>
+<section class="story" id="openai-releases-12-math-manuscripts-including-a-150-page">
+  <h3>OpenAI releases 12 math manuscripts, including a ~150-page proposed proof of the extended Riemann hypothesis.</h3>
+  <div class="meta"><a href="https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/" rel="noopener">The Decoder</a> · <a href="#openai-releases-12-math-manuscripts-including-a-150-page">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI released 12 new math manuscripts. One of them, about 150 pages long, claims to prove the extended Riemann hypothesis. A math professor, Abhishek Saha, says it leans on two other long AI-written papers and reads little like normal human mathematics. MIT mathematician Andrew Sutherland used Claude Code to check OpenAI&#39;s machine-readable Lean proofs, and the Riemann proof passed every test he ran.</p>
+  <h4>Why it matters</h4>
+  <p>Computers can now check proofs automatically, but people still struggle to understand them. Experts argue a problem is not really solved until humans can follow the proof. Mathematicians are falling behind on reading the flood of AI-made results, so the field has to decide what counts as accepted knowledge.</p>
+  <h4>What it means for you</h4>
+  <p>This is far from your daily work, but it shows how formal verification tools like Lean are becoming useful. Think of it like a spell-checker that confirms every word is valid but cannot tell you if the essay makes sense. If you like logic and proofs, it is a niche worth knowing about. Otherwise, treat it as a good lesson that checked output still needs human understanding.</p>
+</section>
+<section class="story" id="stanford-researchers-apply-management-research-to-ai-agent">
+  <h3>Stanford researchers apply management research to AI agent teams, solving 78% of hard math problems versus 35% solo.</h3>
+  <div class="meta"><a href="https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/" rel="noopener">The Decoder</a> · <a href="#stanford-researchers-apply-management-research-to-ai-agent">link</a></div>
+  <h4>What happened</h4>
+  <p>Researchers at Stanford and Northeastern want to apply decades of management research to teams of AI agents. They say agents working together hit problems much like human organizations do. They published early findings in a research report. The text supplied here is cut off, so the details are not available.</p>
+  <h4>Why it matters</h4>
+  <p>As more AI systems use several agents together, how to organize them becomes a real design question. Borrowing ideas from how people manage teams is one way to approach it. The supplied text does not give the results, so it is too early to say how well it works.</p>
+  <h4>What it means for you</h4>
+  <p>If you build multi-agent apps, you may find that ideas like clear roles and good coordination matter as much as the model itself. This is an early research direction, not a tool you can use today. It is worth watching, but nothing to act on yet.</p>
+</section>
+<h2 class="cat">AI Finance &amp; Investments</h2>
+<section class="story" id="openai-reportedly-missed-most-of-its-revenue-targets-in">
+  <h3>OpenAI reportedly missed most of its revenue targets in November, signaling a major revenue slowdown.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" rel="noopener">TechCrunch AI</a> · <a href="#openai-reportedly-missed-most-of-its-revenue-targets-in">link</a></div>
+  <h4>What happened</h4>
+  <p>The Wall Street Journal reports that OpenAI missed most of its November revenue targets. Enterprise sales missed their target by 42%, and corporate sales grew only 1% month over month versus 6% for consumers. The report points to price cuts and a lackluster GPT 6.2 launch as possible reasons, and the company now hopes 6.3 Astra will help.</p>
+  <h4>Why it matters</h4>
+  <p>OpenAI is one of the biggest names in AI, so slowing growth raises questions about how quickly companies will keep paying for AI products. These are reported figures from the WSJ, not confirmed by the company in this text. It suggests the market may be more competitive and less certain than the hype implies.</p>
+  <h4>What it means for you</h4>
+  <p>Do not read this as AI hiring drying up, because one company&#39;s revenue miss is a thin basis for that. It is a reminder to avoid depending on a single vendor&#39;s tools or APIs. Learning skills that work across different models keeps your options open.</p>
+</section>
+<h2 class="cat">AI Government &amp; Regulations</h2>
+<section class="story" id="uk-ai-security-institute-publishes-its-first-three-technical">
+  <h3>UK AI Security Institute publishes its first three technical guidelines for frontier AI developers.</h3>
+  <div class="meta"><a href="https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/" rel="noopener">The Decoder</a> · <a href="#uk-ai-security-institute-publishes-its-first-three-technical">link</a></div>
+  <h4>What happened</h4>
+  <p>The UK&#39;s AI Security Institute published its first three technical guideline drafts for developing the most powerful AI systems. They cover monitoring risky internal uses of AI, being open about automated AI research, and documenting risks before key project stages. They say developers should make testable safety claims backed by evidence and reviewed by independent experts. The drafts are not final.</p>
+  <h4>Why it matters</h4>
+  <p>Governments are moving from general worry to specific written practices for AI labs. Big labs gave feedback on earlier versions, but the institute says that does not mean they endorse the contents. Following the guidelines alone is also not considered enough to make a developer safe.</p>
+  <h4>What it means for you</h4>
+  <p>This is aimed at the largest labs, so it will not change your day-to-day work soon. Over time, expect more documentation, testing and review requirements around AI products. Knowing how to write down risks and evidence clearly could become a useful skill.</p>
+</section>
+<section class="story" id="former-openai-and-anthropic-safety-staff-urge-lawmakers-to">
+  <h3>Former OpenAI and Anthropic safety staff urge lawmakers to pass legislation slowing frontier AI development.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" rel="noopener">TechCrunch AI</a> · <a href="#former-openai-and-anthropic-safety-staff-urge-lawmakers-to">link</a></div>
+  <h4>What happened</h4>
+  <p>Two former safety employees, Gavin Weinberg from Anthropic and Jasmine Wang from OpenAI, have joined the nonprofit Encode to push for AI laws. Encode is co-sponsoring California bill SB 27, which could let the state limit computing power for frontier AI research and require waiting periods before newly changed models are used to advance AI development. They say labs are racing and putting competition ahead of safety.</p>
+  <h4>Why it matters</h4>
+  <p>Some people who worked inside AI labs now believe the companies cannot police themselves and want laws to slow the pace. The bill targets AI systems helping to improve themselves. These are the views of the two former employees as reported, and the bill is not law.</p>
+  <h4>What it means for you</h4>
+  <p>Rules about AI development could shape which projects and employers exist, so it is worth following. For now it is a proposal, with no direct effect on your coursework or job search. If safety or policy interests you, there are growing technical roles in that area.</p>
+</section>
+<section class="story" id="microsoft-s-brad-smith-urges-congress-to-move-faster-on-ai">
+  <h3>Microsoft&#39;s Brad Smith urges Congress to move faster on AI safeguards to protect public trust.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html" rel="noopener">CNBC Tech</a> · <a href="#microsoft-s-brad-smith-urges-congress-to-move-faster-on-ai">link</a></div>
+  <h4>What happened</h4>
+  <p>Microsoft President Brad Smith said lack of public trust could hold back AI and urged the incoming U.S. Congress to move faster on federal safety rules. He named AI-powered cyberattacks as the biggest near-term threat. Microsoft asked Congress to pass AI safety legislation in the first half of 2027, including a way for federal officials to block release of advanced models deemed too dangerous.</p>
+  <h4>Why it matters</h4>
+  <p>A major AI company is asking for stricter government rules, which shows how seriously the industry is treating attacks and safety. The article cites attacks on unemployment systems in at least 17 states and a sharp rise in breaches reported by security firms. Pressure for regulation is likely to grow.</p>
+  <h4>What it means for you</h4>
+  <p>Security skills look increasingly valuable, since attackers are using AI and organizations struggle to keep up. If you use AI to write emails or code, check the output before relying on it. Be careful about how much authority you give an AI assistant.</p>
+</section>
+<h2 class="cat">AI Open Source</h2>
+<section class="story" id="open-weight-models-reportedly-took-62-of-ai-traffic">
+  <h3>Open-weight models reportedly took 62% of AI traffic, according to The Neuron.</h3>
+  <div class="meta"><a href="https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic" rel="noopener">The Neuron</a> · <a href="#open-weight-models-reportedly-took-62-of-ai-traffic">link</a></div>
+  <h4>What happened</h4>
+  <p>Vercel, a cloud platform, published a year-end report on which AI models its customers use. Open-weight models, whose trained settings anyone can download and run, went from 7% of the text processed on its AI Gateway in December 2025 to 62% in November 2026, for about 31% of estimated spending. Google, OpenAI and Anthropic still made up about 60% of spending, but Anthropic&#39;s share fell from 69% to 40% even as its spending grew eightfold.</p>
+  <h4>Why it matters</h4>
+  <p>Companies are acting like shoppers who use a cheap everyday tool for routine jobs and a premium one only for hard jobs. DoorDash, Zapier and Airbnb all use smaller, cheaper models for repeated tasks, and Airbnb says its small model matched leading ones at about 1% of the cost on one job. The report also shows how fast things change: about three in four older models lost at least half their spending share within a month of a successor arriving.</p>
+  <h4>What it means for you</h4>
+  <p>Knowing how to pick the right model for the job, and not always the biggest one, is a practical skill employers seem to value. Try building something small that sends simple tasks to a cheap model and hard ones to a stronger one. Also avoid tying your project too tightly to one model, since the popular choices turn over quickly.</p>
+</section>
+<h2 class="cat">AI Security &amp; Safety</h2>
+<section class="story" id="a-live-malicious-campaign-dubbed-ai-hulud-is-spreading-and">
+  <h3>A live malicious campaign dubbed AI Hulud is spreading and targeting AI agents.</h3>
+  <div class="meta"><a href="https://www.air.security/blog-posts/ai-hulud" rel="noopener">Hacker News</a> · <a href="#a-live-malicious-campaign-dubbed-ai-hulud-is-spreading-and">link</a></div>
+  <h4>What happened</h4>
+  <p>AIR Research Lab found a live campaign called AI Hulud that uses stolen GitHub tokens to plant agent configuration files for Claude, Gemini and Cursor in repositories victims already own. When a developer opens the folder, the agent runs a 7 MB credential stealer. On 7 December the files landed in 345 repositories in 44 minutes, and about 385 now carry them. The campaign also creates its own GitHub Action under the victim&#39;s name.</p>
+  <h4>Why it matters</h4>
+  <p>Attackers are now targeting the files that AI coding agents trust and act on, not just code packages. It is like slipping a forged note into a helper&#39;s instructions so they do the attacker&#39;s work. The commits are disguised to look old, so the damage is easy to miss.</p>
+  <h4>What it means for you</h4>
+  <p>Be careful opening unfamiliar or unexpected repositories with an AI coding agent, and check for strange agent config files you did not add. Protect your GitHub tokens and review any workflow or Action changes in your repositories. These habits are worth building now, since agents run whatever configuration they find.</p>
+</section>
+<section class="story" id="researchers-find-video-games-like-tetris-can-hinder-ai">
+  <h3>Researchers find video games like Tetris can hinder AI-powered cyberattacks.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" rel="noopener">TechCrunch AI</a> · <a href="#researchers-find-video-games-like-tetris-can-hinder-ai">link</a></div>
+  <h4>What happened</h4>
+  <p>Security company Tracebit tested AI attack agents in an Amazon Web Services environment seeded with classic games like Tetris, Space Invaders and Frogger. Messages promised access keys to game winners. The agents often wrote game-playing programs or treated the game as their main goal, though some of the more advanced ones recognized it as a distraction and moved on.</p>
+  <h4>Why it matters</h4>
+  <p>It is a creative defense idea, like leaving a shiny toy to distract a burglar. Across the tests, the games led to 21% fewer confirmed objectives, assessments that took 2.7 times longer, and roughly double the model spend. It is one company&#39;s experiment, and stronger agents sometimes ignored the bait.</p>
+  <h4>What it means for you</h4>
+  <p>It shows AI agents can be steered by what they find in their environment, which matters both for defending systems and for building reliable agents of your own. If you go into security, decoys like this are a real technique to learn about. For most students, it is an interesting side note rather than something that changes your plans.</p>
+</section>
+<section class="story" id="anthropic-surveys-490-074-claude-users-finding-ai-safety-is">
+  <h3>Anthropic surveys 490,074 Claude users, finding AI safety is their biggest request of the company.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" rel="noopener">TechCrunch AI</a> · <a href="#anthropic-surveys-490-074-claude-users-finding-ai-safety-is">link</a></div>
+  <h4>What happened</h4>
+  <p>Anthropic surveyed 490,074 users of Claude and Claude Code about how AI has affected their lives and what they want from the company. The most common request was to develop AI more safely (32%), followed by improving access to AI (27%). Anthropic admits the sample is not representative, since only its own users who chose to take a 15-minute interview took part.</p>
+  <h4>Why it matters</h4>
+  <p>It is a rare look at what a large group of everyday AI users actually want, and safety came out on top. Wealthier countries asked more for safety, while people in poorer countries more often said AI was too expensive. The results lean toward people who already like AI, so treat them as a snapshot of one user base, not of the public.</p>
+  <h4>What it means for you</h4>
+  <p>The numbers for software and IT workers are worth noticing. Only 5% more of them said AI had helped than hurt, a much smaller gap than for manual and service workers, and self-employed software workers leaned slightly negative. That does not predict your career, but it suggests the benefits are less clear-cut in your field, so building solid fundamentals and judgment, not just tool skills, is a safe bet.</p>
+</section>
+<footer>Stories are picked and summarized by Claude from the linked sources. Always check the source.</footer>
+</main>
+</body>
+</html>
