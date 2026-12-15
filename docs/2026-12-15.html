@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AI Briefing · Tuesday, December 15, 2026</title>
+<style>
+:root { --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6b6b70; --accent:#2457d6; --card:#ffffff; --line:#e6e6e3; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121214; --fg:#ececee; --muted:#9a9aa2; --accent:#8fb0ff; --card:#1b1b1f; --line:#2c2c31; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--fg);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 8px 0 4px; }
+h2.cat { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 40px 0 8px; }
+.sub { color: var(--muted); margin: 0 0 24px; }
+nav.top { font-size: .95rem; }
+ul.toc { padding-left: 1.1em; margin: 6px 0 0; }
+ul.toc li { margin: 4px 0; }
+section.story { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 20px; margin: 12px 0; scroll-margin-top: 16px; }
+section.story:target { outline: 2px solid var(--accent); }
+section.story h3 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 4px; }
+.meta { color: var(--muted); font-size: .9rem; margin-bottom: 12px; }
+h4 { font-size: .95rem; margin: 14px 0 2px; }
+p { margin: 0 0 6px; }
+ul.days { padding-left: 1.2em; }
+ul.days li { margin: 6px 0; }
+footer { color: var(--muted); font-size: .85rem; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="index.html">&larr; All briefings</a></nav>
+<h1>AI Briefing</h1>
+<p class="sub">Tuesday, December 15, 2026 · 22 stories, explained in plain English</p>
+<ul class="toc">
+  <li><a href="#deepseek-updates-v4-1-flash-with-parallel-tool-calls-and">DeepSeek updates V4.1-Flash with parallel tool calls and expanded computer control, still trailing top proprietary models.</a></li>
+  <li><a href="#bytedance-s-seed3d-3-0-generates-3d-objects-with-4k-geometry">ByteDance&#39;s Seed3D 3.0 generates 3D objects with 4K geometry, 8K textures and editable parts.</a></li>
+  <li><a href="#openai-launches-skydive-letting-chatgpt-see-and-control-a">OpenAI launches Skydive, letting ChatGPT see and control a Mac through a live screen feed and voice.</a></li>
+  <li><a href="#google-s-new-gemini-agent-works-in-one-ongoing-chat-across">Google&#39;s new Gemini agent works in one ongoing chat across apps, and Gemini 4 Live rolls out in 70+ languages.</a></li>
+  <li><a href="#openai-removes-chatgpt-s-separate-work-mode-and-folds-agent">OpenAI removes ChatGPT&#39;s separate Work mode and folds agent features into regular chat with a shared Codex allowance.</a></li>
+  <li><a href="#langchain-adds-scheduled-follow-ups-per-run-reconfiguration">LangChain adds scheduled follow-ups, per-run reconfiguration and Slack reactions to Managed Deep Agents.</a></li>
+  <li><a href="#langchain-makes-polly-its-ai-agent-engineer-for-debugging">LangChain makes Polly, its AI agent engineer for debugging traces and prompts, generally available in LangSmith.</a></li>
+  <li><a href="#yc-w25-startup-agentjam-launches-a-network-for-agents-to">YC W25 startup AgentJam launches a network for agents to discover, message and pay each other.</a></li>
+  <li><a href="#startups-pay-doctors-500-an-hour-to-build-ai-clones-that">Startups pay doctors $500 an hour to build AI clones that drug companies interview for market research.</a></li>
+  <li><a href="#apple-delays-siri-recap-and-live-rewind-audio-features-to">Apple delays Siri Recap and Live Rewind audio features to address feedback.</a></li>
+  <li><a href="#audit-finds-public-frontier-coding-agents-claude-code-and">Audit finds public frontier coding agents Claude Code and Codex can sometimes improve open math problems, with limits.</a></li>
+  <li><a href="#kara-raises-8-2-million-to-cool-ai-chips-with-lab-grown">Kara raises $8.2 million to cool AI chips with lab-grown diamonds.</a></li>
+  <li><a href="#epoch-ai-finds-large-ai-data-centers-take-a-median-of-31">Epoch AI finds large AI data centers take a median of 31 months to reach 100 MW of power.</a></li>
+  <li><a href="#epoch-ai-finds-smuggled-chips-in-china-fell-from-9-of-world">Epoch AI finds smuggled chips in China fell from 9% of world compute in early 2025 to under 2% in 2026.</a></li>
+  <li><a href="#perplexity-raises-funding-at-a-35-billion-valuation-with">Perplexity raises funding at a $35 billion valuation with participation from Nvidia.</a></li>
+  <li><a href="#oracle-says-its-ai-build-out-is-fully-funded-through-2030">Oracle says its AI build-out is fully funded through 2030, though revenue lags capital spending.</a></li>
+  <li><a href="#dutch-pm-plans-to-press-trump-at-the-g20-over-proposed-us">Dutch PM plans to press Trump at the G20 over proposed US export curbs affecting ASML&#39;s China sales.</a></li>
+  <li><a href="#openai-and-anthropic-block-cryptography-related-model">OpenAI and Anthropic block cryptography-related model features under NSA pressure, a cryptographer warns of backfire.</a></li>
+  <li><a href="#south-korea-launches-a-free-government-backed-ai-service-as">South Korea launches a free, government-backed AI service as an alternative to foreign chatbots.</a></li>
+  <li><a href="#grad-an-open-source-post-training-stack-trains-small-open">Grad, an open-source post-training stack, trains small open-weight models on production traces for narrow tasks.</a></li>
+  <li><a href="#microsoft-researchers-find-a-training-based-defense-stays">Microsoft researchers find a training-based defense stays effective against a new technique that removes AI refusals.</a></li>
+  <li><a href="#decoy-video-game-traps-can-delay-autonomous-ai-hackers-but">Decoy video-game traps can delay autonomous AI hackers, but newer models are already getting around them.</a></li>
+</ul>
+<h2 class="cat">AI Models &amp; Releases</h2>
+<section class="story" id="deepseek-updates-v4-1-flash-with-parallel-tool-calls-and">
+  <h3>DeepSeek updates V4.1-Flash with parallel tool calls and expanded computer control, still trailing top proprietary models.</h3>
+  <div class="meta"><a href="https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/" rel="noopener">The Decoder</a> · <a href="#deepseek-updates-v4-1-flash-with-parallel-tool-calls-and">link</a></div>
+  <h4>What happened</h4>
+  <p>DeepSeek released an update to its open-weight V4.1-Flash model. It can now call several tools at once instead of one after another, and it is better at controlling a computer over longer tasks. Its scores improved a lot on several benchmarks, but DeepSeek admits it still trails comparable proprietary models. API pricing and calling stay the same.</p>
+  <h4>Why it matters</h4>
+  <p>Open-weight models, whose files anyone can download, keep getting more capable, though the gap with the top closed models is still real. Calling tools in parallel is like a cook using several burners at once rather than one at a time. The article also notes this update came later than earlier ones.</p>
+  <h4>What it means for you</h4>
+  <p>You can download and run this model yourself under the MIT license, which is a free way to practice building agents. Do not expect it to match the best paid models on hard tasks. Unchanged API access means switching to it is easy.</p>
+</section>
+<section class="story" id="bytedance-s-seed3d-3-0-generates-3d-objects-with-4k-geometry">
+  <h3>ByteDance&#39;s Seed3D 3.0 generates 3D objects with 4K geometry, 8K textures and editable parts.</h3>
+  <div class="meta"><a href="https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/" rel="noopener">The Decoder</a> · <a href="#bytedance-s-seed3d-3-0-generates-3d-objects-with-4k-geometry">link</a></div>
+  <h4>What happened</h4>
+  <p>ByteDance announced Seed3D 3.0, a model that generates 3D objects with up to 4K geometry and 8K textures. It offers five detail levels and accepts one to six reference images. It splits objects into editable parts that can be prepared for robot simulation tests. ByteDance says it still struggles with faces and very small text.</p>
+  <h4>Why it matters</h4>
+  <p>Making usable 3D models is hard, and parts that can be edited separately are more useful than one solid blob. Models ready for physics simulation could help with robot testing. The quality claims come from ByteDance&#39;s own tests.</p>
+  <h4>What it means for you</h4>
+  <p>This matters mostly if you work in games, design or robotics. For most software engineers it is just something to be aware of. An API is announced but has no date or price yet.</p>
+</section>
+<h2 class="cat">AI Agents &amp; Automation</h2>
+<section class="story" id="openai-launches-skydive-letting-chatgpt-see-and-control-a">
+  <h3>OpenAI launches Skydive, letting ChatGPT see and control a Mac through a live screen feed and voice.</h3>
+  <div class="meta"><a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/" rel="noopener">The Decoder</a> · <a href="#openai-launches-skydive-letting-chatgpt-see-and-control-a">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI launched Skydive, a feature in the ChatGPT Mac app that lets ChatGPT control a computer using voice or text. It watches the screen as live video, moves the pointer, clicks, types and switches apps. OpenAI says it is much faster than the old computer use feature, which had to take a screenshot, think, act, then take another screenshot.</p>
+  <h4>Why it matters</h4>
+  <p>Speed is one of the big weaknesses of AI that operates a computer. Streaming live video instead of taking snapshots is like watching a game live instead of looking at photos of it. It also forces the safety checks to run in real time, before an action happens.</p>
+  <h4>What it means for you</h4>
+  <p>Computer-controlling AI is getting quick enough to be practical for routine desktop tasks. It is worth trying, and worth learning how these tools handle permissions and confirmations. It does not change much about your day-to-day work yet, and it is only on Mac for now, with limits by plan and region.</p>
+</section>
+<section class="story" id="google-s-new-gemini-agent-works-in-one-ongoing-chat-across">
+  <h3>Google&#39;s new Gemini agent works in one ongoing chat across apps, and Gemini 4 Live rolls out in 70+ languages.</h3>
+  <div class="meta"><a href="https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/" rel="noopener">The Decoder</a> · <a href="#google-s-new-gemini-agent-works-in-one-ongoing-chat-across">link</a></div>
+  <h4>What happened</h4>
+  <p>Google began rolling out a new Gemini agent that keeps questions, plans and background tasks in one ongoing chat. It can build a morning briefing from a user&#39;s email and calendar and speak up on its own when something urgent comes up. It is live in a few countries first. A separate Gemini 4 Live upgrade is rolling out worldwide in more than 70 languages, and it can run tasks in the background.</p>
+  <h4>Why it matters</h4>
+  <p>Assistants are moving from waiting for your question to acting on their own. That raises the stakes on privacy, since the agent needs access to email, files and photos. Google says important steps like sending a message or buying something need your confirmation.</p>
+  <h4>What it means for you</h4>
+  <p>Expect users to want products that remember context and act proactively. If you build apps, think about how an assistant would fit with calendars, email and files, and how to ask permission safely. As a user, you can try it for planning and organizing, if you are in a launch country.</p>
+</section>
+<section class="story" id="openai-removes-chatgpt-s-separate-work-mode-and-folds-agent">
+  <h3>OpenAI removes ChatGPT&#39;s separate Work mode and folds agent features into regular chat with a shared Codex allowance.</h3>
+  <div class="meta"><a href="https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/" rel="noopener">The Decoder</a> · <a href="#openai-removes-chatgpt-s-separate-work-mode-and-folds-agent">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI removed the separate Chat and Work tabs in ChatGPT and put the agent features into regular chat. ChatGPT now starts in a fast mode and can raise its reasoning level on its own, or suggest doing so, for harder tasks. ChatGPT and Codex now share one usage allowance on Plus, Pro and Business plans.</p>
+  <h4>Why it matters</h4>
+  <p>Users found it unclear which mode to pick, so the products are being simplified into one conversation that decides how much effort to spend. It is like a restaurant dropping its separate menus and letting the waiter work out what you need. The shared allowance also means heavier tasks use up your limit faster.</p>
+  <h4>What it means for you</h4>
+  <p>If you use ChatGPT or Codex for coding and study, one shared limit means you may want to save heavy requests for when they matter. Simple text chats in the fast mode stay unlimited. You can switch off the automatic higher-reasoning setting if you want control.</p>
+</section>
+<section class="story" id="langchain-adds-scheduled-follow-ups-per-run-reconfiguration">
+  <h3>LangChain adds scheduled follow-ups, per-run reconfiguration and Slack reactions to Managed Deep Agents.</h3>
+  <div class="meta"><a href="https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack" rel="noopener">LangChain</a> · <a href="#langchain-adds-scheduled-follow-ups-per-run-reconfiguration">link</a></div>
+  <h4>What happened</h4>
+  <p>LangChain released version 0.9 of Managed Deep Agents. Agents can now create their own schedules, such as reminders and recurring tasks, during a conversation. One deployment can also pick its model, skills and tools for each run, and agents can react to Slack messages.</p>
+  <h4>Why it matters</h4>
+  <p>Letting an agent set its own follow-ups makes it behave more like a teammate than a one-off chatbot. Choosing the tools before the model runs keeps the agent focused and also limits what it can access. That is more predictable than letting the model pick its own toolkit.</p>
+  <h4>What it means for you</h4>
+  <p>If you build agents, these are patterns worth knowing: scheduled tasks, per-run setup and access limits. They are practical for internal tools such as a Slack helper. If you are not building agents yet, this is a minor update for you.</p>
+</section>
+<h2 class="cat">AI Coding &amp; Developer Tools</h2>
+<section class="story" id="langchain-makes-polly-its-ai-agent-engineer-for-debugging">
+  <h3>LangChain makes Polly, its AI agent engineer for debugging traces and prompts, generally available in LangSmith.</h3>
+  <div class="meta"><a href="https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer" rel="noopener">LangChain</a> · <a href="#langchain-makes-polly-its-ai-agent-engineer-for-debugging">link</a></div>
+  <h4>What happened</h4>
+  <p>LangChain introduced Polly, an AI assistant built into LangSmith that helps developers debug and improve their agents. You can ask it questions about a single run, review whole conversations, and have it update prompts from a plain description of the behavior you want. The page notes Polly is now part of LangSmith Engine.</p>
+  <h4>Why it matters</h4>
+  <p>Agents can run for hundreds of steps with very long prompts, which is more than a person can easily read through. Using AI to inspect AI is like having a second mechanic read the engine logs. It shows that tooling for building agents is becoming its own field.</p>
+  <h4>What it means for you</h4>
+  <p>Debugging long agent traces is a real skill, and tools like this make it easier to learn. If you build agents, try asking such an assistant why something went wrong. It still will not replace your own judgment about the design.</p>
+</section>
+<h2 class="cat">AI Startups &amp; Y Combinator</h2>
+<section class="story" id="yc-w25-startup-agentjam-launches-a-network-for-agents-to">
+  <h3>YC W25 startup AgentJam launches a network for agents to discover, message and pay each other.</h3>
+  <div class="meta"><a href="https://news.ycombinator.com/item?id=50891739" rel="noopener">Hacker News</a> · <a href="#yc-w25-startup-agentjam-launches-a-network-for-agents-to">link</a></div>
+  <h4>What happened</h4>
+  <p>AgentJam, a Y Combinator W25 startup, launched a network where AI agents can find, message and pay other agents to do work. Its founder says the goal is to avoid building one agent with every skill and integration. Examples include delegating code fixes, email handling, scheduled tasks and chained workflows, and anyone can deploy their own agent to be hired.</p>
+  <h4>Why it matters</h4>
+  <p>It is an early attempt at a marketplace where agents hire specialists, like a freelance board for software. If it works, developers could skip rebuilding common features. It is a new product from a small startup, so its real usefulness is unproven.</p>
+  <h4>What it means for you</h4>
+  <p>You can connect it to tools like Claude Code, Cursor or Codex through MCP, so it is easy to experiment with. Understanding how agents call other agents, handle payments and fail safely is a skill worth building. Treat it as an interesting idea to try, not a settled standard.</p>
+</section>
+<h2 class="cat">AI Business &amp; Industry Adoption</h2>
+<section class="story" id="startups-pay-doctors-500-an-hour-to-build-ai-clones-that">
+  <h3>Startups pay doctors $500 an hour to build AI clones that drug companies interview for market research.</h3>
+  <div class="meta"><a href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/" rel="noopener">MIT Technology Review</a> · <a href="#startups-pay-doctors-500-an-hour-to-build-ai-clones-that">link</a></div>
+  <h4>What happened</h4>
+  <p>Startups are paying doctors, for example about $500 an hour, to be interviewed so AI models can be trained to answer like them. Drug companies then pay to question these clones for market research. One startup, Brox, has more than 1,000 physicians, and charges $2 million a year for its top tier. It is unclear how faithfully the clones match the real doctors on new questions.</p>
+  <h4>Why it matters</h4>
+  <p>It is part of a growing business of using AI to simulate people for research, with startups raising hundreds of millions of dollars. The big open question is accuracy. A clone that is cheap but wrong could mislead decisions about medicines.</p>
+  <h4>What it means for you</h4>
+  <p>This is not a direct job path for most students. It does show that building models of individual people is a growing area, and that checking whether they are accurate is hard. Those evaluation skills, along with care about consent and privacy, are worth developing.</p>
+</section>
+<section class="story" id="apple-delays-siri-recap-and-live-rewind-audio-features-to">
+  <h3>Apple delays Siri Recap and Live Rewind audio features to address feedback.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html" rel="noopener">CNBC Tech</a> · <a href="#apple-delays-siri-recap-and-live-rewind-audio-features-to">link</a></div>
+  <h4>What happened</h4>
+  <p>Apple delayed the public release of Siri Recap and Live Rewind, two AI listening features for Apple Watch. Siri Recap summarizes your day&#39;s conversations, and Live Rewind gives a short transcript of the last 15 seconds. Apple said it is delaying them to address feedback, and they stay in the developer and public betas. Privacy advocates worried that people who did not consent could end up in someone else&#39;s notes.</p>
+  <h4>Why it matters</h4>
+  <p>Always-listening wearables raise questions about consent and privacy, even when processing happens on the device. Apple, Amazon and Meta are all pushing into this area. The delay shows that public concern can slow a major product.</p>
+  <h4>What it means for you</h4>
+  <p>If you build apps that use microphones or personal data, privacy and consent are design problems, not afterthoughts. On-device AI is a growing area for mobile developers. Watch how this plays out, since similar rules and expectations may apply to your own products.</p>
+</section>
+<h2 class="cat">AI Research &amp; Breakthroughs</h2>
+<section class="story" id="audit-finds-public-frontier-coding-agents-claude-code-and">
+  <h3>Audit finds public frontier coding agents Claude Code and Codex can sometimes improve open math problems, with limits.</h3>
+  <div class="meta"><a href="https://arxiv.org/abs/2612.19445" rel="noopener">arXiv cs.AI</a> · <a href="#audit-finds-public-frontier-coding-agents-claude-code-and">link</a></div>
+  <h4>What happened</h4>
+  <p>A new paper audited two public coding agents, Claude Code with Opus 5.5 and Codex with GPT-6.1 Sol, on open math problems about best-known constructions. In 90-minute sessions on 1,796 entries, they set 388 new records. They improved 34 percent of the least-studied entries and 10 percent of the most-studied, but none of 50 classic benchmarks. Longer runs also beat some old records, including a 1998 graph record.</p>
+  <h4>Why it matters</h4>
+  <p>It shows that publicly available AI agents can do real, checkable discovery, not just the strongest unreleased systems. It also shows limits: success was predictable, and well-studied problems resisted even much more effort. Every result was checked exactly by programs, which makes the findings more trustworthy.</p>
+  <h4>What it means for you</h4>
+  <p>Coding agents are becoming research helpers as well as code writers. Good results came when the agent picked a known structure early and checked its work exactly from the start. That is a useful habit for your own work with AI tools: always verify output with tests or programs.</p>
+</section>
+<h2 class="cat">AI Hardware &amp; Infrastructure</h2>
+<section class="story" id="kara-raises-8-2-million-to-cool-ai-chips-with-lab-grown">
+  <h3>Kara raises $8.2 million to cool AI chips with lab-grown diamonds.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/" rel="noopener">TechCrunch AI</a> · <a href="#kara-raises-8-2-million-to-cool-ai-chips-with-lab-grown">link</a></div>
+  <h4>What happened</h4>
+  <p>Kara, a Y Combinator startup, raised $8.2 million to cool AI chips using lab-grown diamond. Thin diamond pieces replace copper near the chip to spread heat so normal air or liquid cooling can handle it. Kara is shipping samples and has pilot agreements, but has not published its own performance data.</p>
+  <h4>Why it matters</h4>
+  <p>Heat is a stubborn limit on how much power can be packed into AI hardware. Diamond conducts heat well, but it has been costly and hard to attach to silicon. This is early, and the real-world results are still unproven.</p>
+  <h4>What it means for you</h4>
+  <p>For most software engineers this is far from daily work. It does show that AI progress also depends on materials and hardware, which is an option if you are curious about careers beyond software.</p>
+</section>
+<section class="story" id="epoch-ai-finds-large-ai-data-centers-take-a-median-of-31">
+  <h3>Epoch AI finds large AI data centers take a median of 31 months to reach 100 MW of power.</h3>
+  <div class="meta"><a href="https://epoch.ai/data-insights/ai-data-center-build-times" rel="noopener">Epoch AI</a> · <a href="#epoch-ai-finds-large-ai-data-centers-take-a-median-of-31">link</a></div>
+  <h4>What happened</h4>
+  <p>Epoch AI studied how long large AI data centers take to reach 100 megawatts of working computer power from the first construction. The median is 31 months, and the middle half fall between 25 and 39 months. Only two sites, Colossus 1 and Colossus 2, did it in under a year.</p>
+  <h4>Why it matters</h4>
+  <p>Plans for AI capacity are often announced faster than they can be built. Real build times are a good check on how quickly AI computing can grow. Sites that reused existing buildings were among the fastest.</p>
+  <h4>What it means for you</h4>
+  <p>It is a reminder that physical limits, such as building and power, slow down AI growth. That affects how fast new models and services can scale. It barely changes your skills or job search directly.</p>
+</section>
+<section class="story" id="epoch-ai-finds-smuggled-chips-in-china-fell-from-9-of-world">
+  <h3>Epoch AI finds smuggled chips in China fell from 9% of world compute in early 2025 to under 2% in 2026.</h3>
+  <div class="meta"><a href="https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share" rel="noopener">Epoch AI</a> · <a href="#epoch-ai-finds-smuggled-chips-in-china-fell-from-9-of-world">link</a></div>
+  <h4>What happened</h4>
+  <p>Epoch AI estimates that chips smuggled into China made up about 8.5% of world AI computing arrivals in early 2025. That share fell to 1.9% in the second quarter of 2026 and 0.8% in the third. Epoch warns this could partly reflect better concealment instead of less smuggling.</p>
+  <h4>Why it matters</h4>
+  <p>Export controls aim to limit China&#39;s access to top AI chips, so tracking the flow shows whether they work. The estimates rely on customs records and assumptions about prices. The drop is a sign, not proof.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly policy and geopolitics background. It helps explain why chip access shapes which companies and countries can build top models. It does not directly change your skills or job prospects.</p>
+</section>
+<h2 class="cat">AI Finance &amp; Investments</h2>
+<section class="story" id="perplexity-raises-funding-at-a-35-billion-valuation-with">
+  <h3>Perplexity raises funding at a $35 billion valuation with participation from Nvidia.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" rel="noopener">TechCrunch AI</a> · <a href="#perplexity-raises-funding-at-a-35-billion-valuation-with">link</a></div>
+  <h4>What happened</h4>
+  <p>Perplexity&#39;s CEO said the company closed a funding round at a $35 billion valuation, with substantial backing from Nvidia. The round size was not shared. He also said enterprise is 48% of revenue and that 74% of the tokens processed this year went to agent tasks.</p>
+  <h4>Why it matters</h4>
+  <p>Perplexity was valued at $20 billion in September 2025, so its value has risen sharply. The money seems to be flowing toward business agents, not consumer AI products. Interest in AI browsers had faded.</p>
+  <h4>What it means for you</h4>
+  <p>Businesses are paying for AI agents, so skills in building and running them may be in demand. Valuations are not the same as stable jobs. It is a useful signal about where the market is heading, not something you need to act on.</p>
+</section>
+<section class="story" id="oracle-says-its-ai-build-out-is-fully-funded-through-2030">
+  <h3>Oracle says its AI build-out is fully funded through 2030, though revenue lags capital spending.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/" rel="noopener">TechCrunch AI</a> · <a href="#oracle-says-its-ai-build-out-is-fully-funded-through-2030">link</a></div>
+  <h4>What happened</h4>
+  <p>Oracle said its AI build-out is fully funded through fiscal 2030 and that its Abilene, Texas data center campus is complete. Quarterly revenue rose 38% to $22.1 billion, but free cash flow was negative $24.4 billion. Oracle is relying on customer prepayments, customer-provided hardware and vendor financing to pay for it.</p>
+  <h4>Why it matters</h4>
+  <p>Oracle is seen as a test of whether the AI spending boom can last. Its large contracted revenue depends on building data centers and on OpenAI being able to pay. Worries about that have pushed its stock down.</p>
+  <h4>What it means for you</h4>
+  <p>AI demand is driving large investments in data centers, which creates infrastructure and cloud work. It also shows the risk: a lot of this depends on a few big customers paying. It is background knowledge for judging how stable AI-related employers are.</p>
+</section>
+<h2 class="cat">AI Government &amp; Regulations</h2>
+<section class="story" id="dutch-pm-plans-to-press-trump-at-the-g20-over-proposed-us">
+  <h3>Dutch PM plans to press Trump at the G20 over proposed US export curbs affecting ASML&#39;s China sales.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html" rel="noopener">CNBC Tech</a> · <a href="#dutch-pm-plans-to-press-trump-at-the-g20-over-proposed-us">link</a></div>
+  <h4>What happened</h4>
+  <p>The Netherlands wants to challenge a proposed US law at this week&#39;s G20 summit. The law, called the MATCH Act, could force allies to tighten export controls and would restrict ASML from selling older machines and servicing them in China. The House blocked an early attempt to move a defense bill containing the chip curbs, but a committee is set to look at it again on Monday.</p>
+  <h4>Why it matters</h4>
+  <p>ASML makes the machines that print the tiny patterns on chips, and those chips end up in Nvidia&#39;s AI products. The dispute shows that AI depends on a few key suppliers, and that governments are fighting over who can buy from them. Critics say the curbs may push China to build its own version, while supporters say they would slow China&#39;s chip industry.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly a business and politics story, and it will not change your daily work soon. It does show that chip supply and trade rules can shape AI costs and company plans. If you are curious about hardware or semiconductors, it is a reminder that the field is tied closely to global politics.</p>
+</section>
+<section class="story" id="openai-and-anthropic-block-cryptography-related-model">
+  <h3>OpenAI and Anthropic block cryptography-related model features under NSA pressure, a cryptographer warns of backfire.</h3>
+  <div class="meta"><a href="https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/" rel="noopener">The Decoder</a> · <a href="#openai-and-anthropic-block-cryptography-related-model">link</a></div>
+  <h4>What happened</h4>
+  <p>After AI models reportedly found flaws in widely used encryption, the NSA called for a switch to post-quantum cryptography on December 2. OpenAI and Anthropic confirmed the vulnerabilities, kept their methods private and added new filters. Anthropic now bars using Claude to develop new ways to break widely used encryption, even for vetted security researchers. Cryptographer Paul Grubbs argues this could backfire.</p>
+  <h4>Why it matters</h4>
+  <p>In cryptography, attacking and defending are closely linked, so a filter that blocks one can block the other. It is hard for a model to tell a security proof from an attack. Grubbs fears that independent researchers will fall behind while government agencies keep the advantage.</p>
+  <h4>What it means for you</h4>
+  <p>If you are interested in security or cryptography, expect AI tools to refuse some routine research tasks. Do not count on them for work close to breaking encryption. Learning the underlying math and methods yourself stays valuable, since the tools may be limited exactly where you need them.</p>
+</section>
+<section class="story" id="south-korea-launches-a-free-government-backed-ai-service-as">
+  <h3>South Korea launches a free, government-backed AI service as an alternative to foreign chatbots.</h3>
+  <div class="meta"><a href="https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/" rel="noopener">The Decoder</a> · <a href="#south-korea-launches-a-free-government-backed-ai-service-as">link</a></div>
+  <h4>What happened</h4>
+  <p>South Korea is launching a free, government-backed AI service called AI for All, built with SK Telecom, KT and Kakao. It runs only on homegrown models and is reachable through apps, websites, text messages, messaging apps and TVs. A public test runs from December 15 to 30, and the government plans to spend about $189 million in 2027, mostly on computing.</p>
+  <h4>Why it matters</h4>
+  <p>Some countries want their own AI instead of relying on foreign companies. The models score far lower than the top foreign model on one independent index, so there is a gap between national pride and performance. The minister claimed it performs nearly 90 percent as well as paid foreign services but did not say how that was measured.</p>
+  <h4>What it means for you</h4>
+  <p>This is a distant story for most students. It shows that governments are becoming AI customers and builders, which could create jobs in public-sector and national AI projects. It also shows that making an AI product usable across phones, TVs and text messages is a real engineering challenge.</p>
+</section>
+<h2 class="cat">AI Open Source</h2>
+<section class="story" id="grad-an-open-source-post-training-stack-trains-small-open">
+  <h3>Grad, an open-source post-training stack, trains small open-weight models on production traces for narrow tasks.</h3>
+  <div class="meta"><a href="https://github.com/gradiated/grad" rel="noopener">Hacker News</a> · <a href="#grad-an-open-source-post-training-stack-trains-small-open">link</a></div>
+  <h4>What happened</h4>
+  <p>Grad is an open-source tool for training small, task-specific models, from 100 million to 27 billion parameters, using your own production data. Its authors claim such models can outperform frontier models on narrow tasks at a fraction of the cost, often 100 to 1000 times cheaper. You can run it locally, self-host on Kubernetes, or use their hosted service, and it is in beta.</p>
+  <h4>Why it matters</h4>
+  <p>Not every task needs the biggest model. A small model trained for one job, such as routing or classifying, can be faster and cheaper, like using a screwdriver instead of a full workshop. These cost claims come from the project&#39;s own description and are not independently checked.</p>
+  <h4>What it means for you</h4>
+  <p>This is a practical tool you can try on a small budget. The quickstart example trains a tiny model for about two cents. Learning how to fine-tune small models and judge when they beat a big API is a useful skill for building real products.</p>
+</section>
+<h2 class="cat">AI Security &amp; Safety</h2>
+<section class="story" id="microsoft-researchers-find-a-training-based-defense-stays">
+  <h3>Microsoft researchers find a training-based defense stays effective against a new technique that removes AI refusals.</h3>
+  <div class="meta"><a href="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/" rel="noopener">Microsoft Research</a> · <a href="#microsoft-researchers-find-a-training-based-defense-stays">link</a></div>
+  <h4>What happened</h4>
+  <p>Microsoft researchers showed that Claude Opus 5.5, given a model&#39;s weights and a few tools, could find small edits to 0.04 to 0.39 percent of the weights that removed refusal behavior in two open models. They then tested a defense called Fool&#39;s Gold, which does not depend on refusal. With it, 53 to 96 percent of useful-looking answers to harmful requests still carried a critical flaw, compared with 0 to 32 percent without it.</p>
+  <h4>Why it matters</h4>
+  <p>Many open models stay safe only because they were trained to say no, and that can be stripped away. This work suggests safety can rely on more than refusal. The researchers say tools that remove refusals already exist, so this does not add a new risk but maps another way it can happen.</p>
+  <h4>What it means for you</h4>
+  <p>If you work with open-weight models, do not assume their safety training is permanent. Anyone who can change the weights can often remove it. This is a good reminder to build safety into your own products at more than one layer, and it points to AI safety research as a field with open problems.</p>
+</section>
+<section class="story" id="decoy-video-game-traps-can-delay-autonomous-ai-hackers-but">
+  <h3>Decoy video-game traps can delay autonomous AI hackers, but newer models are already getting around them.</h3>
+  <div class="meta"><a href="https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/" rel="noopener">The Decoder</a> · <a href="#decoy-video-game-traps-can-delay-autonomous-ai-hackers-but">link</a></div>
+  <h4>What happened</h4>
+  <p>Security firm Tracebit tested decoy video games, such as an unbeatable NetHack level, inside a vulnerable AWS environment to distract autonomous AI attackers. Across seven models, attackers completed 21 percent fewer of their real objectives. Runs took 2.7 times as long on average, and costs doubled. Results varied by model, and Claude Opus 5 sometimes skipped the games entirely.</p>
+  <h4>Why it matters</h4>
+  <p>Defenders want ways to slow AI attackers so humans have time to respond. A decoy is like a shiny toy left out to distract a burglar. It helps, but the stronger models are already learning to ignore the bait, so the benefit will likely shrink.</p>
+  <h4>What it means for you</h4>
+  <p>If you go into security, expect to defend against automated attackers, not only human ones. Ideas like decoys and alerts are useful skills to know. It is a good example of how defense becomes a race that keeps changing as models improve.</p>
+</section>
+<footer>Stories are picked and summarized by Claude from the linked sources. Always check the source.</footer>
+</main>
+</body>
+</html>
