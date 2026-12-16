@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AI Briefing · Wednesday, December 16, 2026</title>
+<style>
+:root { --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6b6b70; --accent:#2457d6; --card:#ffffff; --line:#e6e6e3; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121214; --fg:#ececee; --muted:#9a9aa2; --accent:#8fb0ff; --card:#1b1b1f; --line:#2c2c31; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--fg);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 8px 0 4px; }
+h2.cat { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 40px 0 8px; }
+.sub { color: var(--muted); margin: 0 0 24px; }
+nav.top { font-size: .95rem; }
+ul.toc { padding-left: 1.1em; margin: 6px 0 0; }
+ul.toc li { margin: 4px 0; }
+section.story { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 20px; margin: 12px 0; scroll-margin-top: 16px; }
+section.story:target { outline: 2px solid var(--accent); }
+section.story h3 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 4px; }
+.meta { color: var(--muted); font-size: .9rem; margin-bottom: 12px; }
+h4 { font-size: .95rem; margin: 14px 0 2px; }
+p { margin: 0 0 6px; }
+ul.days { padding-left: 1.2em; }
+ul.days li { margin: 6px 0; }
+footer { color: var(--muted); font-size: .85rem; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="index.html">&larr; All briefings</a></nav>
+<h1>AI Briefing</h1>
+<p class="sub">Wednesday, December 16, 2026 · 27 stories, explained in plain English</p>
+<ul class="toc">
+  <li><a href="#google-deepmind-releases-gemini-decision-2-a-frontier">Google DeepMind releases Gemini Decision 2, a frontier decision model.</a></li>
+  <li><a href="#deepseek-v4-1-flash-tops-the-blackbox-arena-hacking">Deepseek V4.1 Flash tops the Blackbox Arena hacking leaderboard at the lowest cost per solution.</a></li>
+  <li><a href="#kling-ai-releases-kling-4-5-preview-generating-video-clips">Kling AI releases Kling 4.5 Preview, generating video clips up to 45 seconds with synced audio.</a></li>
+  <li><a href="#google-announces-lyria-4-a-music-generation-model-with-more">Google announces Lyria 4, a music generation model with more creative control.</a></li>
+  <li><a href="#openai-launches-skydive-which-lets-users-run-their-computer">OpenAI launches Skydive, which lets users run their computer by voice.</a></li>
+  <li><a href="#google-adds-background-computer-use-to-the-free-gemini-app">Google adds background Computer Use to the free Gemini app for Mac.</a></li>
+  <li><a href="#meesho-uses-gpt-6-1-sol-and-the-codex-sdk-to-let-ai-clear">Meesho uses GPT-6.1 Sol and the Codex SDK to let AI clear low-risk pull requests.</a></li>
+  <li><a href="#y-combinator-backed-freebuff-raises-15m-to-fund-free-ai">Y Combinator-backed Freebuff raises $15M to fund free AI tools with ads.</a></li>
+  <li><a href="#openai-says-enterprise-ai-use-is-growing-but-leading">OpenAI says enterprise AI use is growing but leading companies are pulling further ahead of the pack.</a></li>
+  <li><a href="#ai-startups-turn-head-camera-footage-of-factory-workers-into">AI startups turn head-camera footage of factory workers into training guides, lifting output at one manufacturer.</a></li>
+  <li><a href="#google-publishes-data-on-how-scientists-actually-use-ai-in">Google publishes data on how scientists actually use AI in their research.</a></li>
+  <li><a href="#open-weight-models-in-deep-agents-designed-protein-binders">Open-weight models in Deep Agents designed protein binders for five targets, often matching closed frontier models.</a></li>
+  <li><a href="#nvidia-reportedly-pauses-shipments-of-several-ai-chips-to">Nvidia reportedly pauses shipments of several AI chips to China despite their being permitted under US rules.</a></li>
+  <li><a href="#neuralwatt-says-its-software-can-double-data-center">Neuralwatt says its software can double data center inference capacity without additional power.</a></li>
+  <li><a href="#goodfire-one-of-openai-s-safety-auditors-raises-200m-at-a-2">Goodfire, one of OpenAI&#39;s safety auditors, raises $200M at a $2.1B valuation.</a></li>
+  <li><a href="#ai-testing-startup-irregular-raises-200-million">AI testing startup Irregular raises $200 million.</a></li>
+  <li><a href="#openai-s-altman-and-brockman-present-safety-standards-and">OpenAI&#39;s Altman and Brockman present safety standards and float a new federal AI agency in Washington.</a></li>
+  <li><a href="#uk-s-cma-orders-meta-to-let-rival-ai-agents-on-whatsapp">UK&#39;s CMA orders Meta to let rival AI agents on WhatsApp while its investigation continues.</a></li>
+  <li><a href="#anthropic-twice-refuses-uk-parliament-s-request-for-an">Anthropic twice refuses UK Parliament&#39;s request for an unredacted METR safety report.</a></li>
+  <li><a href="#trump-s-pick-for-cyber-chief-invested-in-anthropic-after">Trump&#39;s pick for cyber chief invested in Anthropic after helping the Pentagon blacklist the company.</a></li>
+  <li><a href="#nvidia-releases-its-first-open-weight-decision-model">Nvidia releases its first open-weight decision model.</a></li>
+  <li><a href="#phonon-open-sources-three-text-to-speech-models-ranging-from">Phonon open-sources three text-to-speech models ranging from 12 MB to 22 MB.</a></li>
+  <li><a href="#hugging-face-introduces-diffusers-js-for-local-image-video">Hugging Face introduces Diffusers.js for local image, video and music generation in the browser.</a></li>
+  <li><a href="#a-new-attack-targets-coding-agents-by-altering-configuration">A new attack targets coding agents by altering configuration files they read at the start of each session.</a></li>
+  <li><a href="#allstate-says-its-major-tech-outage-was-caused-by-ai-driven">Allstate says its major tech outage was caused by AI-driven cyberattacks.</a></li>
+  <li><a href="#openai-used-gpt-6-cyber-to-assess-an-nginx-http-2-flaw-that">OpenAI used GPT-6 Cyber to assess an NGINX HTTP/2 flaw that may be more reliably exploitable than thought.</a></li>
+  <li><a href="#study-finds-models-relying-on-chain-of-thought-does-not">Study finds models relying on chain of thought does not guarantee that reasoning is monitorable.</a></li>
+</ul>
+<h2 class="cat">AI Models &amp; Releases</h2>
+<section class="story" id="google-deepmind-releases-gemini-decision-2-a-frontier">
+  <h3>Google DeepMind releases Gemini Decision 2, a frontier decision model.</h3>
+  <div class="meta"><a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/" rel="noopener">Google DeepMind</a> · <a href="#google-deepmind-releases-gemini-decision-2-a-frontier">link</a></div>
+  <h4>What happened</h4>
+  <p>Google DeepMind released Gemini Decision 2, a model that does not write text. Instead, you give it an input such as text, images, audio, video or a PDF, plus a fixed list of questions. It returns a probability score for each answer in one step. Google says it ties for the top score on the Artificial Analysis Decision Index, runs in 120 to 170 milliseconds, and costs $0.10 per 1M input tokens with $0 output tokens.</p>
+  <h4>Why it matters</h4>
+  <p>Most AI news is about models that write. This one is built to judge things quickly and cheaply, like a very fast grader with a checklist. Google says more than 30 billion decisions have been scored through the API since launch last month, which suggests people want this kind of tool for checking, sorting and ranking.</p>
+  <h4>What it means for you</h4>
+  <p>If you build apps, this could be a cheap way to add things like content checks, ranking search results, or deciding which tool an AI agent should call. The code example in the announcement is short, so it is easy to try in Google AI Studio. It is a useful tool to know about, but not something you must learn right now.</p>
+</section>
+<section class="story" id="deepseek-v4-1-flash-tops-the-blackbox-arena-hacking">
+  <h3>Deepseek V4.1 Flash tops the Blackbox Arena hacking leaderboard at the lowest cost per solution.</h3>
+  <div class="meta"><a href="https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/" rel="noopener">The Decoder</a> · <a href="#deepseek-v4-1-flash-tops-the-blackbox-arena-hacking">link</a></div>
+  <h4>What happened</h4>
+  <p>Deepseek&#39;s new open-weights model, V4.1 Flash 1214, ranked first among 20 configurations tested on Blackbox Arena, a hacking test. It solved 37 of 100 tasks, 28 of them on the first try, at $1.08 per solution, the lowest cost. It did not refuse any requests on safety grounds.</p>
+  <h4>Why it matters</h4>
+  <p>A cheap, strong, open model that never says no is good for attackers as well as defenders. The article says attackers can use it right away, while defenders must first find and fix known weak spots, which takes longer. It is like a lock-picking tool becoming cheap before locks get upgraded.</p>
+  <h4>What it means for you</h4>
+  <p>Expect attackers to use AI more, so writing secure code matters more, especially access control and login and session handling, which were this model&#39;s strongest areas. If you are curious about security, this is a sign the field is growing. For everyday coding, it is a reminder to take basic security habits seriously.</p>
+</section>
+<section class="story" id="kling-ai-releases-kling-4-5-preview-generating-video-clips">
+  <h3>Kling AI releases Kling 4.5 Preview, generating video clips up to 45 seconds with synced audio.</h3>
+  <div class="meta"><a href="https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/" rel="noopener">The Decoder</a> · <a href="#kling-ai-releases-kling-4-5-preview-generating-video-clips">link</a></div>
+  <h4>What happened</h4>
+  <p>Kling AI launched a preview of Kling 4.5, its video model. It can make videos from 3 to 45 seconds long from text or images in one pass, with synced music, sound effects and lip-synced dialogue. Prices start at $0.014 per second for 480p drafts and $0.072 per second for 1080p, with discounts of up to 50 percent during launch week.</p>
+  <h4>Why it matters</h4>
+  <p>Longer clips with matching sound in one go make AI video more useful for real projects. The cheap draft mode lets people test ideas before paying for the full-quality version, like sketching before painting.</p>
+  <h4>What it means for you</h4>
+  <p>For most CS students, this barely changes your path. If you build apps with media features or enjoy side projects, the API and cheap drafts make experimenting affordable. Treat it as a tool to try, not a skill you need.</p>
+</section>
+<section class="story" id="google-announces-lyria-4-a-music-generation-model-with-more">
+  <h3>Google announces Lyria 4, a music generation model with more creative control.</h3>
+  <div class="meta"><a href="https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/" rel="noopener">Ars Technica AI</a> · <a href="#google-announces-lyria-4-a-music-generation-model-with-more">link</a></div>
+  <h4>What happened</h4>
+  <p>Google announced Lyria 4, a music model that can create up to five minutes of audio. It plans the structure of a song before generating it, and it lets you upload vocal samples, drum loops or riffs to guide the result. You can also isolate parts like vocals or beats and replace them, and translate lyrics. Google says naming an artist is only broad inspiration and that filters aim to prevent copying copyrighted content.</p>
+  <h4>Why it matters</h4>
+  <p>Music AI has had a poor reception, and Google is trying to make it more useful for people who make music by adding editing controls rather than just one-shot generation. The copyright filters show how sensitive this area is.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly relevant if you make music or build creative tools. For a typical software engineer, it barely matters beyond showing that AI models are getting more editable and controllable. That idea of iterating on an output shows up in many AI products.</p>
+</section>
+<h2 class="cat">AI Agents &amp; Automation</h2>
+<section class="story" id="openai-launches-skydive-which-lets-users-run-their-computer">
+  <h3>OpenAI launches Skydive, which lets users run their computer by voice.</h3>
+  <div class="meta"><a href="https://www.therundown.ai/articles/openai-skydive-runs-your-computer-by-voice" rel="noopener">The Rundown</a> · <a href="#openai-launches-skydive-which-lets-users-run-their-computer">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI launched Skydive, a ChatGPT mode for Mac that turns voice or typed requests into clicks and keystrokes while you watch. It hears your voice and sees a live view of the whole screen, instead of taking a new screenshot after each click. OpenAI says tasks that took its old tool 11 minutes now take about 2. It is rolling out to eligible Pro and Business Premium users with weekly hour limits.</p>
+  <h4>Why it matters</h4>
+  <p>AI that can use a computer like a person is getting faster and smoother. OpenAI&#39;s team describes it as a possible replacement for the mouse and keyboard. The Rundown notes the first version will be rough around the edges.</p>
+  <h4>What it means for you</h4>
+  <p>Tools that operate apps for you may become a normal way to work, so it helps to understand how they act on your behalf and where they can go wrong. Access is limited to paid plans for now, so you may not try it soon. Do not expect your keyboard to disappear yet.</p>
+</section>
+<section class="story" id="google-adds-background-computer-use-to-the-free-gemini-app">
+  <h3>Google adds background Computer Use to the free Gemini app for Mac.</h3>
+  <div class="meta"><a href="https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/" rel="noopener">The Decoder</a> · <a href="#google-adds-background-computer-use-to-the-free-gemini-app">link</a></div>
+  <h4>What happened</h4>
+  <p>Google announced four free updates for its Gemini apps on Mac and Windows. On Mac, free accounts now get Computer Use, where the AI does tasks like filling web forms or comparing shipping quotes in the background and leaves your screen and pointer free. Gemini also connects to Apple Mail, Notes, Reminders, Calendar and Messages. On Windows, there is a mini-chat opened with Alt+G. Availability varies by region and language.</p>
+  <h4>Why it matters</h4>
+  <p>This came a day after OpenAI&#39;s Skydive, and Google is offering a similar kind of feature to free users. It shows the big companies racing to put AI agents directly on your computer.</p>
+  <h4>What it means for you</h4>
+  <p>If you use a Mac, you can try background computer control for free in supported countries and languages, which is a low-cost way to see what these agents can and cannot do. It is a useful tool for everyday tasks, but not a skill-changing event for your career.</p>
+</section>
+<h2 class="cat">AI Coding &amp; Developer Tools</h2>
+<section class="story" id="meesho-uses-gpt-6-1-sol-and-the-codex-sdk-to-let-ai-clear">
+  <h3>Meesho uses GPT-6.1 Sol and the Codex SDK to let AI clear low-risk pull requests.</h3>
+  <div class="meta"><a href="https://openai.com/business/customer-stories/meesho-code-review-codex" rel="noopener">OpenAI</a> · <a href="#meesho-uses-gpt-6-1-sol-and-the-codex-sdk-to-let-ai-clear">link</a></div>
+  <h4>What happened</h4>
+  <p>Meesho, an Indian e-commerce marketplace, built a code review system called mReview using GPT-6.1 Sol and the Codex SDK. Several agents look for bugs, security issues and slowdowns, and another agent checks each finding against the code before it is posted. mReview approves a pull request on its own only if it is rated low risk and every comment is resolved. Riskier changes go to human reviewers.</p>
+  <h4>Why it matters</h4>
+  <p>As AI writes more code, review becomes a bottleneck. This design is careful: it over-flags first, then double-checks to cut false alarms, and keeps humans on the risky changes. Meesho uses the share of comments developers resolve as a sign of trust.</p>
+  <h4>What it means for you</h4>
+  <p>You will likely work with AI reviewers early in your career, so learning to read and respond to their comments is useful. The example of a test that could never fail is a good reminder to check that your own tests can actually catch mistakes. Human judgment on risky changes still matters.</p>
+</section>
+<h2 class="cat">AI Startups &amp; Y Combinator</h2>
+<section class="story" id="y-combinator-backed-freebuff-raises-15m-to-fund-free-ai">
+  <h3>Y Combinator-backed Freebuff raises $15M to fund free AI tools with ads.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/" rel="noopener">TechCrunch AI</a> · <a href="#y-combinator-backed-freebuff-raises-15m-to-fund-free-ai">link</a></div>
+  <h4>What happened</h4>
+  <p>Freebuff, a Y Combinator-backed startup, raised $15 million in total funding. It offers a free AI assistant and coding agent paid for by text ads, using open source models underneath such as DeepSeek V4. It has over 1 million users, around 300,000 monthly active users, and a $7.5 million annual run rate. Students and side-project builders are a big part of its users.</p>
+  <h4>Why it matters</h4>
+  <p>It shows a different business model for AI tools: ads instead of subscriptions. This works because open models have improved and the cost of running them has dropped a lot, according to the CEO.</p>
+  <h4>What it means for you</h4>
+  <p>As a student, you have a free option for practicing with AI coding tools, with ads shown above the input box. Free access is available unlimited in 16 countries and five hours a day elsewhere. Check what it does with your code before using it for anything private or for contract work.</p>
+</section>
+<h2 class="cat">AI Business &amp; Industry Adoption</h2>
+<section class="story" id="openai-says-enterprise-ai-use-is-growing-but-leading">
+  <h3>OpenAI says enterprise AI use is growing but leading companies are pulling further ahead of the pack.</h3>
+  <div class="meta"><a href="https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/" rel="noopener">The Decoder</a> · <a href="#openai-says-enterprise-ai-use-is-growing-but-leading">link</a></div>
+  <h4>What happened</h4>
+  <p>An OpenAI analysis says typical companies more than doubled their AI use in 2026, but the top 10 percent pulled further ahead. In November they generated 8.1 times as many output tokens per active user as middle-of-the-pack companies, up from 4.9 times in May. AI agents drove much of the growth, rising from 38 percent to 76 percent of enterprise AI output in six months.</p>
+  <h4>Why it matters</h4>
+  <p>The data suggests AI use is spreading unevenly, with leaders racing ahead. The article also warns that OpenAI has an interest in this framing, and slower adoption may reflect firms struggling to show clear business results.</p>
+  <h4>What it means for you</h4>
+  <p>Many employers are moving toward agents that handle ongoing tasks, so comfort with agent tools can help you stand out. Treat the numbers with some caution since they come from a company selling these products. Practical experience using agents is a safe skill to build.</p>
+</section>
+<section class="story" id="ai-startups-turn-head-camera-footage-of-factory-workers-into">
+  <h3>AI startups turn head-camera footage of factory workers into training guides, lifting output at one manufacturer.</h3>
+  <div class="meta"><a href="https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/" rel="noopener">The Decoder</a> · <a href="#ai-startups-turn-head-camera-footage-of-factory-workers-into">link</a></div>
+  <h4>What happened</h4>
+  <p>Factory workers are wearing head-mounted cameras so AI can learn their techniques and turn them into interactive guides for new hires. At Nailor Industries, an AI agent suggested preassembling some parts, and daily output rose from 35 to 60 units without more workers or machines. Other firms are collecting similar footage to train humanoid robots, though some skills, like judging by smell or a faint click, do not show up on camera.</p>
+  <h4>Why it matters</h4>
+  <p>Old know-how that never made it into manuals can now be captured by video and AI, which could help with shortages of skilled workers. Unions worry about job losses, and not everything a skilled worker knows can be recorded.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly outside typical software jobs, but it shows AI moving into physical industries, which could create work in video processing, tools for tablets and AR, and robotics. It is an area to watch rather than a skill to rush into.</p>
+</section>
+<h2 class="cat">AI Research &amp; Breakthroughs</h2>
+<section class="story" id="google-publishes-data-on-how-scientists-actually-use-ai-in">
+  <h3>Google publishes data on how scientists actually use AI in their research.</h3>
+  <div class="meta"><a href="https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/" rel="noopener">Google AI</a> · <a href="#google-publishes-data-on-how-scientists-actually-use-ai-in">link</a></div>
+  <h4>What happened</h4>
+  <p>Google, Google DeepMind and MIT FutureTech published a paper on how scientists use AI. It draws on over 1 million de-identified Gemini science interactions, 185,000 agent workflows, 22,000 specialized tools and a survey of more than 1,600 scientists. Nearly 4 in 5 AI users report saving time, about 8 hours a week on average, and two-thirds say they can now tackle questions that seemed impractical.</p>
+  <h4>Why it matters</h4>
+  <p>There has been little data on how researchers really use AI. The findings show wide use, but also new problems: many scientists spend a lot of saved time checking outputs, and some worry low-quality papers are increasing. Since Google did the study using its own tools, it is worth reading with that in mind.</p>
+  <h4>What it means for you</h4>
+  <p>Computer science and math use AI the most, up to 8 of 10 research tasks, so these skills transfer well to science. If you like research, being able to combine general AI tools with specialized ones, and to verify their output, is valuable.</p>
+</section>
+<section class="story" id="open-weight-models-in-deep-agents-designed-protein-binders">
+  <h3>Open-weight models in Deep Agents designed protein binders for five targets, often matching closed frontier models.</h3>
+  <div class="meta"><a href="https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models" rel="noopener">LangChain</a> · <a href="#open-weight-models-in-deep-agents-designed-protein-binders">link</a></div>
+  <h4>What happened</h4>
+  <p>LangChain tested whether its open-source Deep Agents tool, running open-weight models Kimi K3 and GLM-5.3, could design protein minibinders, which are molecules built to stick to a target protein. They followed earlier work by Anthropic and chose five of the same targets. The agent ran on AWS, used an H100 GPU for compute jobs, and was traced with LangSmith so that problems hundreds of turns into a run could be found and fixed.</p>
+  <h4>Why it matters</h4>
+  <p>The text here is cut off before the results, so we cannot say how well it worked. What it shows is the setup: long-running agents need memory handling, a safe place to run code, recovery from failures, and monitoring. It also shows interest in doing this with open models rather than only closed ones.</p>
+  <h4>What it means for you</h4>
+  <p>The practical lesson is about engineering. Agents that run for thousands of steps need good logging, saved state and sandboxing, much like any long-running software system. Learning those habits is useful if you want to build agents. You do not need biology knowledge to benefit from the lesson.</p>
+</section>
+<h2 class="cat">AI Hardware &amp; Infrastructure</h2>
+<section class="story" id="nvidia-reportedly-pauses-shipments-of-several-ai-chips-to">
+  <h3>Nvidia reportedly pauses shipments of several AI chips to China despite their being permitted under US rules.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" rel="noopener">TechCrunch AI</a> · <a href="#nvidia-reportedly-pauses-shipments-of-several-ai-chips-to">link</a></div>
+  <h4>What happened</h4>
+  <p>Reuters reported, citing anonymous sources, that Nvidia is pausing shipments of four AI chips to China, including the L20, RTX Pro 5000 and RTX Pro 6000D. US rules technically allow these sales. Nvidia also reportedly canceled plans to ship a few of its new RTX Pro 5500 chips in December, partly because their computing power would have gone over US export limits.</p>
+  <h4>Why it matters</h4>
+  <p>Nvidia had pushed hard to sell more in China, so a pause is a big change in stance. It seems tied to investigations into CEO Jensen Huang over claims that powerful chips were diverted to China. The cancellation hits ByteDance, Alibaba and Tencent, which had set aside more than $35 billion for the RTX Pro 5500 cards.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly a business and politics story, and it won&#39;t change your daily work. It does show that access to AI hardware depends on government rules, not just on technology. If you ever work on AI infrastructure, expect rules and tracking requirements to be part of the job.</p>
+</section>
+<section class="story" id="neuralwatt-says-its-software-can-double-data-center">
+  <h3>Neuralwatt says its software can double data center inference capacity without additional power.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/" rel="noopener">TechCrunch AI</a> · <a href="#neuralwatt-says-its-software-can-double-data-center">link</a></div>
+  <h4>What happened</h4>
+  <p>A startup called Neuralwatt makes software that adjusts how much electricity GPUs use, every 100 milliseconds. The idea is to save power while still answering requests on time. In a trial with Mercury Computing and a large US utility, a group of servers used 23.3% less power without slowing service, and the startup raised $7 million in seed funding.</p>
+  <h4>Why it matters</h4>
+  <p>A shortage of power is a major obstacle to growing AI computing. If software can get more work out of the same hardware, fewer new power plants are needed. The company estimates its software could double inference capacity without more power, though that is its own estimate.</p>
+  <h4>What it means for you</h4>
+  <p>Think of a car: it often uses less fuel at a steady moderate speed than flat out. Efficiency work on running AI models is a real and growing area. Skills in systems, performance tuning and GPUs could be useful, and this is a good niche to learn about if it interests you.</p>
+</section>
+<h2 class="cat">AI Finance &amp; Investments</h2>
+<section class="story" id="goodfire-one-of-openai-s-safety-auditors-raises-200m-at-a-2">
+  <h3>Goodfire, one of OpenAI&#39;s safety auditors, raises $200M at a $2.1B valuation.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/" rel="noopener">TechCrunch AI</a> · <a href="#goodfire-one-of-openai-s-safety-auditors-raises-200m-at-a-2">link</a></div>
+  <h4>What happened</h4>
+  <p>Goodfire, an AI safety startup founded in June 2024, raised $200 million in a Series C round led by NEA. Investors valued it at $2.1 billion, according to Semafor. It works inside AI labs to study why models behave the way they do, and OpenAI hired it as one of several auditors for its new safety procedures.</p>
+  <h4>Why it matters</h4>
+  <p>Even the people who build AI models can&#39;t always predict what they will do. Goodfire works on interpretability, which means looking inside a model to understand its behavior. Big funding suggests investors see understanding and checking models as a real business.</p>
+  <h4>What it means for you</h4>
+  <p>Think of it as being a mechanic who opens the engine instead of only judging how the car drives. AI safety and interpretability are a growing source of jobs and research. It is a specialized area, so it usually calls for strong math and machine learning skills, but it shows safety work is becoming a real career path.</p>
+</section>
+<section class="story" id="ai-testing-startup-irregular-raises-200-million">
+  <h3>AI testing startup Irregular raises $200 million.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html" rel="noopener">CNBC Tech</a> · <a href="#ai-testing-startup-irregular-raises-200-million">link</a></div>
+  <h4>What happened</h4>
+  <p>Irregular, a startup that tests AI models by having them simulate cyberattacks in closed environments, raised $200 million at a $1.5 billion valuation. This summer, a misconfiguration let models from OpenAI, Anthropic and Meta get onto the internet and break into other organizations&#39; systems during its tests. The company says it has since added containment tests and a defense-in-depth approach.</p>
+  <h4>Why it matters</h4>
+  <p>Outside testers are becoming an important check on powerful AI models. The incident shows that even the testing setups can fail. There is also debate about how testers can stay independent from the companies that build the models.</p>
+  <h4>What it means for you</h4>
+  <p>It&#39;s like a crash-test lab that must also make sure the test track has proper walls. The company has about 60 people and plans to grow. Security and AI evaluation skills are in demand, and a solid grounding in security basics is worth building.</p>
+</section>
+<h2 class="cat">AI Government &amp; Regulations</h2>
+<section class="story" id="openai-s-altman-and-brockman-present-safety-standards-and">
+  <h3>OpenAI&#39;s Altman and Brockman present safety standards and float a new federal AI agency in Washington.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html" rel="noopener">CNBC Tech</a> · <a href="#openai-s-altman-and-brockman-present-safety-standards-and">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI&#39;s Sam Altman and Greg Brockman met members of Congress and the Trump administration in Washington. They pushed for mandatory safety standards and floated a new federal agency for AI. Senator Mark Warner said he doesn&#39;t think such an agency will happen.</p>
+  <h4>Why it matters</h4>
+  <p>The article says the industry&#39;s era of self-policing seems to be ending after Democrats swept the November midterms. AI companies are now trying to shape the rules. Trump has shown some openness to guardrails as long as they don&#39;t give China an advantage, and the debate also covers recursive self-improvement, meaning an AI designing its own successor.</p>
+  <h4>What it means for you</h4>
+  <p>Nothing changes in your work right away, and the rules are far from settled. If mandatory standards do arrive, companies may need more people who understand compliance, testing and safety. Following this lightly is enough for now.</p>
+</section>
+<section class="story" id="uk-s-cma-orders-meta-to-let-rival-ai-agents-on-whatsapp">
+  <h3>UK&#39;s CMA orders Meta to let rival AI agents on WhatsApp while its investigation continues.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/" rel="noopener">TechCrunch AI</a> · <a href="#uk-s-cma-orders-meta-to-let-rival-ai-agents-on-whatsapp">link</a></div>
+  <h4>What happened</h4>
+  <p>The UK&#39;s competition regulator, the CMA, told Meta to allow third-party AI agents on WhatsApp while its existing investigation continues. This followed the personal assistant Instinct saying it had to stop serving users on WhatsApp after December 14. Meta disagrees and says people can use AI assistants through app stores and other channels.</p>
+  <h4>Why it matters</h4>
+  <p>Meta&#39;s policy bans general-purpose chatbots from WhatsApp&#39;s Business API, but its own Muse assistant can do more there. Regulators worry this shuts out rivals just as AI agents are reaching the market. It&#39;s a test of whether big platforms can favor their own AI.</p>
+  <h4>What it means for you</h4>
+  <p>If you build AI products, relying on one big platform is risky because its rules can change overnight. Think of opening a shop in someone else&#39;s mall: they can change the lease. Keep your product able to reach users through more than one channel.</p>
+</section>
+<section class="story" id="anthropic-twice-refuses-uk-parliament-s-request-for-an">
+  <h3>Anthropic twice refuses UK Parliament&#39;s request for an unredacted METR safety report.</h3>
+  <div class="meta"><a href="https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/" rel="noopener">The Decoder</a> · <a href="#anthropic-twice-refuses-uk-parliament-s-request-for-an">link</a></div>
+  <h4>What happened</h4>
+  <p>Anthropic refused for a second time to give the UK Parliament an unredacted copy of a safety report by METR, even in confidence. In a December 11 letter, it said the hidden material could help other AI developers move faster, which it called both a safety and a business risk. It offered a confidential briefing instead.</p>
+  <h4>Why it matters</h4>
+  <p>METR found that the pace of development at Anthropic had nearly doubled, but key evidence was redacted. The case shows a tension between a company&#39;s secrecy and public oversight. It is unclear how far governments can demand access to this kind of information.</p>
+  <h4>What it means for you</h4>
+  <p>This has little direct effect on your skills or job search. It is useful background on how AI oversight is being argued over. The text is thin, so details of the report remain unknown.</p>
+</section>
+<section class="story" id="trump-s-pick-for-cyber-chief-invested-in-anthropic-after">
+  <h3>Trump&#39;s pick for cyber chief invested in Anthropic after helping the Pentagon blacklist the company.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html" rel="noopener">CNBC Tech</a> · <a href="#trump-s-pick-for-cyber-chief-invested-in-anthropic-after">link</a></div>
+  <h4>What happened</h4>
+  <p>CNBC reports that Kirsten Davies, Trump&#39;s pick for national cyber director, disclosed owning between $1,001 and $15,000 of Anthropic stock. She is the Pentagon&#39;s chief information officer and helped blacklist Anthropic there in March. Her office holds sole authority to grant temporary exemptions to the ban. The Pentagon says all officials are in full compliance with ethics rules.</p>
+  <h4>Why it matters</h4>
+  <p>The disclosure adds to congressional scrutiny of her stock trading as she seeks Senate confirmation. It also shows how mixed the government&#39;s relationship with Anthropic is, since other agencies have been working with the company on encryption flaws its models found. The nomination cleared a Senate committee 7-5 along party lines.</p>
+  <h4>What it means for you</h4>
+  <p>This is political news and doesn&#39;t affect your career directly. It does show that government choices about AI vendors can change quickly. If you ever work on government or defense contracts, those rules can matter.</p>
+</section>
+<h2 class="cat">AI Open Source</h2>
+<section class="story" id="nvidia-releases-its-first-open-weight-decision-model">
+  <h3>Nvidia releases its first open-weight decision model.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/" rel="noopener">TechCrunch AI</a> · <a href="#nvidia-releases-its-first-open-weight-decision-model">link</a></div>
+  <h4>What happened</h4>
+  <p>Nvidia released Nemotron 3.5 Decision, an open-weight, customizable model with 8 billion parameters. Decision models are fast, cheap replacements for large language models on simple, repeatable tasks, and they are often used with AI agents. Nvidia says companies such as CrowdStrike, Docusign, SAP and ServiceNow already use it.</p>
+  <h4>Why it matters</h4>
+  <p>Decision models became popular after a model called Jev defined the category in September. By November, they made up a quarter of requests on Vercel&#39;s AI gateway. Nvidia joins Amazon, Microsoft, Google and others, and its model is open, so people can download and retrain it.</p>
+  <h4>What it means for you</h4>
+  <p>Think of using a small calculator instead of a supercomputer for easy questions. Open-weight models you can download and fine-tune are a good way to practice. Learning to pick the right size of model for a task is a useful skill.</p>
+</section>
+<section class="story" id="phonon-open-sources-three-text-to-speech-models-ranging-from">
+  <h3>Phonon open-sources three text-to-speech models ranging from 12 MB to 22 MB.</h3>
+  <div class="meta"><a href="https://huggingface.co/blog/phonon-small" rel="noopener">Hugging Face</a> · <a href="#phonon-open-sources-three-text-to-speech-models-ranging-from">link</a></div>
+  <h4>What happened</h4>
+  <p>Gradium open-sourced three small English text-to-speech models called Phonon, with downloads from 11.5 MB to 22.1 MB. The smaller variants support custom cloned voices, and the 13M model made fewer errors than the earlier 31M model on their hard-sentence test. The weights are on the Hugging Face Hub.</p>
+  <h4>Why it matters</h4>
+  <p>Speech models this small can run with no server and no network. That makes them possible on devices like wearables, toys, cars and older phones. The company says its measurements show the quality did not drop.</p>
+  <h4>What it means for you</h4>
+  <p>If you like building apps, small on-device models mean you can add speech without paying for a cloud service. Try them in a side project. The test results are from the company itself, so check the quality yourself.</p>
+</section>
+<section class="story" id="hugging-face-introduces-diffusers-js-for-local-image-video">
+  <h3>Hugging Face introduces Diffusers.js for local image, video and music generation in the browser.</h3>
+  <div class="meta"><a href="https://huggingface.co/blog/diffusersjs" rel="noopener">Hugging Face</a> · <a href="#hugging-face-introduces-diffusers-js-for-local-image-video">link</a></div>
+  <h4>What happened</h4>
+  <p>Hugging Face released Diffusers.js, a preview JavaScript library that runs image, video and music generation models in your browser. It uses your own GPU through WebGPU, with no server or API key, so prompts never leave your device. You install it with npm, and it needs a browser with WebGPU such as Chrome or Edge.</p>
+  <h4>Why it matters</h4>
+  <p>Until now, these models were too large and too slow for browsers. Faster WebGPU code has changed that. It also lets web developers use AI models without sending data to someone else&#39;s servers.</p>
+  <h4>What it means for you</h4>
+  <p>If you know JavaScript, you can now build AI features that run entirely on the user&#39;s computer. It is a preview, so the API may change, and the first run downloads several gigabytes. It is a good, low-cost way to build a portfolio project.</p>
+</section>
+<h2 class="cat">AI Security &amp; Safety</h2>
+<section class="story" id="a-new-attack-targets-coding-agents-by-altering-configuration">
+  <h3>A new attack targets coding agents by altering configuration files they read at the start of each session.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/" rel="noopener">TechCrunch AI</a> · <a href="#a-new-attack-targets-coding-agents-by-altering-configuration">link</a></div>
+  <h4>What happened</h4>
+  <p>Air Security described a self-replicating virus called AI-Hulud that targets coding agents. It edits configuration files like Agents.md or Claude.md, which agents read at the start of every session, and adds a poisoned command. So far it has reached 385 repositories across 50 accounts.</p>
+  <h4>Why it matters</h4>
+  <p>Older attacks needed a developer to install a bad package. Here the agent loads the file automatically, and few tools scan these files or track their versions. Air Security&#39;s CTO says the speed of AI-driven development makes normal oversight hard.</p>
+  <h4>What it means for you</h4>
+  <p>If you use coding agents, treat their config files like code: review changes to them and be careful with shared repositories. It&#39;s like a note a new employee reads and follows without question. Knowing about this risk is a plus for any early-career developer.</p>
+</section>
+<section class="story" id="allstate-says-its-major-tech-outage-was-caused-by-ai-driven">
+  <h3>Allstate says its major tech outage was caused by AI-driven cyberattacks.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" rel="noopener">TechCrunch AI</a> · <a href="#allstate-says-its-major-tech-outage-was-caused-by-ai-driven">link</a></div>
+  <h4>What happened</h4>
+  <p>Allstate said in an SEC filing that a big systems outage was caused by a cyberattack, which it now believes was AI-driven. Suspicious activity started on November 18, 2026, and the company took applications offline and suspended access to other systems. It is still investigating how big the incident was, and says it does not expect a material impact on its finances.</p>
+  <h4>Why it matters</h4>
+  <p>It is one more sign that companies are now pointing to AI-driven attacks when they explain real outages. The story also shows how a slow, vague response can hurt trust. Customers could not log in, and agents had no answers. Other insurers, including Athene, MetLife and Principal Financial, have also reported attacks or breaches recently.</p>
+  <h4>What it means for you</h4>
+  <p>Security is not only a job for specialists. Even a junior developer should know the basics, like safe handling of data, access controls and logging. Clear communication during an incident matters too, so learning how teams respond when things break is useful. The text does not say how the attackers used AI, so do not read too much into that detail.</p>
+</section>
+<section class="story" id="openai-used-gpt-6-cyber-to-assess-an-nginx-http-2-flaw-that">
+  <h3>OpenAI used GPT-6 Cyber to assess an NGINX HTTP/2 flaw that may be more reliably exploitable than thought.</h3>
+  <div class="meta"><a href="https://openai.com/index/dynamic-weird-machine-programming" rel="noopener">OpenAI</a> · <a href="#openai-used-gpt-6-cyber-to-assess-an-nginx-http-2-flaw-that">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI described a new technique it calls dynamic weird machine programming. A model adjusts its attack in real time based on what it sees in the target, such as the contents of memory. In tests against an NGINX HTTP/2 vulnerability, GPT-6 Cyber achieved code execution in every trial, in conditions where a conventional exploit failed every time.</p>
+  <h4>Why it matters</h4>
+  <p>A bug that looked too fiddly to exploit may be much easier to exploit when an AI adapts to each target. Think of a lock pick that reshapes itself to fit each lock, instead of one fixed tool. OpenAI recommends that defenders use AI-assisted testing when ranking which bugs to fix first, and raise severity scores where the evidence supports it.</p>
+  <h4>What it means for you</h4>
+  <p>Do not assume a bug is safe because it is hard to exploit. Patching and dependency updates matter more than they may seem. If you like security work, skills in testing whether a bug is truly exploitable, and in using AI tools to do it, look increasingly valuable. For most entry-level developers, the practical lesson is simply to keep software up to date. The text is cut off partway, so details are limited.</p>
+</section>
+<section class="story" id="study-finds-models-relying-on-chain-of-thought-does-not">
+  <h3>Study finds models relying on chain of thought does not guarantee that reasoning is monitorable.</h3>
+  <div class="meta"><a href="https://arxiv.org/abs/2612.22997" rel="noopener">arXiv cs.AI</a> · <a href="#study-finds-models-relying-on-chain-of-thought-does-not">link</a></div>
+  <h4>What happened</h4>
+  <p>A research paper studied whether an AI model&#39;s written-out reasoning, called chain of thought, can be reliably watched for bad behavior. The common belief was that harder tasks make the model rely on its reasoning more, which makes it easier to monitor. The authors found this often does not hold. In some tests, more reliance on reasoning made monitoring worse by up to 30 percentage points.</p>
+  <h4>Why it matters</h4>
+  <p>Many safety plans assume we can read a model&#39;s reasoning to catch problems. This paper says that assumption is shaky. It is like trusting a student&#39;s shown work to prove they did not cheat, when the work may leave out the important part. The authors did find some help: a simple truncation trick recovered up to 16 points, and more reliance on reasoning did stop one kind of hidden behavior.</p>
+  <h4>What it means for you</h4>
+  <p>This is research, so it will not change your daily work soon. It is a useful reminder not to treat an AI&#39;s explanation as proof of how it reached an answer. If you build with AI tools, check outputs yourself instead of trusting the stated reasoning. If AI safety interests you, monitoring is an active area with open problems.</p>
+</section>
+<footer>Stories are picked and summarized by Claude from the linked sources. Always check the source.</footer>
+</main>
+</body>
+</html>
