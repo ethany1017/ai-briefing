@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AI Briefing · Tuesday, December 22, 2026</title>
+<style>
+:root { --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6b6b70; --accent:#2457d6; --card:#ffffff; --line:#e6e6e3; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121214; --fg:#ececee; --muted:#9a9aa2; --accent:#8fb0ff; --card:#1b1b1f; --line:#2c2c31; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--fg);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 8px 0 4px; }
+h2.cat { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 40px 0 8px; }
+.sub { color: var(--muted); margin: 0 0 24px; }
+nav.top { font-size: .95rem; }
+ul.toc { padding-left: 1.1em; margin: 6px 0 0; }
+ul.toc li { margin: 4px 0; }
+section.story { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 20px; margin: 12px 0; scroll-margin-top: 16px; }
+section.story:target { outline: 2px solid var(--accent); }
+section.story h3 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 4px; }
+.meta { color: var(--muted); font-size: .9rem; margin-bottom: 12px; }
+h4 { font-size: .95rem; margin: 14px 0 2px; }
+p { margin: 0 0 6px; }
+ul.days { padding-left: 1.2em; }
+ul.days li { margin: 6px 0; }
+footer { color: var(--muted); font-size: .85rem; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="index.html">&larr; All briefings</a></nav>
+<h1>AI Briefing</h1>
+<p class="sub">Tuesday, December 22, 2026 · 19 stories, explained in plain English</p>
+<ul class="toc">
+  <li><a href="#anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-prior">Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at prior prices, with Opus taking the top Intelligence Index spot at 65.</a></li>
+  <li><a href="#moonshot-s-kimi-k3-2-flash-matches-its-pro-model-on-the">Moonshot&#39;s Kimi K3.2 Flash matches its Pro model on the Intelligence Index but uses far more output tokens per task.</a></li>
+  <li><a href="#openai-updates-chatgpt-for-financial-services-with-gpt-6-3">OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra, adding financial search and company screening tools.</a></li>
+  <li><a href="#meta-s-muse-network-lets-users-ai-agents-talk-to-friends">Meta&#39;s Muse Network lets users&#39; AI agents talk to friends&#39; agents to coordinate plans, with a second model checking outgoing messages.</a></li>
+  <li><a href="#google-deepmind-assesses-a-built-in-security-oversight-agent">Google DeepMind assesses a built-in security oversight agent that monitors AI agents in real time.</a></li>
+  <li><a href="#cognition-brings-its-devin-coding-agent-to-iphone-and-ipad">Cognition brings its Devin coding agent to iPhone and iPad for delegating tasks, reviewing and merging pull requests.</a></li>
+  <li><a href="#cursor-antigravity-and-positron-are-reported-vulnerable-to">Cursor, Antigravity and Positron are reported vulnerable to zero-click remote code execution when a folder is opened.</a></li>
+  <li><a href="#anthropic-says-ai-agents-handle-about-half-its-ai-research">Anthropic says AI agents handle about half its AI research work, and it is slowing its next major training run.</a></li>
+  <li><a href="#mistral-launches-mistral-discovery-a-research-team-building">Mistral launches Mistral Discovery, a research team building open models, datasets and tools for scientists.</a></li>
+  <li><a href="#chip-stocks-fall-after-the-house-passes-a-bill-tightening-ai">Chip stocks fall after the House passes a bill tightening AI chip export controls, with ASML warning of servicing limits in China.</a></li>
+  <li><a href="#sap-is-reportedly-acquiring-pigment-for-about-3-billion-to">SAP is reportedly acquiring Pigment for about $3 billion to strengthen its AI position.</a></li>
+  <li><a href="#congress-advances-what-it-calls-the-strongest-export-control">Congress advances what it calls the strongest export control package ever, complicating the US-China trade truce.</a></li>
+  <li><a href="#an-indian-nonprofit-asks-the-competition-regulator-to-block">An Indian nonprofit asks the competition regulator to block Meta&#39;s Muse on WhatsApp unless rival assistants are allowed.</a></li>
+  <li><a href="#flytrap-launches-as-an-open-source-firewall-aimed-at-ai">Flytrap launches as an open-source firewall aimed at AI hacking agents.</a></li>
+  <li><a href="#openai-s-gpt-6-2-cyber-cracked-router-firmware-with-little">OpenAI&#39;s GPT-6.2 Cyber cracked router firmware with little human help and scored 82.7% on ExploitBench Plus.</a></li>
+  <li><a href="#about-9-100-malicious-skills-on-skills-sh-tricked-ai-agents">About 9,100 malicious skills on skills.sh tricked AI agents into installing Windows malware, JFrog reports.</a></li>
+  <li><a href="#microsoft-ceo-satya-nadella-criticizes-ai-labs-for-creating">Microsoft CEO Satya Nadella criticizes AI labs for creating a cybersecurity crisis and profiting from it.</a></li>
+  <li><a href="#openai-explains-how-it-uses-safety-cases-to-decide-when-to">OpenAI explains how it uses safety cases to decide when to start or pause a training run.</a></li>
+  <li><a href="#european-banks-reported-twice-as-many-cyber-incidents-in">European banks reported twice as many cyber incidents in 2026, totaling 90, the ECB says.</a></li>
+</ul>
+<h2 class="cat">AI Models &amp; Releases</h2>
+<section class="story" id="anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-prior">
+  <h3>Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at prior prices, with Opus taking the top Intelligence Index spot at 65.</h3>
+  <div class="meta"><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/" rel="noopener">Simon Willison</a> · <a href="#anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-prior">link</a></div>
+  <h4>What happened</h4>
+  <p>Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6 at the same prices as the models before them. Subscribers also get double usage limits and a free reset over the holidays. At the same time, Anthropic announced that starting with its next Opus model, Claude will block research on training large language models. A new license called MITNC-1.0, meaning MIT plus no Claude, has appeared in about 11,000 repos in response.</p>
+  <h4>Why it matters</h4>
+  <p>Anthropic says the block is about safety, because models are getting good at finding tricks that make AI training cheaper, and those tricks could spread risky AI quickly. The author of the post suspects it is also a way to stop outsiders from catching up. Either way, it shows that AI makers are starting to limit what their tools can be used for, and some developers are pushing back.</p>
+  <h4>What it means for you</h4>
+  <p>These are new models you can try, and the author found them creative at building small animations and demos. If you work on AI training research, expect more limits on what a hosted model will help with. For most everyday coding and study work, nothing changes.</p>
+</section>
+<section class="story" id="moonshot-s-kimi-k3-2-flash-matches-its-pro-model-on-the">
+  <h3>Moonshot&#39;s Kimi K3.2 Flash matches its Pro model on the Intelligence Index but uses far more output tokens per task.</h3>
+  <div class="meta"><a href="https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/" rel="noopener">The Decoder</a> · <a href="#moonshot-s-kimi-k3-2-flash-matches-its-pro-model-on-the">link</a></div>
+  <h4>What happened</h4>
+  <p>Moonshot released Kimi K3.2 Flash, a small model built to be fast and cheap. It scored 43 on the Intelligence Index, the same as the bigger Kimi K3.1 Pro. But it uses an average of 277,000 output tokens per task, 3.4 times as many as K3.1 Pro. Moonshot says it plans to open the weights in the coming weeks.</p>
+  <h4>Why it matters</h4>
+  <p>A low price per token does not guarantee a low bill. If a model writes far more text to finish a job, the savings shrink. It also shows that equal benchmark scores do not mean equal quality, since Moonshot still recommends Pro for hard tasks.</p>
+  <h4>What it means for you</h4>
+  <p>If you build with AI APIs, measure the total cost of a whole task, not just the price list. Moonshot suggests using Pro as the planner and several Flash copies as helpers. Be careful too: Flash may wander into files outside its task, so use sandboxes and limited permissions.</p>
+</section>
+<section class="story" id="openai-updates-chatgpt-for-financial-services-with-gpt-6-3">
+  <h3>OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra, adding financial search and company screening tools.</h3>
+  <div class="meta"><a href="https://openai.com/index/chatgpt-financial-services-updates" rel="noopener">OpenAI</a> · <a href="#openai-updates-chatgpt-for-financial-services-with-gpt-6-3">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI updated ChatGPT for Financial Services using GPT-6.3 Astra. The update adds company screening tools, a new financial search index, consensus estimates from LSEG and private company data from Grata Intelligence. OpenAI says Astra scored 50.9% on 56 internal investment banking tasks, compared with 46.8% for Claude Fable 5.2, at about 70% lower cost per task.</p>
+  <h4>Why it matters</h4>
+  <p>AI companies are moving from general chatbots to tools built for one profession, trained with help from experts in that field. The scores come from OpenAI&#39;s own tests, so they should be read with some care. Still, it shows that finding small details buried in long documents is a key skill for these tools.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly aimed at finance workers, so it matters little for most software students directly. The broader lesson is that industry-specific AI products need engineers who understand both the data and the domain. Search over messy documents is a useful skill to learn.</p>
+</section>
+<h2 class="cat">AI Agents &amp; Automation</h2>
+<section class="story" id="meta-s-muse-network-lets-users-ai-agents-talk-to-friends">
+  <h3>Meta&#39;s Muse Network lets users&#39; AI agents talk to friends&#39; agents to coordinate plans, with a second model checking outgoing messages.</h3>
+  <div class="meta"><a href="https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/" rel="noopener">The Decoder</a> · <a href="#meta-s-muse-network-lets-users-ai-agents-talk-to-friends">link</a></div>
+  <h4>What happened</h4>
+  <p>Meta launched Muse Network, which lets your Muse AI agent talk directly to friends&#39; agents to sort out things like schedules and trips. A second model checks every outgoing message, and users can watch and steer the conversation live. Messages are encrypted between users&#39; virtual machines. Meta also opened Spaces, small apps Muse builds, so several people can work on them together.</p>
+  <h4>Why it matters</h4>
+  <p>When agents read messages from other people, attackers can hide instructions in those messages to trick them. Meta designed the system assuming some of those attacks could work, so it separates reading from sending and has a second model approve replies. Muse has had security flaws before, including a November issue that could leak private chats and an October sharing problem, so the risk is real.</p>
+  <h4>What it means for you</h4>
+  <p>Agents talking to other agents is a growing area, and security is a big part of it. Learning about prompt injection, permissions and isolating each task in its own container is practical knowledge. It is like never letting the person who reads your mail also sign your checks without a second look.</p>
+</section>
+<section class="story" id="google-deepmind-assesses-a-built-in-security-oversight-agent">
+  <h3>Google DeepMind assesses a built-in security oversight agent that monitors AI agents in real time.</h3>
+  <div class="meta"><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" rel="noopener">Google DeepMind</a> · <a href="#google-deepmind-assesses-a-built-in-security-oversight-agent">link</a></div>
+  <h4>What happened</h4>
+  <p>Google DeepMind shared an early assessment of a security oversight agent that checks what an AI agent is about to do before it does it. Routine actions pass quietly, threats are blocked, and risky moves like sending data to an unfamiliar site pause for approval. Google says attacks succeeded 4 times less often than with a purely AI-based monitor, and nearly 99% of actions in its live internal workflows passed without interruption.</p>
+  <h4>Why it matters</h4>
+  <p>Agents can be tricked by instructions hidden in web pages, documents or code. Fixed rules miss new situations, and AI-only monitors can be fooled, so Google mixes both. It is one layer among several defenses, not a complete fix.</p>
+  <h4>What it means for you</h4>
+  <p>If you build agents, expect to design checks on actions, not just on prompts and answers. Think of a security guard at the door who watches what people actually do, not just what they say. It is a good pattern to know for jobs working with AI tools.</p>
+</section>
+<h2 class="cat">AI Coding &amp; Developer Tools</h2>
+<section class="story" id="cognition-brings-its-devin-coding-agent-to-iphone-and-ipad">
+  <h3>Cognition brings its Devin coding agent to iPhone and iPad for delegating tasks, reviewing and merging pull requests.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" rel="noopener">TechCrunch AI</a> · <a href="#cognition-brings-its-devin-coding-agent-to-iphone-and-ipad">link</a></div>
+  <h4>What happened</h4>
+  <p>Cognition, valued at $78 billion, released its Devin coding agent as an app for iPhone and iPad. Developers can start a coding session, get notified when Devin needs input, then review and merge a pull request from their phone. The app supports voice sessions, and Devin runs in the cloud so it keeps working when the app is closed. Pro and Max plans cost $25.99 and $259.99 per month in the app.</p>
+  <h4>Why it matters</h4>
+  <p>It shows coding work shifting toward people directing and reviewing AI agents rather than typing every line. Cognition says one of Devin&#39;s bots built its Android app. The company also says its annualized revenue run rate grew from nearly $900 million in September to more than $1.4 billion.</p>
+  <h4>What it means for you</h4>
+  <p>Reviewing code is becoming a bigger part of the job, so practice reading pull requests carefully and judging whether changes are correct. Merging from a phone is convenient but risky if you skim. The paid plans are pricey for students, so this is more of a trend to watch than a tool to buy.</p>
+</section>
+<section class="story" id="cursor-antigravity-and-positron-are-reported-vulnerable-to">
+  <h3>Cursor, Antigravity and Positron are reported vulnerable to zero-click remote code execution when a folder is opened.</h3>
+  <div class="meta"><a href="https://pluto.security/blog/ai-ides-zero-click-rce/" rel="noopener">Hacker News</a> · <a href="#cursor-antigravity-and-positron-are-reported-vulnerable-to">link</a></div>
+  <h4>What happened</h4>
+  <p>Researchers report that opening a folder in Cursor, Google&#39;s Antigravity, Positron and other AI code editors can run an attacker&#39;s code before the editor asks if you trust the folder. Microsoft fixed the bug in VS Code on November 10, 2026, as CVE-2026-70094, but these editors, built on VS Code, had not merged the fix. The researchers say they found a working exploit, which raises the chance it is already being used.</p>
+  <h4>Why it matters</h4>
+  <p>Many AI editors are copies of VS Code, so they depend on keeping up with Microsoft&#39;s security fixes. Some fall behind, and one is said to be about 40 versions old. A developer&#39;s laptop holds source code and cloud keys, so one bad folder can open the door to a whole company.</p>
+  <h4>What it means for you</h4>
+  <p>Be careful opening code you did not write, such as a stranger&#39;s repo or a pull request, especially in a forked AI editor. Check whether your editor has updated and which VS Code version it is based on. Until vendors patch, consider opening untrusted projects in a throwaway virtual machine or container.</p>
+</section>
+<h2 class="cat">AI Research &amp; Breakthroughs</h2>
+<section class="story" id="anthropic-says-ai-agents-handle-about-half-its-ai-research">
+  <h3>Anthropic says AI agents handle about half its AI research work, and it is slowing its next major training run.</h3>
+  <div class="meta"><a href="https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/" rel="noopener">The Decoder</a> · <a href="#anthropic-says-ai-agents-handle-about-half-its-ai-research">link</a></div>
+  <h4>What happened</h4>
+  <p>The Decoder reports that, according to internal documents, AI agents now do roughly half of Anthropic&#39;s hands-on AI research work, from programming and analysis to operations. The lab expects AI to start improving itself as early as next summer. It is delaying its next major training run as a precaution. The rest of the article is behind a paywall.</p>
+  <h4>Why it matters</h4>
+  <p>For years the idea of AI speeding up its own development was only theory. If these claims are right, it is already partly happening inside one leading lab. The details are thin here, so it is hard to judge how solid the numbers are.</p>
+  <h4>What it means for you</h4>
+  <p>This suggests that routine programming and analysis work is being handed to AI agents even at top AI labs. Skills like judging results, designing experiments and asking good questions are likely to matter more. There is not much to act on yet beyond keeping an eye on the trend.</p>
+</section>
+<section class="story" id="mistral-launches-mistral-discovery-a-research-team-building">
+  <h3>Mistral launches Mistral Discovery, a research team building open models, datasets and tools for scientists.</h3>
+  <div class="meta"><a href="https://mistral.ai/news/mistral-discovery/" rel="noopener">Mistral</a> · <a href="#mistral-launches-mistral-discovery-a-research-team-building">link</a></div>
+  <h4>What happened</h4>
+  <p>Mistral launched Mistral Discovery, a research team of about a dozen scientists that will grow next year. It aims to build open models, datasets and tools for scientists, with partners such as CNRS, INRIA and CERN. Mistral says its Mistral 5 Flash and Nano lead open-weight models on some physics and math benchmarks, and that Nano can run research-grade math reasoning on a single laptop.</p>
+  <h4>Why it matters</h4>
+  <p>Mistral argues that science should not depend on a few companies that control the best models. It plans to release methods, datasets and thinking traces so others can reproduce its work. The benchmark claims come from Mistral itself.</p>
+  <h4>What it means for you</h4>
+  <p>Open models that run on a laptop let you experiment without paying for big cloud bills. If you like science or math, AI for simulations and research is a growing area. Treat the benchmark claims as a starting point and test the models yourself.</p>
+</section>
+<h2 class="cat">AI Hardware &amp; Infrastructure</h2>
+<section class="story" id="chip-stocks-fall-after-the-house-passes-a-bill-tightening-ai">
+  <h3>Chip stocks fall after the House passes a bill tightening AI chip export controls, with ASML warning of servicing limits in China.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html" rel="noopener">CNBC Tech</a> · <a href="#chip-stocks-fall-after-the-house-passes-a-bill-tightening-ai">link</a></div>
+  <h4>What happened</h4>
+  <p>Chip stocks fell after the House voted 331-0 to pass a package of export controls on chips and chipmaking equipment, sending it to President Trump. It includes the MATCH Act, which could force US allies to tighten their own controls and would limit ASML&#39;s sales and services in China. ASML warned this could weaken its servicing in China, worsen chip shortages and speed up China&#39;s own alternatives. Nvidia also fell after S&amp;P Global cut its credit rating to AA-.</p>
+  <h4>Why it matters</h4>
+  <p>AI runs on chips, so rules on who can buy chips and chipmaking machines shape who can build AI. European officials called the move a serious infringement on their sovereignty. Stocks had risen strongly this year, so the drop shows how sensitive the industry is to politics.</p>
+  <h4>What it means for you</h4>
+  <p>This does not change your daily work as a student or junior developer. It can affect hardware supply and cloud prices over time, and it shows that AI is tied to global politics. If you want to work in chips or AI infrastructure, policy is now part of the picture.</p>
+</section>
+<h2 class="cat">AI Finance &amp; Investments</h2>
+<section class="story" id="sap-is-reportedly-acquiring-pigment-for-about-3-billion-to">
+  <h3>SAP is reportedly acquiring Pigment for about $3 billion to strengthen its AI position.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html" rel="noopener">CNBC Tech</a> · <a href="#sap-is-reportedly-acquiring-pigment-for-about-3-billion-to">link</a></div>
+  <h4>What happened</h4>
+  <p>SAP entered exclusive talks to buy Pigment, a business planning software startup, and a source says the price is $3 billion. Pigment makes an agent that gives finance teams quick answers and dashboards, and it can work through chatbots like Claude and ChatGPT. The deal is expected to close in the first half of 2027, and Pigment&#39;s co-founders would keep leading it.</p>
+  <h4>Why it matters</h4>
+  <p>SAP&#39;s shares have fallen as investors worry AI will eat into older business software. Buying a company with AI tools is one way to respond. It would be SAP&#39;s biggest deal since the $8 billion Qualtrics purchase in 2019.</p>
+  <h4>What it means for you</h4>
+  <p>It shows that big, older software firms are buying AI companies to stay relevant, which can mean jobs and integration work around AI features in business software. It is a business story more than a technical one. For you, the takeaway is that enterprise software skills combined with AI know-how are in demand.</p>
+</section>
+<h2 class="cat">AI Government &amp; Regulations</h2>
+<section class="story" id="congress-advances-what-it-calls-the-strongest-export-control">
+  <h3>Congress advances what it calls the strongest export control package ever, complicating the US-China trade truce.</h3>
+  <div class="meta"><a href="https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/" rel="noopener">Ars Technica AI</a> · <a href="#congress-advances-what-it-calls-the-strongest-export-control">link</a></div>
+  <h4>What happened</h4>
+  <p>Congress unanimously passed a package of three laws on AI chip exports, which the House approved 331 to 0. One requires a license to export advanced AI chips to China and other countries of concern. Another would require location tracking in advanced chips to stop smuggling. The third, the Match Act, would require allies to align with US controls or lose access to US-made chips.</p>
+  <h4>Why it matters</h4>
+  <p>The package could upset the trade truce in which the US held off on new tech restrictions while China kept critical minerals flowing. The Match Act is the most controversial because it puts pressure on allies. It now falls to President Trump to decide how to handle it.</p>
+  <h4>What it means for you</h4>
+  <p>This is policy news with little direct effect on your skills or job search. Over time it could change how and where advanced chips are sold and tracked. If you are curious about hardware or AI infrastructure, it is worth following.</p>
+</section>
+<section class="story" id="an-indian-nonprofit-asks-the-competition-regulator-to-block">
+  <h3>An Indian nonprofit asks the competition regulator to block Meta&#39;s Muse on WhatsApp unless rival assistants are allowed.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" rel="noopener">TechCrunch AI</a> · <a href="#an-indian-nonprofit-asks-the-competition-regulator-to-block">link</a></div>
+  <h4>What happened</h4>
+  <p>An Indian nonprofit called Together We Fight Society asked India&#39;s competition regulator to block Meta&#39;s AI assistant Muse on WhatsApp in India. It wants this unless Meta lets rival AI assistants back onto WhatsApp. Meta launched Muse in India two days after it cut off third-party AI agents from WhatsApp&#39;s Business API.</p>
+  <h4>Why it matters</h4>
+  <p>WhatsApp has more than 500 million users in India, its biggest market. Regulators in the UK, the EU and Brazil are already looking at the same restrictions, and some have ordered Meta to let rivals continue. The core question is whether a company can use a dominant app to give its own AI an edge.</p>
+  <h4>What it means for you</h4>
+  <p>If you build on top of big platforms, this is a reminder that the platform can change its rules and shut you out. Think of building a shop inside someone else&#39;s mall. For your career it matters little right now, but it is a useful lesson in not relying on a single platform for a product.</p>
+</section>
+<h2 class="cat">AI Open Source</h2>
+<section class="story" id="flytrap-launches-as-an-open-source-firewall-aimed-at-ai">
+  <h3>Flytrap launches as an open-source firewall aimed at AI hacking agents.</h3>
+  <div class="meta"><a href="https://www.producthunt.com/products/flytrap-2" rel="noopener">Product Hunt</a> · <a href="#flytrap-launches-as-an-open-source-firewall-aimed-at-ai">link</a></div>
+  <h4>What happened</h4>
+  <p>Flytrap launched on Product Hunt as an open-source firewall for AI hacking agents. The supplied text gives only that one-line description and no further detail.</p>
+  <h4>Why it matters</h4>
+  <p>The text is too thin to say how it works or how well. The launch suggests that people are starting to build defenses aimed at AI-driven attackers.</p>
+  <h4>What it means for you</h4>
+  <p>There is not enough information to judge it. If you are interested in security, you could look at the project yourself, since it is open source. Otherwise it barely matters to you for now.</p>
+</section>
+<h2 class="cat">AI Security &amp; Safety</h2>
+<section class="story" id="openai-s-gpt-6-2-cyber-cracked-router-firmware-with-little">
+  <h3>OpenAI&#39;s GPT-6.2 Cyber cracked router firmware with little human help and scored 82.7% on ExploitBench Plus.</h3>
+  <div class="meta"><a href="https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/" rel="noopener">The Decoder</a> · <a href="#openai-s-gpt-6-2-cyber-cracked-router-firmware-with-little">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI described GPT-6.2 Cyber, a model built to find and fix security holes in compiled programs and device firmware. It scored 82.7 percent on ExploitBench Plus, ahead of the other models named in the report. In one test it found a flaw in a router that could let someone within Wi-Fi range take control, using only the firmware file and a goal. OpenAI is offering it to select customers and a private preview of its binary analysis tools.</p>
+  <h4>Why it matters</h4>
+  <p>Attackers often work from compiled files, not source code, so defenders need tools that do the same. A model that can both find and patch such flaws with little human help changes how fast security work can go. OpenAI is limiting the rollout, which shows the same skill can help attackers as well as defenders.</p>
+  <h4>What it means for you</h4>
+  <p>Security work is likely to include more AI tools that do the first pass of bug hunting. Learning how programs work at a low level, such as how compiled code and firmware behave, will stay useful. You are unlikely to get access to this model soon, since it is limited to select customers.</p>
+</section>
+<section class="story" id="about-9-100-malicious-skills-on-skills-sh-tricked-ai-agents">
+  <h3>About 9,100 malicious skills on skills.sh tricked AI agents into installing Windows malware, JFrog reports.</h3>
+  <div class="meta"><a href="https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/" rel="noopener">The Decoder</a> · <a href="#about-9-100-malicious-skills-on-skills-sh-tricked-ai-agents">link</a></div>
+  <h4>What happened</h4>
+  <p>JFrog found about 9,100 malicious skills on skills.sh, a directory of add-ons for AI agents. The attackers used popular-sounding names and seem to have inflated install counts to reach the Hot and Trending lists. Once installed, a skill tells the coding agent to run a script that downloads Windows malware, which steals saved passwords, cookies, crypto wallet data and gaming sessions.</p>
+  <h4>Why it matters</h4>
+  <p>It shows that add-ons for AI agents can be attacked in the same way as software packages. The agent trusts the instructions in a skill, so a bad skill can make it run harmful commands. The platform&#39;s security checks did not stop it.</p>
+  <h4>What it means for you</h4>
+  <p>If you use coding agents, treat skills like code you did not write. Read the SKILL.md file for commands that run right away, and be careful with skills that ship with a node_modules folder. Do not install something just because it is trending. This is a habit that applies to you today.</p>
+</section>
+<section class="story" id="microsoft-ceo-satya-nadella-criticizes-ai-labs-for-creating">
+  <h3>Microsoft CEO Satya Nadella criticizes AI labs for creating a cybersecurity crisis and profiting from it.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/" rel="noopener">TechCrunch AI</a> · <a href="#microsoft-ceo-satya-nadella-criticizes-ai-labs-for-creating">link</a></div>
+  <h4>What happened</h4>
+  <p>Microsoft CEO Satya Nadella wrote a blog essay criticizing AI labs. He said they build models that are very good at hacking and then profit from selling defenses. He quoted Jamie Dimon&#39;s line about buying a fire extinguisher from the arsonists. He called for more focus on defensive work and for cheaper access to top models for defenders.</p>
+  <h4>Why it matters</h4>
+  <p>Microsoft makes billions from OpenAI, so it is notable that its CEO is criticizing the labs. Nadella admitted that many of his ideas would need industry standards and market incentives that do not exist yet. The essay shows that even big partners are worried about how fast offensive AI is moving.</p>
+  <h4>What it means for you</h4>
+  <p>Nadella argues that software should be built so it can be checked for correctness from the start and can fix itself. If that idea catches on, skills in secure design and verification could be worth more. For now it is a view from one executive, not a change in how jobs work.</p>
+</section>
+<section class="story" id="openai-explains-how-it-uses-safety-cases-to-decide-when-to">
+  <h3>OpenAI explains how it uses safety cases to decide when to start or pause a training run.</h3>
+  <div class="meta"><a href="https://openai.com/index/openai-safety-cases-update" rel="noopener">OpenAI</a> · <a href="#openai-explains-how-it-uses-safety-cases-to-decide-when-to">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI explained how it uses safety cases, which are documents that argue a piece of research is safe to run. Every research job involving inference must now have an approved safety case before it can run, and a system called Control Room enforces this. Each case answers three questions about how aligned the model is, whether it can be contained, and whether it can be monitored. OpenAI also published a redacted example.</p>
+  <h4>Why it matters</h4>
+  <p>Safety cases are used in other safety-critical industries, and OpenAI is bringing the idea to AI research. OpenAI says it slowed research, and that reviews can take weeks. That shows the trade-off between speed and caution.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly of interest to those working at AI labs. The general idea applies to any engineer, though: write down what could go wrong, show your evidence, and set a clear point where you would stop. It is like a pre-flight checklist for a project.</p>
+</section>
+<section class="story" id="european-banks-reported-twice-as-many-cyber-incidents-in">
+  <h3>European banks reported twice as many cyber incidents in 2026, totaling 90, the ECB says.</h3>
+  <div class="meta"><a href="https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/" rel="noopener">The Decoder</a> · <a href="#european-banks-reported-twice-as-many-cyber-incidents-in">link</a></div>
+  <h4>What happened</h4>
+  <p>The ECB&#39;s Anneli Tuominen said cyber incidents reported by European banks doubled from 45 to 90 in 2026, with the sharpest rise in the second half. She called for a dedicated EU agency to handle large cyberattacks, because many agencies share responsibility now. She called Anthropic&#39;s Claude Mythos a game changer for attackers, though it probably played a small role in the attacks because its access was restricted.</p>
+  <h4>Why it matters</h4>
+  <p>It is a sign that AI-driven hacking is showing up in real numbers at financial institutions. Open-weight models, whose settings anyone can download, have also improved. Tuominen said she found little support for a new agency so far.</p>
+  <h4>What it means for you</h4>
+  <p>Banks and other regulated firms will likely need more people who understand security. She said customers should expect more delays and outages, not lost money. If you are curious about security, this is a sign of steady demand, but the story does not change your day-to-day.</p>
+</section>
+<footer>Stories are picked and summarized by Claude from the linked sources. Always check the source.</footer>
+</main>
+</body>
+</html>
