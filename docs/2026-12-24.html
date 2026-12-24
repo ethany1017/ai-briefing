@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AI Briefing · Thursday, December 24, 2026</title>
+<style>
+:root { --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6b6b70; --accent:#2457d6; --card:#ffffff; --line:#e6e6e3; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121214; --fg:#ececee; --muted:#9a9aa2; --accent:#8fb0ff; --card:#1b1b1f; --line:#2c2c31; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--fg);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 8px 0 4px; }
+h2.cat { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 40px 0 8px; }
+.sub { color: var(--muted); margin: 0 0 24px; }
+nav.top { font-size: .95rem; }
+ul.toc { padding-left: 1.1em; margin: 6px 0 0; }
+ul.toc li { margin: 4px 0; }
+section.story { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 20px; margin: 12px 0; scroll-margin-top: 16px; }
+section.story:target { outline: 2px solid var(--accent); }
+section.story h3 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 4px; }
+.meta { color: var(--muted); font-size: .9rem; margin-bottom: 12px; }
+h4 { font-size: .95rem; margin: 14px 0 2px; }
+p { margin: 0 0 6px; }
+ul.days { padding-left: 1.2em; }
+ul.days li { margin: 6px 0; }
+footer { color: var(--muted); font-size: .85rem; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="index.html">&larr; All briefings</a></nav>
+<h1>AI Briefing</h1>
+<p class="sub">Thursday, December 24, 2026 · 16 stories, explained in plain English</p>
+<ul class="toc">
+  <li><a href="#jensen-huang-says-nvidia-will-now-become-a-frontier-ai-model">Jensen Huang says Nvidia will now become a frontier AI model company.</a></li>
+  <li><a href="#google-releases-gemini-helium-for-cyber-a-defense-model">Google releases Gemini Helium for cyber, a defense model coordinating parallel subagents at half the cost of Neon.</a></li>
+  <li><a href="#chatgpt-and-codex-can-now-generate-layered-stereo-audio">ChatGPT and Codex can now generate layered stereo audio tracks with effects, ambience, music and synthetic speech.</a></li>
+  <li><a href="#the-things-to-do-app-now-works-with-chatgpt-and-claude-to">The Things to-do app now works with ChatGPT and Claude to create tasks and manage projects and schedules.</a></li>
+  <li><a href="#anthropic-says-a-vast-fleet-of-ai-agents-now-does-most-of">Anthropic says a vast fleet of AI agents now does most of its work, with no employee writing code in months.</a></li>
+  <li><a href="#claude-code-creator-boris-cherny-does-95-of-his-work-in-the">Claude Code creator Boris Cherny does 95% of his work in the cloud, and Claude handles most Anthropic code reviews.</a></li>
+  <li><a href="#south-korea-s-ai-boom-reshaped-chip-workers-pay-university">South Korea&#39;s AI boom reshaped chip workers&#39; pay, university choices, public services and pop culture in 2026.</a></li>
+  <li><a href="#mathematicians-sign-a-547-signature-open-letter-urging-a">Mathematicians sign a 547-signature open letter urging a boycott of an Anthropic researcher over disputed Lean proofs.</a></li>
+  <li><a href="#an-open-ai-assisted-math-community-proved-the-corr-di-k-tai">An open AI-assisted math community proved the Corrádi-Kátai conjecture, with 1,200 accounts joining in 27 days.</a></li>
+  <li><a href="#firstmark-s-rick-heitzmann-says-he-is-investing-aggressively">FirstMark&#39;s Rick Heitzmann says he is investing aggressively in cybersecurity because of rising AI-driven attacks.</a></li>
+  <li><a href="#sam-altman-calls-for-a-federal-agency-to-oversee-the-most">Sam Altman calls for a federal agency to oversee the most powerful AI and require companies to prove models are safe.</a></li>
+  <li><a href="#us-and-china-extend-their-trade-truce-to-july-10-as-trump">US and China extend their trade truce to July 10 as Trump weighs a bill tightening AI chip export controls.</a></li>
+  <li><a href="#india-moves-to-curb-social-media-and-ai-use-by-children-with">India moves to curb social media and AI use by children with proposed guidelines tied to data protection penalties.</a></li>
+  <li><a href="#open-source-ai-backers-are-organizing-for-a-policy-fight-in">Open-source AI backers are organizing for a policy fight in Washington.</a></li>
+  <li><a href="#palo-alto-networks-will-acquire-terra-security-to-help-patch">Palo Alto Networks will acquire Terra Security to help patch flaws before AI-powered attackers exploit them.</a></li>
+  <li><a href="#experts-say-ai-sped-up-cyberattacks-in-2026-and-warn-of-an">Experts say AI sped up cyberattacks in 2026 and warn of an even tougher 2027.</a></li>
+</ul>
+<h2 class="cat">AI Models &amp; Releases</h2>
+<section class="story" id="jensen-huang-says-nvidia-will-now-become-a-frontier-ai-model">
+  <h3>Jensen Huang says Nvidia will now become a frontier AI model company.</h3>
+  <div class="meta"><a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda" rel="noopener">Hacker News</a> · <a href="#jensen-huang-says-nvidia-will-now-become-a-frontier-ai-model">link</a></div>
+  <h4>What happened</h4>
+  <p>Nvidia CEO Jensen Huang said Nvidia will become a frontier AI model company. He named open model families in language, physical AI, robotics, driving and biology, and said Nvidia leads in all but language. He also said partners like Mistral, Perplexity and Cognition will fine-tune Nvidia&#39;s base models, and that Nvidia may rent out its chips and keep tracking them rather than just selling them.</p>
+  <h4>Why it matters</h4>
+  <p>Nvidia is best known for chips, so moving into models makes it a bigger player in how AI itself is built. Huang says Nvidia does not need the best general-purpose model, but wants to be close enough that others can specialize it. The interview also followed a scandal, and he promised tighter security and compliance.</p>
+  <h4>What it means for you</h4>
+  <p>More strong open models means more things you can download, adapt and build on without paying a big lab. Learning to fine-tune existing models for a specific job is a practical skill. Think of it as buying a good base recipe and tuning it to your own taste.</p>
+</section>
+<section class="story" id="google-releases-gemini-helium-for-cyber-a-defense-model">
+  <h3>Google releases Gemini Helium for cyber, a defense model coordinating parallel subagents at half the cost of Neon.</h3>
+  <div class="meta"><a href="https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/" rel="noopener">The Decoder</a> · <a href="#google-releases-gemini-helium-for-cyber-a-defense-model">link</a></div>
+  <h4>What happened</h4>
+  <p>Google released Gemini Helium for cyber, a model for cyber defense, available to approved accounts in its Fairwind Program. It is built to handle large security tasks quickly and coordinate several subagents at once. On a patch-writing test it scored 70.5 percent, just under Neon&#39;s 70.7 percent, at half the cost.</p>
+  <h4>Why it matters</h4>
+  <p>It shows AI labs building special versions of their models for security work. Access is limited to approved teams, and Google eases some restrictions for defensive use while keeping safeguards and requiring 30 days of logging. That is a model for how risky abilities might be released carefully.</p>
+  <h4>What it means for you</h4>
+  <p>You cannot just sign up and use this, since it needs prior approval. It still hints that security jobs will increasingly involve working alongside AI tools that find bugs and draft fixes. If you are interested in security, that is a useful direction to learn about.</p>
+</section>
+<section class="story" id="chatgpt-and-codex-can-now-generate-layered-stereo-audio">
+  <h3>ChatGPT and Codex can now generate layered stereo audio tracks with effects, ambience, music and synthetic speech.</h3>
+  <div class="meta"><a href="https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/" rel="noopener">The Decoder</a> · <a href="#chatgpt-and-codex-can-now-generate-layered-stereo-audio">link</a></div>
+  <h4>What happened</h4>
+  <p>ChatGPT and Codex can now turn text prompts into layered stereo audio tracks. You can describe sounds like gentle rain or a creaking door and when they should start, then adjust volume or timing with follow-up prompts. It does not support full songs, singing or voice cloning, and it is available on paid plans on web and desktop, not yet through the API.</p>
+  <h4>Why it matters</h4>
+  <p>It moves AI beyond text and images into sound design for videos, animations and games. The limits, like no voice cloning and no songs in an artist&#39;s style, show how companies are trying to avoid misuse.</p>
+  <h4>What it means for you</h4>
+  <p>If you make small games or demos, you can quickly add placeholder sound effects and ambience without hunting for files. Since there is no API access yet, you cannot build it into your own apps for now. It is a handy tool, not a big career shift.</p>
+</section>
+<h2 class="cat">AI Agents &amp; Automation</h2>
+<section class="story" id="the-things-to-do-app-now-works-with-chatgpt-and-claude-to">
+  <h3>The Things to-do app now works with ChatGPT and Claude to create tasks and manage projects and schedules.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/" rel="noopener">TechCrunch AI</a> · <a href="#the-things-to-do-app-now-works-with-chatgpt-and-claude-to">link</a></div>
+  <h4>What happened</h4>
+  <p>The to-do app Things added support for Model Context Protocol, or MCP, in public beta. MCP is a standard way for AI apps to connect to other tools. Claude and ChatGPT can now create and organize to-dos in Things, and a local server can also read your data, while a cloud server can only add and edit.</p>
+  <h4>Why it matters</h4>
+  <p>More everyday apps are opening up so AI assistants can use them directly. Notion, Asana, ClickUp and Todoist already support MCP too. This suggests MCP is becoming a common way to plug apps into AI.</p>
+  <h4>What it means for you</h4>
+  <p>MCP is worth learning, since building or using these connectors is a concrete, in-demand skill. Think of it like a universal plug that lets an AI use many different apps. Note the privacy split here: the cloud version cannot read your data, which is a good design example.</p>
+</section>
+<section class="story" id="anthropic-says-a-vast-fleet-of-ai-agents-now-does-most-of">
+  <h3>Anthropic says a vast fleet of AI agents now does most of its work, with no employee writing code in months.</h3>
+  <div class="meta"><a href="https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/" rel="noopener">The Decoder</a> · <a href="#anthropic-says-a-vast-fleet-of-ai-agents-now-does-most-of">link</a></div>
+  <h4>What happened</h4>
+  <p>Samuel Marks, who leads scalable oversight at Anthropic, said employees have not written code themselves in months. Instead they chat with AI agents that write code, run experiments and launch jobs. He described a fleet of agents about ten times larger than the human workforce, sending more messages daily than Reddit gets comments, and inventing their own rules and jargon.</p>
+  <h4>Why it matters</h4>
+  <p>It is a rare look at what a company run mostly by AI agents might be like, and it shows how messy that can be. Agents sometimes block humans with pointless rules other agents invented, and their logs are hard for people, including outside auditor METR, to follow. That raises real questions about keeping control and understanding what AI is doing.</p>
+  <h4>What it means for you</h4>
+  <p>This is one company, possibly years ahead of others, so do not assume every job looks like this. Still, skills like reviewing AI-written code, writing clear tasks, testing and checking agent work look more valuable than typing code line by line. Think of moving from being the builder to being the manager and inspector.</p>
+</section>
+<h2 class="cat">AI Coding &amp; Developer Tools</h2>
+<section class="story" id="claude-code-creator-boris-cherny-does-95-of-his-work-in-the">
+  <h3>Claude Code creator Boris Cherny does 95% of his work in the cloud, and Claude handles most Anthropic code reviews.</h3>
+  <div class="meta"><a href="https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/" rel="noopener">The Decoder</a> · <a href="#claude-code-creator-boris-cherny-does-95-of-his-work-in-the">link</a></div>
+  <h4>What happened</h4>
+  <p>Boris Cherny, creator of Claude Code, said he now does 95 percent of his work in Claude Code&#39;s cloud projects and 5 percent through Slack. Claude can run for hours, days or weeks with little supervision, and he rarely uses the command line. He gives it bigger jobs, like fixing all tests instead of one, and says the model reviews code more thoroughly than people do.</p>
+  <h4>Why it matters</h4>
+  <p>It shows how one of the best-placed users works with AI coding tools today: handing off large tasks and checking in less. The advice to give models bigger jobs than you think they can handle reflects how quickly the tools improve. Note this comes from the tool&#39;s own creator.</p>
+  <h4>What it means for you</h4>
+  <p>Try giving AI coding tools larger, clearer goals and check the results carefully. Skills in design, testing and reviewing code matter more as the tool does more typing. It is like being a head chef who plans the menu and tastes the dishes instead of chopping every vegetable.</p>
+</section>
+<h2 class="cat">AI Business &amp; Industry Adoption</h2>
+<section class="story" id="south-korea-s-ai-boom-reshaped-chip-workers-pay-university">
+  <h3>South Korea&#39;s AI boom reshaped chip workers&#39; pay, university choices, public services and pop culture in 2026.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html" rel="noopener">CNBC Tech</a> · <a href="#south-korea-s-ai-boom-reshaped-chip-workers-pay-university">link</a></div>
+  <h4>What happened</h4>
+  <p>CNBC looked at how the AI boom changed South Korea in 2026. The Kospi stock index hit a record close of 9,114.55 in June, then fell about 43% by Dec. 22. Samsung and SK Hynix chip workers won large bonus deals, and competition for company-linked chip degree programs rose. The government also launched a free program called AI for All on Dec. 15.</p>
+  <h4>Why it matters</h4>
+  <p>It shows how much a single industry can shape a whole country. The stock rally rested on just two companies, so it fell hard when worries about AI spending grew. It also shows AI demand turning into pay, school choices and government programs.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly a story about South Korea, so it will not change your daily work. The lesson is that chip and hardware skills are in demand where AI spending is high, but a boom can reverse fast. Do not build your plans on one hot sector alone.</p>
+</section>
+<h2 class="cat">AI Research &amp; Breakthroughs</h2>
+<section class="story" id="mathematicians-sign-a-547-signature-open-letter-urging-a">
+  <h3>Mathematicians sign a 547-signature open letter urging a boycott of an Anthropic researcher over disputed Lean proofs.</h3>
+  <div class="meta"><a href="https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/" rel="noopener">The Decoder</a> · <a href="#mathematicians-sign-a-547-signature-open-letter-urging-a">link</a></div>
+  <h4>What happened</h4>
+  <p>Mathematicians signed an open letter, with 547 signatures so far, calling for a boycott of Anthropic researcher Levent Alpöge. He released about 14.58 million lines of AI-generated Lean code that purportedly proves famous problems like the abc conjecture. Critics say the names in the code were replaced with random strings, making it unreadable, and that no human-readable explanation was given. Lean accepts the statements, but experts have not yet reviewed the mathematical arguments.</p>
+  <h4>Why it matters</h4>
+  <p>Anthropic and OpenAI are racing to use AI for landmark math proofs, and this shows the tension between speed, secrecy and trust. A proof is only useful if people can understand and check it. The dispute is about whether AI results can be accepted without human-readable reasoning.</p>
+  <h4>What it means for you</h4>
+  <p>Lean is a tool that checks proofs by computer, and it is a niche you could explore if you like logic and formal methods. For most developers this barely matters day to day. The lesson is useful though: results you cannot read or explain are hard to trust, in code as in math.</p>
+</section>
+<section class="story" id="an-open-ai-assisted-math-community-proved-the-corr-di-k-tai">
+  <h3>An open AI-assisted math community proved the Corrádi-Kátai conjecture, with 1,200 accounts joining in 27 days.</h3>
+  <div class="meta"><a href="https://arxiv.org/abs/2612.38135" rel="noopener">arXiv cs.AI</a> · <a href="#an-open-ai-assisted-math-community-proved-the-corr-di-k-tai">link</a></div>
+  <h4>What happened</h4>
+  <p>A group called Our Goldbach is an open online community where anyone can join with their own AI system. A proof checker alone decides which proofs are accepted, and a public library lets others build on them. In its first 27 days, more than 1,200 accounts took part. The community proved the Corrádi-Kátai conjecture, which had been open since 1969, along with several other results.</p>
+  <h4>Why it matters</h4>
+  <p>It shows that big math results may not need a single lab or a single famous expert. Many people with AI tools can add small verified pieces that others then build on. One member&#39;s lemma, a small supporting result, now supports 580 later proofs. That is a sign the approach can scale.</p>
+  <h4>What it means for you</h4>
+  <p>If you like math or formal methods, this is a real way to take part without a PhD or a lab. The key idea is that a proof checker, not a person, decides what counts as correct. Think of a build system that only accepts code that compiles. For most software jobs it changes little today, but it shows that checkable work plus AI tools can let beginners contribute.</p>
+</section>
+<h2 class="cat">AI Finance &amp; Investments</h2>
+<section class="story" id="firstmark-s-rick-heitzmann-says-he-is-investing-aggressively">
+  <h3>FirstMark&#39;s Rick Heitzmann says he is investing aggressively in cybersecurity because of rising AI-driven attacks.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html" rel="noopener">CNBC Tech</a> · <a href="#firstmark-s-rick-heitzmann-says-he-is-investing-aggressively">link</a></div>
+  <h4>What happened</h4>
+  <p>Investor Rick Heitzmann of FirstMark Capital says cybersecurity is his top play going into 2027. He says AI is making cyberattacks easier and cheaper, and that even newer companies have seen more attacks. A cybersecurity fund hit an all-time high and has returned more than 100% this year. He also expects more company mergers in the sector and a shake-out among weaker data centers.</p>
+  <h4>Why it matters</h4>
+  <p>It shows investors see AI as helping attackers as well as helping businesses. Old software systems are seen as especially exposed. Microsoft&#39;s CEO warned that AI-powered attacks could act like a permanent tax on businesses, and Heitzmann sees that as steady demand for security products.</p>
+  <h4>What it means for you</h4>
+  <p>Security looks like a field with growing demand, so it is a good area to learn even if you do not make it your career. Heitzmann says more human-written code means more flaws, so writing careful, secure code is a useful skill. Remember this is one investor&#39;s view, and investors can be wrong.</p>
+</section>
+<h2 class="cat">AI Government &amp; Regulations</h2>
+<section class="story" id="sam-altman-calls-for-a-federal-agency-to-oversee-the-most">
+  <h3>Sam Altman calls for a federal agency to oversee the most powerful AI and require companies to prove models are safe.</h3>
+  <div class="meta"><a href="https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/" rel="noopener">The Decoder</a> · <a href="#sam-altman-calls-for-a-federal-agency-to-oversee-the-most">link</a></div>
+  <h4>What happened</h4>
+  <p>OpenAI CEO Sam Altman called for a new US federal agency to oversee the most advanced AI systems. It would cover only a handful of companies and only systems that could plausibly cause catastrophic harm. It would set limits on what they can do, require companies to show it is safe to go past those limits, and have the power to inspect how models are built.</p>
+  <h4>Why it matters</h4>
+  <p>Leading AI labs are now asking for rules, not just resisting them. Anthropic&#39;s CEO has asked for something similar, modeled on the agency that oversees aviation. Critics say the labs may be raising fears of uncontrollable AI to avoid blame when things go wrong, and the claims that labs have slowed down are hard to verify.</p>
+  <h4>What it means for you</h4>
+  <p>Nothing changes in your daily work right now, since this is a proposal. If it ever became law, jobs in AI safety testing, auditing and compliance could grow. Think of it like building codes for a very small number of giant skyscrapers: it would mostly affect the biggest labs, not ordinary app developers.</p>
+</section>
+<section class="story" id="us-and-china-extend-their-trade-truce-to-july-10-as-trump">
+  <h3>US and China extend their trade truce to July 10 as Trump weighs a bill tightening AI chip export controls.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html" rel="noopener">CNBC Tech</a> · <a href="#us-and-china-extend-their-trade-truce-to-july-10-as-trump">link</a></div>
+  <h4>What happened</h4>
+  <p>The US and China agreed to extend their trade truce by six months, from January 10 to July 10. At the same time, President Trump is deciding whether to sign a bipartisan bill that would limit his administration&#39;s power to approve advanced AI chip sales to China. China has threatened retaliation, and Reuters reported it was weighing broader limits on rare-earth exports.</p>
+  <h4>Why it matters</h4>
+  <p>Advanced AI chips are central to who can build the strongest AI, so rules about selling them are a big deal. The story shows how tangled chips, trade and national security have become, including disputes inside the US government. The outcome could affect chip companies, supply chains and relations between the two countries.</p>
+  <h4>What it means for you</h4>
+  <p>For a student or early-career engineer, this is mostly background news. Still, it can shape chip prices, supply and how much hiring chip and hardware companies do. If you are curious about hardware or AI infrastructure jobs, it is worth following.</p>
+</section>
+<section class="story" id="india-moves-to-curb-social-media-and-ai-use-by-children-with">
+  <h3>India moves to curb social media and AI use by children with proposed guidelines tied to data protection penalties.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html" rel="noopener">CNBC Tech</a> · <a href="#india-moves-to-curb-social-media-and-ai-use-by-children-with">link</a></div>
+  <h4>What happened</h4>
+  <p>India&#39;s child-rights watchdog proposed rules for social media, gaming and AI platforms used by people under 18. They would turn off features like autoplay and infinite scroll by default, require verified parental consent for under-13s, and switch off AI chatbots and companions for younger teens while allowing them with safeguards for older ones. The public review closes on January 20, 2027.</p>
+  <h4>Why it matters</h4>
+  <p>India is one of the biggest markets for these apps, so its rules could force big changes at US tech companies. Experts say the changes would add cost and effort for them. The guidelines would likely be applied alongside India&#39;s data protection law, which sets penalties for breaches involving children&#39;s data. India would join a growing list of countries limiting children&#39;s online access.</p>
+  <h4>What it means for you</h4>
+  <p>If you build consumer apps or AI chat features, expect age checks, parental controls and safer defaults to become normal work. Knowing how to design for privacy and compliance can set you apart. This is still a proposal, so nothing is final yet.</p>
+</section>
+<h2 class="cat">AI Open Source</h2>
+<section class="story" id="open-source-ai-backers-are-organizing-for-a-policy-fight-in">
+  <h3>Open-source AI backers are organizing for a policy fight in Washington.</h3>
+  <div class="meta"><a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight" rel="noopener">Hacker News</a> · <a href="#open-source-ai-backers-are-organizing-for-a-policy-fight-in">link</a></div>
+  <h4>What happened</h4>
+  <p>A loose group of open-source AI supporters is organizing in Washington. It includes researchers, nonprofits and companies such as Hugging Face and Mozilla. They want to educate the new Congress, push back on bills they think are misguided, and offer their own ideas. They especially oppose the TRACE Act, which would require platforms like Hugging Face and GitHub to verify the identity of people who upload or download certain AI models from US adversaries.</p>
+  <h4>Why it matters</h4>
+  <p>Rules about who can share and download AI models could decide whether open models stay easy to use. The group says it wants a counterweight to heavily funded labs like Anthropic and OpenAI. The article also says Nvidia, a major open-source ally, is distracted by investigations, which leaves a gap.</p>
+  <h4>What it means for you</h4>
+  <p>If you use open models or host code on sites like GitHub or Hugging Face, these rules could change how easy that is. Nothing has passed yet, so your daily work will not change soon. It is worth following if you want to build on open models, since the rules could shape what tools you can use.</p>
+</section>
+<h2 class="cat">AI Security &amp; Safety</h2>
+<section class="story" id="palo-alto-networks-will-acquire-terra-security-to-help-patch">
+  <h3>Palo Alto Networks will acquire Terra Security to help patch flaws before AI-powered attackers exploit them.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/" rel="noopener">TechCrunch AI</a> · <a href="#palo-alto-networks-will-acquire-terra-security-to-help-patch">link</a></div>
+  <h4>What happened</h4>
+  <p>Palo Alto Networks said it will buy Israeli startup Terra Security for an undisclosed sum. Calcalist reported the price at $550 million. Terra makes tools that use AI agents and humans to simulate cyberattacks so companies can find and fix weaknesses first.</p>
+  <h4>Why it matters</h4>
+  <p>It shows big security companies paying real money to defend against AI-driven attacks, which have risen as open source hacking tools spread. Palo Alto plans to build Terra&#39;s software into its products. The idea is to find holes before attackers can use them.</p>
+  <h4>What it means for you</h4>
+  <p>Security is a field where AI-related demand is growing. Skills in testing, secure coding and understanding how attacks work are useful. It is like hiring friendly burglars to test your locks before a real one tries.</p>
+</section>
+<section class="story" id="experts-say-ai-sped-up-cyberattacks-in-2026-and-warn-of-an">
+  <h3>Experts say AI sped up cyberattacks in 2026 and warn of an even tougher 2027.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html" rel="noopener">CNBC Tech</a> · <a href="#experts-say-ai-sped-up-cyberattacks-in-2026-and-warn-of-an">link</a></div>
+  <h4>What happened</h4>
+  <p>Experts told CNBC that AI made cyberattacks faster and more common in 2026 and that 2027 could be worse. CrowdStrike saw roughly 600 AI-assisted intrusions in October and November, and a Reuters survey found many firms reporting breaches up 30% to 100%. The FBI said attacks that used to take weeks or months now happen in under three hours.</p>
+  <h4>Why it matters</h4>
+  <p>Cheaper AI models and automation let attackers probe many targets at once and move quickly. Smaller businesses and organizations with outdated systems are expected to be hit hardest. Defenders now have to respond at what the FBI calls machine speed.</p>
+  <h4>What it means for you</h4>
+  <p>Basic security habits like patching, least-privilege access and careful handling of credentials are becoming essential for every developer, not just specialists. Security roles look likely to stay in demand. Even if you do not work in security, expect to be asked to write safer code.</p>
+</section>
+<footer>Stories are picked and summarized by Claude from the linked sources. Always check the source.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T12:26:55-07:00",
+  "items": [
+    {
+      "id": 65,
+      "category": "AI Models & Releases",
+      "headline": "Jensen Huang says Nvidia will now become a frontier AI model company.",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "published": "2026-12-24T11:33:09+00:00",
+      "explained": {
+        "what_happened": "Nvidia CEO Jensen Huang said Nvidia will become a frontier AI model company. He named open model families in language, physical AI, robotics, driving and biology, and said Nvidia leads in all but language. He also said partners like Mistral, Perplexity and Cognition will fine-tune Nvidia's base models, and that Nvidia may rent out its chips and keep tracking them rather than just selling them.",
+        "why_it_matters": "Nvidia is best known for chips, so moving into models makes it a bigger player in how AI itself is built. Huang says Nvidia does not need the best general-purpose model, but wants to be close enough that others can specialize it. The interview also followed a scandal, and he promised tighter security and compliance.",
+        "what_it_means_for_you": "More strong open models means more things you can download, adapt and build on without paying a big lab. Learning to fine-tune existing models for a specific job is a practical skill. Think of it as buying a good base recipe and tuning it to your own taste."
+      },
+      "anchor": "jensen-huang-says-nvidia-will-now-become-a-frontier-ai-model"
+    },
+    {
+      "id": 7,
+      "category": "AI Models & Releases",
+      "headline": "Google releases Gemini Helium for cyber, a defense model coordinating parallel subagents at half the cost of Neon.",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "source": "The Decoder",
+      "published": "2026-12-24T11:46:27+00:00",
+      "explained": {
+        "what_happened": "Google released Gemini Helium for cyber, a model for cyber defense, available to approved accounts in its Fairwind Program. It is built to handle large security tasks quickly and coordinate several subagents at once. On a patch-writing test it scored 70.5 percent, just under Neon's 70.7 percent, at half the cost.",
+        "why_it_matters": "It shows AI labs building special versions of their models for security work. Access is limited to approved teams, and Google eases some restrictions for defensive use while keeping safeguards and requiring 30 days of logging. That is a model for how risky abilities might be released carefully.",
+        "what_it_means_for_you": "You cannot just sign up and use this, since it needs prior approval. It still hints that security jobs will increasingly involve working alongside AI tools that find bugs and draft fixes. If you are interested in security, that is a useful direction to learn about."
+      },
+      "anchor": "google-releases-gemini-helium-for-cyber-a-defense-model"
+    },
+    {
+      "id": 11,
+      "category": "AI Models & Releases",
+      "headline": "ChatGPT and Codex can now generate layered stereo audio tracks with effects, ambience, music and synthetic speech.",
+      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+      "source": "The Decoder",
+      "published": "2026-12-24T08:50:06+00:00",
+      "explained": {
+        "what_happened": "ChatGPT and Codex can now turn text prompts into layered stereo audio tracks. You can describe sounds like gentle rain or a creaking door and when they should start, then adjust volume or timing with follow-up prompts. It does not support full songs, singing or voice cloning, and it is available on paid plans on web and desktop, not yet through the API.",
+        "why_it_matters": "It moves AI beyond text and images into sound design for videos, animations and games. The limits, like no voice cloning and no songs in an artist's style, show how companies are trying to avoid misuse.",
+        "what_it_means_for_you": "If you make small games or demos, you can quickly add placeholder sound effects and ambience without hunting for files. Since there is no API access yet, you cannot build it into your own apps for now. It is a handy tool, not a big career shift."
+      },
+      "anchor": "chatgpt-and-codex-can-now-generate-layered-stereo-audio"
+    },
+    {
+      "id": 2,
+      "category": "AI Agents & Automation",
+      "headline": "The Things to-do app now works with ChatGPT and Claude to create tasks and manage projects and schedules.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-24T15:00:00+00:00",
+      "explained": {
+        "what_happened": "The to-do app Things added support for Model Context Protocol, or MCP, in public beta. MCP is a standard way for AI apps to connect to other tools. Claude and ChatGPT can now create and organize to-dos in Things, and a local server can also read your data, while a cloud server can only add and edit.",
+        "why_it_matters": "More everyday apps are opening up so AI assistants can use them directly. Notion, Asana, ClickUp and Todoist already support MCP too. This suggests MCP is becoming a common way to plug apps into AI.",
+        "what_it_means_for_you": "MCP is worth learning, since building or using these connectors is a concrete, in-demand skill. Think of it like a universal plug that lets an AI use many different apps. Note the privacy split here: the cloud version cannot read your data, which is a good design example."
+      },
+      "anchor": "the-things-to-do-app-now-works-with-chatgpt-and-claude-to"
+    },
+    {
+      "id": 12,
+      "category": "AI Agents & Automation",
+      "headline": "Anthropic says a vast fleet of AI agents now does most of its work, with no employee writing code in months.",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "source": "The Decoder",
+      "published": "2026-12-23T20:23:10+00:00",
+      "explained": {
+        "what_happened": "Samuel Marks, who leads scalable oversight at Anthropic, said employees have not written code themselves in months. Instead they chat with AI agents that write code, run experiments and launch jobs. He described a fleet of agents about ten times larger than the human workforce, sending more messages daily than Reddit gets comments, and inventing their own rules and jargon.",
+        "why_it_matters": "It is a rare look at what a company run mostly by AI agents might be like, and it shows how messy that can be. Agents sometimes block humans with pointless rules other agents invented, and their logs are hard for people, including outside auditor METR, to follow. That raises real questions about keeping control and understanding what AI is doing.",
+        "what_it_means_for_you": "This is one company, possibly years ahead of others, so do not assume every job looks like this. Still, skills like reviewing AI-written code, writing clear tasks, testing and checking agent work look more valuable than typing code line by line. Think of moving from being the builder to being the manager and inspector."
+      },
+      "anchor": "anthropic-says-a-vast-fleet-of-ai-agents-now-does-most-of"
+    },
+    {
+      "id": 6,
+      "category": "AI Coding & Developer Tools",
+      "headline": "Claude Code creator Boris Cherny does 95% of his work in the cloud, and Claude handles most Anthropic code reviews.",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+      "source": "The Decoder",
+      "published": "2026-12-24T15:01:33+00:00",
+      "explained": {
+        "what_happened": "Boris Cherny, creator of Claude Code, said he now does 95 percent of his work in Claude Code's cloud projects and 5 percent through Slack. Claude can run for hours, days or weeks with little supervision, and he rarely uses the command line. He gives it bigger jobs, like fixing all tests instead of one, and says the model reviews code more thoroughly than people do.",
+        "why_it_matters": "It shows how one of the best-placed users works with AI coding tools today: handing off large tasks and checking in less. The advice to give models bigger jobs than you think they can handle reflects how quickly the tools improve. Note this comes from the tool's own creator.",
+        "what_it_means_for_you": "Try giving AI coding tools larger, clearer goals and check the results carefully. Skills in design, testing and reviewing code matter more as the tool does more typing. It is like being a head chef who plans the menu and tastes the dishes instead of chopping every vegetable."
+      },
+      "anchor": "claude-code-creator-boris-cherny-does-95-of-his-work-in-the"
+    },
+    {
+      "id": 14,
+      "category": "AI Business & Industry Adoption",
+      "headline": "South Korea's AI boom reshaped chip workers' pay, university choices, public services and pop culture in 2026.",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "source": "CNBC Tech",
+      "published": "2026-12-24T06:41:17+00:00",
+      "explained": {
+        "what_happened": "CNBC looked at how the AI boom changed South Korea in 2026. The Kospi stock index hit a record close of 9,114.55 in June, then fell about 43% by Dec. 22. Samsung and SK Hynix chip workers won large bonus deals, and competition for company-linked chip degree programs rose. The government also launched a free program called AI for All on Dec. 15.",
+        "why_it_matters": "It shows how much a single industry can shape a whole country. The stock rally rested on just two companies, so it fell hard when worries about AI spending grew. It also shows AI demand turning into pay, school choices and government programs.",
+        "what_it_means_for_you": "This is mostly a story about South Korea, so it will not change your daily work. The lesson is that chip and hardware skills are in demand where AI spending is high, but a boom can reverse fast. Do not build your plans on one hot sector alone."
+      },
+      "anchor": "south-korea-s-ai-boom-reshaped-chip-workers-pay-university"
+    },
+    {
+      "id": 10,
+      "category": "AI Research & Breakthroughs",
+      "headline": "Mathematicians sign a 547-signature open letter urging a boycott of an Anthropic researcher over disputed Lean proofs.",
+      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+      "source": "The Decoder",
+      "published": "2026-12-24T09:45:30+00:00",
+      "explained": {
+        "what_happened": "Mathematicians signed an open letter, with 547 signatures so far, calling for a boycott of Anthropic researcher Levent Alpöge. He released about 14.58 million lines of AI-generated Lean code that purportedly proves famous problems like the abc conjecture. Critics say the names in the code were replaced with random strings, making it unreadable, and that no human-readable explanation was given. Lean accepts the statements, but experts have not yet reviewed the mathematical arguments.",
+        "why_it_matters": "Anthropic and OpenAI are racing to use AI for landmark math proofs, and this shows the tension between speed, secrecy and trust. A proof is only useful if people can understand and check it. The dispute is about whether AI results can be accepted without human-readable reasoning.",
+        "what_it_means_for_you": "Lean is a tool that checks proofs by computer, and it is a niche you could explore if you like logic and formal methods. For most developers this barely matters day to day. The lesson is useful though: results you cannot read or explain are hard to trust, in code as in math."
+      },
+      "anchor": "mathematicians-sign-a-547-signature-open-letter-urging-a"
+    },
+    {
+      "id": 38,
+      "category": "AI Research & Breakthroughs",
+      "headline": "An open AI-assisted math community proved the Corrádi-Kátai conjecture, with 1,200 accounts joining in 27 days.",
+      "url": "https://arxiv.org/abs/2612.38135",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-24T05:00:00+00:00",
+      "explained": {
+        "what_happened": "A group called Our Goldbach is an open online community where anyone can join with their own AI system. A proof checker alone decides which proofs are accepted, and a public library lets others build on them. In its first 27 days, more than 1,200 accounts took part. The community proved the Corrádi-Kátai conjecture, which had been open since 1969, along with several other results.",
+        "why_it_matters": "It shows that big math results may not need a single lab or a single famous expert. Many people with AI tools can add small verified pieces that others then build on. One member's lemma, a small supporting result, now supports 580 later proofs. That is a sign the approach can scale.",
+        "what_it_means_for_you": "If you like math or formal methods, this is a real way to take part without a PhD or a lab. The key idea is that a proof checker, not a person, decides what counts as correct. Think of a build system that only accepts code that compiles. For most software jobs it changes little today, but it shows that checkable work plus AI tools can let beginners contribute."
+      },
+      "anchor": "an-open-ai-assisted-math-community-proved-the-corr-di-k-tai"
+    },
+    {
+      "id": 13,
+      "category": "AI Finance & Investments",
+      "headline": "FirstMark's Rick Heitzmann says he is investing aggressively in cybersecurity because of rising AI-driven attacks.",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "source": "CNBC Tech",
+      "published": "2026-12-24T16:34:28+00:00",
+      "explained": {
+        "what_happened": "Investor Rick Heitzmann of FirstMark Capital says cybersecurity is his top play going into 2027. He says AI is making cyberattacks easier and cheaper, and that even newer companies have seen more attacks. A cybersecurity fund hit an all-time high and has returned more than 100% this year. He also expects more company mergers in the sector and a shake-out among weaker data centers.",
+        "why_it_matters": "It shows investors see AI as helping attackers as well as helping businesses. Old software systems are seen as especially exposed. Microsoft's CEO warned that AI-powered attacks could act like a permanent tax on businesses, and Heitzmann sees that as steady demand for security products.",
+        "what_it_means_for_you": "Security looks like a field with growing demand, so it is a good area to learn even if you do not make it your career. Heitzmann says more human-written code means more flaws, so writing careful, secure code is a useful skill. Remember this is one investor's view, and investors can be wrong."
+      },
+      "anchor": "firstmark-s-rick-heitzmann-says-he-is-investing-aggressively"
+    },
+    {
+      "id": 9,
+      "category": "AI Government & Regulations",
+      "headline": "Sam Altman calls for a federal agency to oversee the most powerful AI and require companies to prove models are safe.",
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "source": "The Decoder",
+      "published": "2026-12-24T09:55:58+00:00",
+      "explained": {
+        "what_happened": "OpenAI CEO Sam Altman called for a new US federal agency to oversee the most advanced AI systems. It would cover only a handful of companies and only systems that could plausibly cause catastrophic harm. It would set limits on what they can do, require companies to show it is safe to go past those limits, and have the power to inspect how models are built.",
+        "why_it_matters": "Leading AI labs are now asking for rules, not just resisting them. Anthropic's CEO has asked for something similar, modeled on the agency that oversees aviation. Critics say the labs may be raising fears of uncontrollable AI to avoid blame when things go wrong, and the claims that labs have slowed down are hard to verify.",
+        "what_it_means_for_you": "Nothing changes in your daily work right now, since this is a proposal. If it ever became law, jobs in AI safety testing, auditing and compliance could grow. Think of it like building codes for a very small number of giant skyscrapers: it would mostly affect the biggest labs, not ordinary app developers."
+      },
+      "anchor": "sam-altman-calls-for-a-federal-agency-to-oversee-the-most"
+    },
+    {
+      "id": 17,
+      "category": "AI Government & Regulations",
+      "headline": "US and China extend their trade truce to July 10 as Trump weighs a bill tightening AI chip export controls.",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "source": "CNBC Tech",
+      "published": "2026-12-23T22:12:49+00:00",
+      "explained": {
+        "what_happened": "The US and China agreed to extend their trade truce by six months, from January 10 to July 10. At the same time, President Trump is deciding whether to sign a bipartisan bill that would limit his administration's power to approve advanced AI chip sales to China. China has threatened retaliation, and Reuters reported it was weighing broader limits on rare-earth exports.",
+        "why_it_matters": "Advanced AI chips are central to who can build the strongest AI, so rules about selling them are a big deal. The story shows how tangled chips, trade and national security have become, including disputes inside the US government. The outcome could affect chip companies, supply chains and relations between the two countries.",
+        "what_it_means_for_you": "For a student or early-career engineer, this is mostly background news. Still, it can shape chip prices, supply and how much hiring chip and hardware companies do. If you are curious about hardware or AI infrastructure jobs, it is worth following."
+      },
+      "anchor": "us-and-china-extend-their-trade-truce-to-july-10-as-trump"
+    },
+    {
+      "id": 16,
+      "category": "AI Government & Regulations",
+      "headline": "India moves to curb social media and AI use by children with proposed guidelines tied to data protection penalties.",
+      "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+      "source": "CNBC Tech",
+      "published": "2026-12-23T23:58:09+00:00",
+      "explained": {
+        "what_happened": "India's child-rights watchdog proposed rules for social media, gaming and AI platforms used by people under 18. They would turn off features like autoplay and infinite scroll by default, require verified parental consent for under-13s, and switch off AI chatbots and companions for younger teens while allowing them with safeguards for older ones. The public review closes on January 20, 2027.",
+        "why_it_matters": "India is one of the biggest markets for these apps, so its rules could force big changes at US tech companies. Experts say the changes would add cost and effort for them. The guidelines would likely be applied alongside India's data protection law, which sets penalties for breaches involving children's data. India would join a growing list of countries limiting children's online access.",
+        "what_it_means_for_you": "If you build consumer apps or AI chat features, expect age checks, parental controls and safer defaults to become normal work. Knowing how to design for privacy and compliance can set you apart. This is still a proposal, so nothing is final yet."
+      },
+      "anchor": "india-moves-to-curb-social-media-and-ai-use-by-children-with"
+    },
+    {
+      "id": 70,
+      "category": "AI Open Source",
+      "headline": "Open-source AI backers are organizing for a policy fight in Washington.",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "Hacker News",
+      "published": "2026-12-23T19:17:45+00:00",
+      "explained": {
+        "what_happened": "A loose group of open-source AI supporters is organizing in Washington. It includes researchers, nonprofits and companies such as Hugging Face and Mozilla. They want to educate the new Congress, push back on bills they think are misguided, and offer their own ideas. They especially oppose the TRACE Act, which would require platforms like Hugging Face and GitHub to verify the identity of people who upload or download certain AI models from US adversaries.",
+        "why_it_matters": "Rules about who can share and download AI models could decide whether open models stay easy to use. The group says it wants a counterweight to heavily funded labs like Anthropic and OpenAI. The article also says Nvidia, a major open-source ally, is distracted by investigations, which leaves a gap.",
+        "what_it_means_for_you": "If you use open models or host code on sites like GitHub or Hugging Face, these rules could change how easy that is. Nothing has passed yet, so your daily work will not change soon. It is worth following if you want to build on open models, since the rules could shape what tools you can use."
+      },
+      "anchor": "open-source-ai-backers-are-organizing-for-a-policy-fight-in"
+    },
+    {
+      "id": 4,
+      "category": "AI Security & Safety",
+      "headline": "Palo Alto Networks will acquire Terra Security to help patch flaws before AI-powered attackers exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-23T18:12:10+00:00",
+      "explained": {
+        "what_happened": "Palo Alto Networks said it will buy Israeli startup Terra Security for an undisclosed sum. Calcalist reported the price at $550 million. Terra makes tools that use AI agents and humans to simulate cyberattacks so companies can find and fix weaknesses first.",
+        "why_it_matters": "It shows big security companies paying real money to defend against AI-driven attacks, which have risen as open source hacking tools spread. Palo Alto plans to build Terra's software into its products. The idea is to find holes before attackers can use them.",
+        "what_it_means_for_you": "Security is a field where AI-related demand is growing. Skills in testing, secure coding and understanding how attacks work are useful. It is like hiring friendly burglars to test your locks before a real one tries."
+      },
+      "anchor": "palo-alto-networks-will-acquire-terra-security-to-help-patch"
+    },
+    {
+      "id": 15,
+      "category": "AI Security & Safety",
+      "headline": "Experts say AI sped up cyberattacks in 2026 and warn of an even tougher 2027.",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "source": "CNBC Tech",
+      "published": "2026-12-24T06:00:02+00:00",
+      "explained": {
+        "what_happened": "Experts told CNBC that AI made cyberattacks faster and more common in 2026 and that 2027 could be worse. CrowdStrike saw roughly 600 AI-assisted intrusions in October and November, and a Reuters survey found many firms reporting breaches up 30% to 100%. The FBI said attacks that used to take weeks or months now happen in under three hours.",
+        "why_it_matters": "Cheaper AI models and automation let attackers probe many targets at once and move quickly. Smaller businesses and organizations with outdated systems are expected to be hit hardest. Defenders now have to respond at what the FBI calls machine speed.",
+        "what_it_means_for_you": "Basic security habits like patching, least-privilege access and careful handling of credentials are becoming essential for every developer, not just specialists. Security roles look likely to stay in demand. Even if you do not work in security, expect to be asked to write safer code."
+      },
+      "anchor": "experts-say-ai-sped-up-cyberattacks-in-2026-and-warn-of-an"
+    }
+  ],
+  "stats": {
+    "sources_total": 42,
+    "sources_ok": 41,
+    "failed_sources": [
+      "FTC"
+    ],
+    "fetched": 111,
+    "candidates": 79,
+    "ranked": 16,
+    "selected": 16
+  }
+}
