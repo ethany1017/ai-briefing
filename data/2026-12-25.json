@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T12:14:05-07:00",
+  "items": [
+    {
+      "id": 6,
+      "category": "AI Models & Releases",
+      "headline": "Slashy Labs and EcoGPT released three models, two that rewrite AI text to evade detectors and one that detects them.",
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+      "source": "The Decoder",
+      "published": "2026-12-25T09:20:41+00:00",
+      "explained": {
+        "what_happened": "Two startups, Slashy Labs and EcoGPT, released three language models. Prose and EcoHuman-1 rewrite AI-written text so that AI detectors think a person wrote it. EcoSlop-9B is a detector that tries to catch both plain AI text and rewritten AI text. Slashy sells Prose through a paid API, while EcoGPT let people download its two models. Both companies claim high success rates, but those claims come from their own small tests.",
+        "why_it_matters": "This is an arms race. One side builds tools to hide AI writing, and the other builds tools to spot it. The claims are hard to trust yet. Slashy tested on 30 drafts, and a rival retest of five examples found only one passed both detectors. When the rewriting tools are public downloads, anyone can use them, so detectors may struggle to keep up.",
+        "what_it_means_for_you": "Do not count on an AI detector to prove who wrote something, in either direction. Detectors can be wrong, and so can tools that claim to beat them. If you use AI in school or work, be open about it and follow the rules you are given. One technical idea is worth knowing: LoRA adapts a big model by training only a few small extra pieces, which keeps costs low. It is a handy skill to learn if you want to customize open models."
+      },
+      "anchor": "slashy-labs-and-ecogpt-released-three-models-two-that"
+    },
+    {
+      "id": 7,
+      "category": "AI Agents & Automation",
+      "headline": "Google Deepmind's MultiVerse benchmark finds top AI agents fail nearly 30 percent of everyday tasks, often by not asking for missing information.",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "source": "The Decoder",
+      "published": "2026-12-25T08:00:10+00:00",
+      "explained": {
+        "what_happened": "Google Deepmind built a benchmark called MultiVerse that tests 12 AI models on tasks in copies of services like Gmail and Slack. Even the best model fails nearly a third of the tasks. In one example, the new time for dinner is missing, and the agent must ask the user. If it guesses from a recurring event instead, it fails.",
+        "why_it_matters": "It shows that a big weakness of agents is not only skill but knowing when they lack information and need to ask. An agent that guesses confidently is like a new assistant who never says they are unsure. Tests like this give the field a clearer way to measure reliability.",
+        "what_it_means_for_you": "If you build with agents, plan for them to be wrong and design ways for them to stop and ask a person. Handling missing information and adding checks before the agent acts are practical skills. Agents are useful helpers, but they still need human oversight for everyday work."
+      },
+      "anchor": "google-deepmind-s-multiverse-benchmark-finds-top-ai-agents"
+    },
+    {
+      "id": 5,
+      "category": "AI Agents & Automation",
+      "headline": "Alibaba's Omni-CoWork study finds even the best AI agents almost always fail to turn meeting videos into file edits.",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "source": "The Decoder",
+      "published": "2026-12-25T10:15:53+00:00",
+      "explained": {
+        "what_happened": "Researchers at Alibaba and several universities built Omni-CoWork, a benchmark where AI agents watch a meeting and then carry out the decisions, such as editing a presentation. Even the best models rarely got everything right, while humans completed most tasks.",
+        "why_it_matters": "Turning messy human conversation into exact actions is hard, because people leave things unclear, like which chart a change applies to. The result shows that agents are still far from replacing the note-taker who follows up after a meeting. It gives researchers a concrete target to improve.",
+        "what_it_means_for_you": "Do not expect an agent to reliably turn a meeting into finished work yet. You can still use AI to draft summaries and action items, but check them yourself. Being good at clarifying vague requests is a human skill that still matters."
+      },
+      "anchor": "alibaba-s-omni-cowork-study-finds-even-the-best-ai-agents"
+    },
+    {
+      "id": 54,
+      "category": "AI Coding & Developer Tools",
+      "headline": "Greptile's CEO discusses customers letting its AI code-review bot merge pull requests on its own.",
+      "url": "https://latent.space/p/greptile/",
+      "source": "Latent Space",
+      "published": "2026-12-24T19:22:22+00:00",
+      "explained": {
+        "what_happened": "In a podcast, Greptile's CEO Daksh Gupta talks about customers letting its AI code-review bot merge pull requests on its own. Customers first used the API to build review bots, then connected the reviewer to coding agents so one finds bugs, another fixes them and the reviewer checks again. Greptile later shipped this as Grep Loop. The episode discusses how to judge a reviewer by precision, recall and independence.",
+        "why_it_matters": "A bad comment costs more when an agent acts on it, since it might rewrite working code that was fine. That changes how review tools should be measured. It also raises the question of how much of code review can be handed to machines.",
+        "what_it_means_for_you": "Expect AI reviewers to be part of the pull request process at many teams, so learn to work with their comments and judge which are useful. Your own reviewing skills still matter, especially for risky areas like billing. Understanding why a change is right will keep you valuable."
+      },
+      "anchor": "greptile-s-ceo-discusses-customers-letting-its-ai-code"
+    },
+    {
+      "id": 55,
+      "category": "AI Coding & Developer Tools",
+      "headline": "Vercel launched Drives, persistent file storage for AI agents that does not require a sandbox.",
+      "url": "https://www.producthunt.com/products/vercel",
+      "source": "Product Hunt",
+      "published": "2026-12-24T16:22:47+00:00",
+      "explained": {
+        "what_happened": "Vercel launched Drives, which gives AI agents persistent file storage without needing a sandbox. The supplied text is only a one-line product description, so there are few details.",
+        "why_it_matters": "Agents often need somewhere to keep files between tasks, like a desk drawer that is still there tomorrow. Offering this as a product suggests that tooling around agents is becoming its own category. Beyond that, the text does not say more.",
+        "what_it_means_for_you": "It barely matters to you yet, since there is little detail. If you build agent projects on Vercel, it may be worth a look later. Otherwise you can skip it for now."
+      },
+      "anchor": "vercel-launched-drives-persistent-file-storage-for-ai-agents"
+    },
+    {
+      "id": 4,
+      "category": "AI Business & Industry Adoption",
+      "headline": "OpenAI explains that ChatGPT can personalize web search results using location and past chats even with Memory off.",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "source": "The Decoder",
+      "published": "2026-12-25T14:32:20+00:00",
+      "explained": {
+        "what_happened": "OpenAI explained how ChatGPT searches the web. It turns your message and the chat so far into search queries. Results are ranked by relevance, freshness and search intent. It can also use your location and, if Memory is on, saved preferences. Even with Memory off, it can still use your location, earlier messages in the same chat, custom instructions and connected apps. OpenAI suggests a temporary chat set to Unpersonalized if you want no personalization.",
+        "why_it_matters": "More people now search through chatbots instead of lists of links. That means the chatbot decides which sources to trust and how to combine them. Two people asking the same question may get different answers, like two shop assistants who each remember what you bought before. ChatGPT also draws on other search providers, so their rankings can shape what it shows.",
+        "what_it_means_for_you": "If you build websites, a site must allow OpenAI's OAI-SearchBot crawler to appear in ChatGPT Search. This is a small but concrete detail to know. As a user, remember that turning Memory off does not remove all personalization, so check your settings if you care about privacy. Also test important answers rather than assuming everyone sees the same results."
+      },
+      "anchor": "openai-explains-that-chatgpt-can-personalize-web-search"
+    },
+    {
+      "id": 38,
+      "category": "AI Research & Breakthroughs",
+      "headline": "An audit across five scientific domains finds AI models predict single-factor effects well but struggle with factor interactions.",
+      "url": "https://arxiv.org/abs/2612.40334",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00+00:00",
+      "explained": {
+        "what_happened": "An audit across five scientific areas found that AI models predict the effect of single factors well but struggle to predict how factors interact. Setting the models' predicted interactions to zero actually lowered overall error in some cases. Scaling and extra reasoning did not close the gap.",
+        "why_it_matters": "A high overall score can hide that a model has not learned how factors combine, like knowing each ingredient but not how they taste together. In closed-loop experiments, picking top-scoring combinations focused testing on strong single factors and missed the best combinations. The authors suggest keeping independent human judgment and controls.",
+        "what_it_means_for_you": "It is a reminder to look past one headline accuracy number and ask what a model actually learned. If you work with AI on data, check for simple baselines that explain the score. This is a science-focused result, so it matters less for everyday software work."
+      },
+      "anchor": "an-audit-across-five-scientific-domains-finds-ai-models"
+    },
+    {
+      "id": 24,
+      "category": "AI Research & Breakthroughs",
+      "headline": "QuickGameBench shows AI systems still trail humans in realtime browser games where the clock keeps running.",
+      "url": "https://arxiv.org/abs/2612.40075",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00+00:00",
+      "explained": {
+        "what_happened": "QuickGameBench tests AI systems on 20 short browser games that keep running while the AI thinks. Humans averaged 0.793, while the best AI system, OpenAI's live-video agent Skydive (GPT-6.1 Terra), reached 0.605. Every API and local-GPU harness scored at most 0.126, and a fast local open model without reasoning beat slower frontier models.",
+        "why_it_matters": "Most benchmarks pause the world while the model thinks, but real tasks like robotics and live software do not wait. Speed turned out to matter a lot, since the same model scored far lower in a turn-based setup. Agents also struggled with hand-eye coordination, recovering from mistakes and timed actions.",
+        "what_it_means_for_you": "If you build anything that reacts in real time, response speed is part of quality, not just a detail. A smaller, faster model can sometimes beat a bigger, slower one. For most everyday software work, though, this is research that will not change your tools soon."
+      },
+      "anchor": "quickgamebench-shows-ai-systems-still-trail-humans-in"
+    },
+    {
+      "id": 3,
+      "category": "AI Government & Regulations",
+      "headline": "A Dutch court ordered Meta to stop selling its AI smart glasses and barred using recordings for AI training, citing GDPR.",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "source": "The Decoder",
+      "published": "2026-12-25T14:43:05+00:00",
+      "explained": {
+        "what_happened": "A court in Amsterdam ordered Meta to stop selling its AI smart glasses in the Netherlands right away. Meta can no longer process recordings of people living in the Netherlands or use them to train AI. From January 18, 2027, Meta faces fines of 100,000 euros a day, up to 10 million euros in total, if it does not comply. Meta plans to appeal.",
+        "why_it_matters": "The court said the glasses make it easy to film people without them knowing, and that Meta had not explained how it handles personal data or on what legal basis. It also said blurring faces is not enough to make the data anonymous. This shows that European privacy law can directly limit how AI products are sold and how training data is collected.",
+        "what_it_means_for_you": "If you build products that record or process people's images or voice, privacy rules are part of the design, not an afterthought. Knowing the basics of GDPR, such as having a legal basis for data and being clear about what you collect, is a useful skill. The ruling may be appealed, so treat it as a signal of where regulators are looking, not the final word."
+      },
+      "anchor": "a-dutch-court-ordered-meta-to-stop-selling-its-ai-smart"
+    },
+    {
+      "id": 2,
+      "category": "AI Open Source",
+      "headline": "Nvidia open-sourced nano-code2video, an agent that builds editable 3D Blender scenes from code, at high compute cost.",
+      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "source": "The Decoder",
+      "published": "2026-12-25T18:45:28+00:00",
+      "explained": {
+        "what_happened": "Nvidia open-sourced nano-code2video, an agent that builds editable 3D scenes in Blender from code. For a rally racing demo, 515 agents ran for 33 hours, used 6.28 billion tokens and cost $4,518.60. A new always-on nano-skill, which has agents write lean code from the start, cut token costs by 69 percent, spending by 53 percent and code by 51 percent with GPT-6.3 Astra, according to the team.",
+        "why_it_matters": "The demo shows agents can build complex 3D scenes, but the price tag shows how costly that still is. The focus on cutting tokens, the small chunks of text models are billed by, shows that efficiency is becoming as important as capability. These figures come from the team itself.",
+        "what_it_means_for_you": "Writing compact code that wastes fewer tokens can save real money when agents do the work. Since both the skill and the code are on GitHub, you can read them and learn how agent systems are put together. If you are interested in graphics or Blender, it is a fun project to explore."
+      },
+      "anchor": "nvidia-open-sourced-nano-code2video-an-agent-that-builds"
+    },
+    {
+      "id": 67,
+      "category": "AI Open Source",
+      "headline": "A new GitHub repo, microgpt-blood, offers a dependency-free way to train and run a GPT in the Blood language.",
+      "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+      "source": "GitHub New LLM Repos",
+      "published": "2026-12-24T14:17:46+00:00",
+      "explained": {
+        "what_happened": "A new GitHub repo called microgpt-blood shows how to train and run a tiny GPT in the Blood language, in one file with nothing beyond the standard library. The model has 4192 parameters and trains on about 32,000 names in under a second, then generates new names. It decodes about 10 million tokens per second on one thread of an Apple M5 Pro.",
+        "why_it_matters": "A model this small is not useful on its own, but it strips a transformer down to its basic parts: forward pass, backpropagation, an optimizer and sampling. Small, readable projects like this make the core ideas easier to understand. It is a teaching tool, not a product.",
+        "what_it_means_for_you": "Reading a project like this is a good way to learn how a GPT works without large libraries hiding the details, like learning an engine by looking at a small one. You do not need to learn Blood to benefit, since the ideas carry over to other languages. It will not change your job prospects directly, but it can deepen your understanding."
+      },
+      "anchor": "a-new-github-repo-microgpt-blood-offers-a-dependency-free"
+    },
+    {
+      "id": 9,
+      "category": "AI Jobs & Career Opportunities",
+      "headline": "Hiring leaders say candidates who can explain how they caught AI mistakes will stand out in interviews.",
+      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "source": "CNBC Tech",
+      "published": "2026-12-25T01:00:01+00:00",
+      "explained": {
+        "what_happened": "Paul Stokes, CEO of Prevalent AI, said he asks job candidates how they spotted a mistake made by AI. Other leaders quoted in the story agree that knowing how to prompt a chatbot is not enough. They want critical thinking, judgment and willingness to keep learning. The story cites a World Economic Forum report listing AI literacy as a top skill, and research saying almost 90% of employers expect graduate roles to be reshaped by AI.",
+        "why_it_matters": "As AI takes on more decisions, mistakes cost more. Employers want people who act like a good editor, not just someone who presses the button. Skill at checking AI work is becoming a way to stand out. The text also says more than a third of employers rate graduates below expectations at adapting to workplace demands.",
+        "what_it_means_for_you": "Practice checking AI, not just using it. One tip from the story: ask AI about a subject you know well, so you learn what a confident wrong answer looks like. Keep a short log of what you asked, what it got wrong and how you caught it. That log gives you a real story to tell in an interview."
+      },
+      "anchor": "hiring-leaders-say-candidates-who-can-explain-how-they"
+    },
+    {
+      "id": 8,
+      "category": "AI Security & Safety",
+      "headline": "AI is speeding up cyberattacks, but hackers still rely on familiar break-in tactics, security experts say.",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "source": "CNBC Tech",
+      "published": "2026-12-25T12:00:01+00:00",
+      "explained": {
+        "what_happened": "Security experts say AI is speeding up cyberattacks, but the break-in methods are still familiar, like phishing emails, stolen credentials and weak passwords. Check Point reported 2,332 weekly attacks per organization on average in November, up 16 percent from a year earlier, and a record 1,123 ransomware attacks, up 54 percent from November 2025. CrowdStrike also said a China-linked group used the AI tool Artex against more than 200 organizations.",
+        "why_it_matters": "AI is making old tricks faster and more convincing, rather than creating entirely new attacks. One expert compared it to turning an amateur basketball player into LeBron James. That means basic defenses still work, but there is less time to react.",
+        "what_it_means_for_you": "Security basics like multi-factor authentication, strong passwords, updated software and careful handling of credentials are worth practicing in your own projects. Never commit secrets to code. Security skills are a real advantage for early-career engineers."
+      },
+      "anchor": "ai-is-speeding-up-cyberattacks-but-hackers-still-rely-on"
+    },
+    {
+      "id": 21,
+      "category": "AI Security & Safety",
+      "headline": "Researchers introduce a white-box attack that manipulates attention in open-weight models to test their refusal behavior.",
+      "url": "https://arxiv.org/abs/2612.39943",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00+00:00",
+      "explained": {
+        "what_happened": "Researchers introduced a white-box attack that changes where a model pays attention while it generates text, without retraining it or tweaking the prompt. Cutting attention from the decision point to the harmful request bypassed refusal in several open-weight models, though some resisted. Even for those, changing attention during continuation could still bypass refusal.",
+        "why_it_matters": "Open-weight models let anyone see and change their internal workings, which creates a safety risk that prompt-based tests do not catch. The work suggests refusal depends on where and when the model focuses, not only on the text it sees. The authors say safety tests for open-weight models should include attention-level checks.",
+        "what_it_means_for_you": "This is research, and it mostly matters to people working on model safety. The practical lesson is that safety built into an open model can be undone by someone with full access to it. If you ship products on open models, do not rely on the model's refusals alone."
+      },
+      "anchor": "researchers-introduce-a-white-box-attack-that-manipulates"
+    },
+    {
+      "id": 22,
+      "category": "AI Security & Safety",
+      "headline": "Iris Safety Evaluations open-sources 1,500 human-written conversations testing model refusals across 15 harm categories.",
+      "url": "https://arxiv.org/abs/2612.40053",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T05:00:00+00:00",
+      "explained": {
+        "what_happened": "A team called Iris open-sourced the first version of Iris Safety Evaluations, which has 1,500 human-written English conversations across 15 harm categories. It tests whether models refuse harmful requests while still answering harmless ones. The dataset is on Hugging Face and the code is on GitHub.",
+        "why_it_matters": "Models act alike on clearly safe and clearly harmful prompts, but differ on gray areas. A shared test makes it easier to compare how models balance caution and helpfulness. Too much refusal annoys users, and too little is risky.",
+        "what_it_means_for_you": "If you build with language models, a public test set like this can help you check how a model behaves in your own app. Writing evaluations is a practical skill that teams value. It is a useful resource, but not something you need to act on right away."
+      },
+      "anchor": "iris-safety-evaluations-open-sources-1-500-human-written"
+    }
+  ],
+  "stats": {
+    "sources_total": 42,
+    "sources_ok": 41,
+    "failed_sources": [
+      "FTC"
+    ],
+    "fetched": 81,
+    "candidates": 67,
+    "ranked": 15,
+    "selected": 15
+  }
+}
