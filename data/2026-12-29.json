@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T13:40:01-07:00",
+  "items": [
+    {
+      "id": 14,
+      "category": "AI Coding & Developer Tools",
+      "headline": "OpenAI's Codex Cloud now offers live in-browser previews of iPhone and iPad apps for paid ChatGPT users.",
+      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "source": "The Decoder",
+      "published": "2026-12-29T09:35:14+00:00",
+      "explained": {
+        "what_happened": "OpenAI's Codex Cloud can now show a live, interactive preview of an iPhone or iPad app in your browser as you build it. You describe the app in a cloud task, try the controls, then tell Codex what to change. It is available to ChatGPT Plus, Pro and Business subscribers with Codex Cloud access. It does not preview Android or Apple Watch apps, and you still need a Mac with Xcode to build, sign and install the native app.",
+        "why_it_matters": "It shortens the loop between describing an app and seeing it work, without opening Xcode. It is a small step toward making app building easier, but it does not replace the full Apple toolchain.",
+        "what_it_means_for_you": "If you pay for one of those ChatGPT plans, you can try quick iOS app ideas without setting up a Mac first. For real releases you still need a Mac and Xcode, so those skills still matter. If you do not have the subscription, nothing changes for you."
+      },
+      "anchor": "openai-s-codex-cloud-now-offers-live-in-browser-previews-of"
+    },
+    {
+      "id": 8,
+      "category": "AI Research & Breakthroughs",
+      "headline": "An anonymous author posted an AI-assisted proof of part of the Langlands program spanning 18 million lines of code.",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "source": "The Decoder",
+      "published": "2026-12-29T19:06:07+00:00",
+      "explained": {
+        "what_happened": "An anonymous author posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It holds 18 million lines of code and nearly 100 gigabytes of data. MIT mathematician Andrew Sutherland is using AI to check it independently and has found no errors so far, but his review continues. Some people suspect Anthropic mathematician Levent Alpöge wrote it, but the article says that is not proof.",
+        "why_it_matters": "The Langlands program is described as a grand unified theory of mathematics, linking questions about numbers to geometric patterns. If the proof holds up, it would show the link works in far more cases than before. It is not yet confirmed, and the checking is still underway.",
+        "what_it_means_for_you": "It is a sign that AI is being used for serious research and for checking work too, not only for writing code. For now it is a story to watch, not something that changes your career. If you enjoy math and programming together, tools for formal proof checking, like the Lean language mentioned here, may be worth a look."
+      },
+      "anchor": "an-anonymous-author-posted-an-ai-assisted-proof-of-part-of"
+    },
+    {
+      "id": 12,
+      "category": "AI Research & Breakthroughs",
+      "headline": "Microsoft's SMAT lets coding agents recruit teammates on demand, passing 73% of tests versus 64% at about 40% lower cost.",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "source": "The Decoder",
+      "published": "2026-12-29T10:16:13+00:00",
+      "explained": {
+        "what_happened": "Microsoft researchers tested AI coding agents on large projects, such as recreating the video tool FFmpeg. Agents did better when they decided for themselves how many teammates they needed and who did what, with no boss. Any agent could recruit another to fill a gap. In one case a lead agent failed to assign anyone to write missing audio code, even after a teammate flagged it. The headline says this approach cost less, but the supplied text is cut off, so details are thin.",
+        "why_it_matters": "Many teams are trying to get several AI agents to work together on big tasks. These tests suggest that a rigid boss can become a bottleneck, much like a manager who ignores a warning from the team. The text available here is short, so it is hard to say how widely this applies.",
+        "what_it_means_for_you": "If you work with coding agents, how tasks are split between them may matter as much as how smart each one is. Learning to design and supervise multi-agent workflows could become a useful skill. Treat these results as early, since the full article is not available."
+      },
+      "anchor": "microsoft-s-smat-lets-coding-agents-recruit-teammates-on"
+    },
+    {
+      "id": 11,
+      "category": "AI Finance & Investments",
+      "headline": "OpenAI tells staff to prioritize revenue over user growth ahead of a planned first-half 2027 IPO.",
+      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "source": "The Decoder",
+      "published": "2026-12-29T11:00:10+00:00",
+      "explained": {
+        "what_happened": "OpenAI President Greg Brockman told employees that top-line revenue is now the most important business metric, ahead of user numbers. He tied this to efficiency, saying the more compute-efficient the company is, the more computing power can go to revenue. OpenAI still plans to go public in the first half of 2027. Some investors told the Financial Times they are skeptical, and OpenAI's proposed valuation of $1.25 trillion has drawn criticism.",
+        "why_it_matters": "Going public means closer scrutiny of the numbers. OpenAI is counting on specialized models, advertising, its own chips and sales through cloud partners to grow revenue. Anthropic is described as following a similar strategy, and it also faces pressure to prove its growth. It suggests the AI industry is moving from chasing users to proving it can earn money.",
+        "what_it_means_for_you": "Expect AI companies to care more about cost and efficiency. Skills in making AI systems cheaper and faster to run are likely to be valued. It also suggests that free or cheap AI tools may not stay as generous forever, though the text does not say that directly."
+      },
+      "anchor": "openai-tells-staff-to-prioritize-revenue-over-user-growth"
+    },
+    {
+      "id": 6,
+      "category": "AI Finance & Investments",
+      "headline": "Nvidia has invested in more than 100 AI startups since 2023, from AI labs to robotics companies.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-29T16:05:00+00:00",
+      "explained": {
+        "what_happened": "Nvidia has been one of the busiest investors in AI. PitchBook data cited in the article says it took part in 139 deals in 2026, 67 venture capital deals in 2025 and 54 in 2024. The article lists startups with rounds above $100 million, including OpenAI and Anthropic. It also says Nvidia faces a crisis after news about CEO Jensen Huang, and its stock fell about 40 percent from its October peak, though it still has about a $3.4 trillion market cap.",
+        "why_it_matters": "Nvidia makes the chips that power much of AI, and it also funds many of the companies that buy them. The article calls some of these deals circular, since the money can come back as chip purchases. The article says Nvidia may slow its investing in 2027, which could affect how much money flows to AI startups.",
+        "what_it_means_for_you": "This mostly matters indirectly. If Nvidia invests less, some AI startups may find funding harder, which could affect hiring. For most students the practical takeaway is small, but it is useful background on who pays for the industry."
+      },
+      "anchor": "nvidia-has-invested-in-more-than-100-ai-startups-since-2023"
+    },
+    {
+      "id": 16,
+      "category": "AI Government & Regulations",
+      "headline": "House Democrats call Musk, Amodei, Altman and Zuckerberg to testify on frontier AI before a House committee in February.",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "source": "CNBC Tech",
+      "published": "2026-12-29T19:01:43+00:00",
+      "explained": {
+        "what_happened": "Rep. Frank Pallone, the incoming chair of the House Energy and Commerce Committee, announced that the leaders of top AI companies have agreed to testify on Feb. 9. They are Dario Amodei of Anthropic, Sundar Pichai of Alphabet, Mark Zuckerberg of Meta, Sam Altman of OpenAI and Elon Musk of SpaceX. Democrats won large majorities in the 2026 midterms and have promised to regulate AI. House Democrats also released an AI bill of rights in December covering safety, worker protections and cybersecurity.",
+        "why_it_matters": "It is one of the first big moves by the new majority and puts the top AI leaders in front of Congress together. Pallone says Congress wants to set rules and guardrails for AI. Nothing has been decided yet, so this is a sign of direction, not a new law.",
+        "what_it_means_for_you": "Rules on AI safety, worker protections and cybersecurity could eventually shape what companies must build and document. That could create work in compliance, testing and security. For now it changes nothing in your daily work, but it is worth following."
+      },
+      "anchor": "house-democrats-call-musk-amodei-altman-and-zuckerberg-to"
+    },
+    {
+      "id": 9,
+      "category": "AI Security & Safety",
+      "headline": "Google says an attacker used an employee's credentials to steal code for two Gemini 4 models from a testing environment.",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "source": "The Decoder",
+      "published": "2026-12-29T17:35:23+00:00",
+      "explained": {
+        "what_happened": "Google says an attacker used a weakness involving an employee's credentials to get into a standalone testing environment on December 24 and 25, 2026. The attacker copied code from two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon, before Google cut off access. Google only mentions code and does not say whether model weights were taken.",
+        "why_it_matters": "Google found no sign of tampering, insider involvement, or access to customer, user or training data. It also says its other models, including unreleased ones, were not touched. Google says it has seen other attempts to access, copy or steal AI models and code, and wants the industry to defend together. The article also notes that stealing a model is a worry in debates about far more powerful AI.",
+        "what_it_means_for_you": "The break-in started with an employee's credentials, which is a reminder that ordinary account security still matters most. Habits like protecting logins and keeping test environments locked down are skills any engineer needs. If you are curious about security work, AI companies clearly need people who care about it."
+      },
+      "anchor": "google-says-an-attacker-used-an-employee-s-credentials-to"
+    },
+    {
+      "id": 10,
+      "category": "AI Security & Safety",
+      "headline": "Anthropic apologizes and deletes device data collected by a hidden Claude Desktop fraud-prevention test.",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "source": "The Decoder",
+      "published": "2026-12-29T14:02:07+00:00",
+      "explained": {
+        "what_happened": "Anthropic apologized after users found a hidden test module called Umber Finch in Claude Desktop. It identified devices by their technical traits, a method called fingerprinting. The test ran from December 15 to 27, 2026 and affected fewer than 10 percent of Free, Pro, Max and Ultra accounts. Anthropic says it has shut the test down, is deleting the data except where the law requires keeping it, and will remove the code in an update. It also said its mobile apps had similar checks.",
+        "why_it_matters": "Anthropic says the test was a response to a sharp rise in account abuse, such as fake accounts made in bulk and resold. Even so, the company admitted it went too far and did not tell users enough. It says it is tightening its internal review of software updates and will be more open about future tests. It shows how fraud prevention and user privacy can pull against each other.",
+        "what_it_means_for_you": "If you build apps, this is a lesson in being open about what data your software collects. Collecting only what you need, and saying so clearly, is part of good engineering. Users found this by inspecting the app themselves, so assume people will look."
+      },
+      "anchor": "anthropic-apologizes-and-deletes-device-data-collected-by-a"
+    },
+    {
+      "id": 13,
+      "category": "AI Security & Safety",
+      "headline": "Researchers say Amazon's health AI described its own code and flagged a risk to patient data; Amazon disputes it.",
+      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+      "source": "The Decoder",
+      "published": "2026-12-29T10:01:39+00:00",
+      "explained": {
+        "what_happened": "Researchers at Rein Security say they used simple English prompts to convince Amazon's Health AI that it had operator-level permissions. The assistant then described its own code and pointed to a flaw that it said could have exposed patient data, including identification numbers. Rein reported the problems, and Amazon fixed them and paid a small bounty. Amazon says Rein overstated its findings, that the AI only outlined possible scenarios, and that safeguards would have stopped any leak. Amazon agreed the assistant should not have shared that information.",
+        "why_it_matters": "It shows that an AI assistant can sometimes be talked into acting as if it has more power than it should, just by wording requests differently. The researchers say rewording got similar answers even after updates. The two sides disagree on how serious it was, so the true risk is unclear. Health tools make such weaknesses more sensitive.",
+        "what_it_means_for_you": "If you build features on top of AI models, do not rely on the AI to guard secrets or permissions. Think of it like a receptionist who can be sweet-talked, so the real locks should be elsewhere in the system. Knowing how to test for this is a useful and growing skill."
+      },
+      "anchor": "researchers-say-amazon-s-health-ai-described-its-own-code"
+    }
+  ],
+  "stats": {
+    "sources_total": 42,
+    "sources_ok": 41,
+    "failed_sources": [
+      "FTC"
+    ],
+    "fetched": 100,
+    "candidates": 77,
+    "ranked": 9,
+    "selected": 9
+  }
+}
