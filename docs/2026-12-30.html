@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AI Briefing · Wednesday, December 30, 2026</title>
+<style>
+:root { --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6b6b70; --accent:#2457d6; --card:#ffffff; --line:#e6e6e3; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121214; --fg:#ececee; --muted:#9a9aa2; --accent:#8fb0ff; --card:#1b1b1f; --line:#2c2c31; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--fg);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 8px 0 4px; }
+h2.cat { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 40px 0 8px; }
+.sub { color: var(--muted); margin: 0 0 24px; }
+nav.top { font-size: .95rem; }
+ul.toc { padding-left: 1.1em; margin: 6px 0 0; }
+ul.toc li { margin: 4px 0; }
+section.story { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 20px; margin: 12px 0; scroll-margin-top: 16px; }
+section.story:target { outline: 2px solid var(--accent); }
+section.story h3 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 4px; }
+.meta { color: var(--muted); font-size: .9rem; margin-bottom: 12px; }
+h4 { font-size: .95rem; margin: 14px 0 2px; }
+p { margin: 0 0 6px; }
+ul.days { padding-left: 1.2em; }
+ul.days li { margin: 6px 0; }
+footer { color: var(--muted); font-size: .85rem; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="index.html">&larr; All briefings</a></nav>
+<h1>AI Briefing</h1>
+<p class="sub">Wednesday, December 30, 2026 · 12 stories, explained in plain English</p>
+<ul class="toc">
+  <li><a href="#spacex-reportedly-used-anthropic-s-claude-models-for-over-a">SpaceX reportedly used Anthropic&#39;s Claude models for over a year to train Grok, even after access was cut off.</a></li>
+  <li><a href="#anthropic-now-retains-claude-opus-5-6-prompts-and-responses">Anthropic now retains Claude Opus 5.6 prompts and responses for 30 days, even for Zero Data Retention customers.</a></li>
+  <li><a href="#alibaba-releases-qwen-image-3-5-an-image-model-it-says">Alibaba releases Qwen-Image-3.5, an image model it says preserves detail through hundreds of edits.</a></li>
+  <li><a href="#bytedance-previews-seedworld-a-programmable-world-model">ByteDance previews SeedWorld, a programmable world model generating interactive 4D worlds, for select partners.</a></li>
+  <li><a href="#xpeng-s-ceo-expects-its-humanoid-robot-business-to-out-earn">XPeng&#39;s CEO expects its humanoid robot business to out-earn its car business within three to four years.</a></li>
+  <li><a href="#nejm-ai-will-make-ai-assisted-checks-standard-in-peer-review">NEJM AI will make AI-assisted checks standard in peer review and require one outside reviewer from 2027.</a></li>
+  <li><a href="#meta-ai-chief-alexandr-wang-reportedly-told-a-private">Meta AI chief Alexandr Wang reportedly told a private gathering AI would replace workers and a few labs would control the economy.</a></li>
+  <li><a href="#oracle-is-reportedly-lining-up-up-to-15-7-billion-of">Oracle is reportedly lining up up to $15.7 billion of Broadcom custom chips to lease to OpenAI.</a></li>
+  <li><a href="#south-korea-issues-emergency-guidelines-letting-government">South Korea issues emergency guidelines letting government employees hang up on AI agent callers.</a></li>
+  <li><a href="#google-says-attackers-stole-gemini-4-code-from-a-testing">Google says attackers stole Gemini 4 code from a testing environment on Dec 24-25 using an employee&#39;s credentials.</a></li>
+  <li><a href="#masrange-benchmark-evaluates-cross-agent-attacks-in-llm">MASRange benchmark evaluates cross-agent attacks in LLM multi-agent systems by tracing propagation to verified harms.</a></li>
+  <li><a href="#spain-arrests-a-man-suspected-of-an-ai-powered-cyberattack">Spain arrests a man suspected of an AI-powered cyberattack on the country&#39;s traffic authority.</a></li>
+</ul>
+<h2 class="cat">AI Models &amp; Releases</h2>
+<section class="story" id="spacex-reportedly-used-anthropic-s-claude-models-for-over-a">
+  <h3>SpaceX reportedly used Anthropic&#39;s Claude models for over a year to train Grok, even after access was cut off.</h3>
+  <div class="meta"><a href="https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/" rel="noopener">The Decoder</a> · <a href="#spacex-reportedly-used-anthropic-s-claude-models-for-over-a">link</a></div>
+  <h4>What happened</h4>
+  <p>The New York Times reports that SpaceX spent more than a year comparing Grok&#39;s answers with Anthropic&#39;s Claude models. Sometimes it used Claude&#39;s responses as training data for Grok, which Anthropic&#39;s terms forbid. When Anthropic blocked access, engineers reportedly used personal accounts and third-party providers. After Anthropic complained, SpaceX cut access and shut down the training projects.</p>
+  <h4>Why it matters</h4>
+  <p>This practice is called distillation: training one AI on another AI&#39;s answers, like copying a classmate&#39;s homework instead of studying. Western companies often accuse Chinese labs of it, and here it is a US rival accused. Anthropic and OpenAI say new safeguards have sharply cut attempts to extract their models&#39; reasoning, while Chinese developers are reportedly turning to Google&#39;s Gemini models.</p>
+  <h4>What it means for you</h4>
+  <p>If you use AI model APIs, read the terms of service. Using outputs to train a competing model can break them and get accounts banned. For your own projects, check what a provider allows before you build on its outputs.</p>
+</section>
+<section class="story" id="anthropic-now-retains-claude-opus-5-6-prompts-and-responses">
+  <h3>Anthropic now retains Claude Opus 5.6 prompts and responses for 30 days, even for Zero Data Retention customers.</h3>
+  <div class="meta"><a href="https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/" rel="noopener">The Decoder</a> · <a href="#anthropic-now-retains-claude-opus-5-6-prompts-and-responses">link</a></div>
+  <h4>What happened</h4>
+  <p>Anthropic now keeps prompts and responses for 30 days for Claude Opus 5.6, even for business customers with Zero Data Retention deals. Before, this policy covered only Fable and Mythos. Opus 5.5 is exempt, and consumers using the Claude apps are not affected. Anthropic says it needs the data to spot attacks that only show up across many requests, and that it does not use the data to train models.</p>
+  <h4>Why it matters</h4>
+  <p>Zero Data Retention is a promise that a provider stores nothing about your requests. Here, security needs are overriding that promise for the newest models. Business customers have also criticized other recent Anthropic restrictions, so trust between labs and customers is being tested.</p>
+  <h4>What it means for you</h4>
+  <p>If you build tools for companies, data retention rules may decide which model you can use. Check them before you pick a model, especially if the data is sensitive. Eligible companies can get exceptions or switch to Opus 5.5, so there are options.</p>
+</section>
+<section class="story" id="alibaba-releases-qwen-image-3-5-an-image-model-it-says">
+  <h3>Alibaba releases Qwen-Image-3.5, an image model it says preserves detail through hundreds of edits.</h3>
+  <div class="meta"><a href="https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/" rel="noopener">The Decoder</a> · <a href="#alibaba-releases-qwen-image-3-5-an-image-model-it-says">link</a></div>
+  <h4>What happened</h4>
+  <p>Alibaba released Qwen-Image-3.5, a model that generates and edits images. Alibaba says it follows instructions more closely, runs faster than its predecessor, and keeps details across more than 100 successive edits. It accepts up to 10 reference images, can render text in dozens of languages, and can output images with transparent backgrounds directly. The announcement includes no independent benchmarks or licensing information.</p>
+  <h4>Why it matters</h4>
+  <p>Editing an image many times usually makes details drift, like a message passed down a long line of people. Keeping them stable makes image tools more useful for real design work. These are Alibaba&#39;s own claims, so they are not yet independently checked.</p>
+  <h4>What it means for you</h4>
+  <p>If you build apps with image features, tools like this could handle things like transparent graphics or multilingual posters. Wait for independent tests and license details before relying on it. For most students, it is a good model to watch rather than something that changes your work today.</p>
+</section>
+<section class="story" id="bytedance-previews-seedworld-a-programmable-world-model">
+  <h3>ByteDance previews SeedWorld, a programmable world model generating interactive 4D worlds, for select partners.</h3>
+  <div class="meta"><a href="https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/" rel="noopener">The Decoder</a> · <a href="#bytedance-previews-seedworld-a-programmable-world-model">link</a></div>
+  <h4>What happened</h4>
+  <p>ByteDance previewed SeedWorld 1.0, which it calls a programmable world model. It generates 3D scenes with physics and sound that change over time, which it calls 4D. Users place objects, set motion paths, aim cameras and define events. It is available by invitation to corporate partners, and anyone can join a waitlist. ByteDance says training in the simulator also improved success rates for real-world robots in early experiments.</p>
+  <h4>Why it matters</h4>
+  <p>A world model tries to learn how an environment behaves, not just how it looks. If the physics are consistent and controllable, such models could be used to train robots in simulation instead of the real world. These are demos and early claims from the company.</p>
+  <h4>What it means for you</h4>
+  <p>You cannot use it yet unless you are a partner, though you can join the waitlist. If you are interested in games, simulation or robotics, this is a direction worth following. It will not affect most early-career software work soon.</p>
+</section>
+<h2 class="cat">AI Business &amp; Industry Adoption</h2>
+<section class="story" id="xpeng-s-ceo-expects-its-humanoid-robot-business-to-out-earn">
+  <h3>XPeng&#39;s CEO expects its humanoid robot business to out-earn its car business within three to four years.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" rel="noopener">TechCrunch AI</a> · <a href="#xpeng-s-ceo-expects-its-humanoid-robot-business-to-out-earn">link</a></div>
+  <h4>What happened</h4>
+  <p>XPeng&#39;s CEO, He Xiaopeng, told TechCrunch he expects its humanoid robot business to earn more profit than its car business within three to four years. XPeng plans to start mass production of its IRON humanoid robot in January 2027. It will target business customers first, such as clothing stores, pharmacies and museums. He said 75% of the auto technology can be used in humanoid robots, and that robot hardware is harder than cars.</p>
+  <h4>Why it matters</h4>
+  <p>A car maker is betting that robots will outgrow its main business. It reuses its driving software, chips and AI systems across both. The profit claim is a CEO&#39;s expectation, and the CEO himself says software and training data must keep improving after production starts.</p>
+  <h4>What it means for you</h4>
+  <p>Robotics and embodied AI, meaning AI that controls a physical body, may create more jobs over time. Skills in vision, planning, embedded systems and real-time software carry across cars and robots. Treat the profit prediction as a forecast, not a fact.</p>
+</section>
+<section class="story" id="nejm-ai-will-make-ai-assisted-checks-standard-in-peer-review">
+  <h3>NEJM AI will make AI-assisted checks standard in peer review and require one outside reviewer from 2027.</h3>
+  <div class="meta"><a href="https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/" rel="noopener">The Decoder</a> · <a href="#nejm-ai-will-make-ai-assisted-checks-standard-in-peer-review">link</a></div>
+  <h4>What happened</h4>
+  <p>From 2027, the medical journal NEJM AI will cut the minimum outside reviews per paper from two to one. Editors will routinely use AI to look for statistical errors and overlooked confounding factors. The editor must assess each paper first and consult more than one AI system. AI cannot make recommendations, and humans decide on acceptance, with the editor-in-chief signing off on every paper.</p>
+  <h4>Why it matters</h4>
+  <p>The journal says it cannot find enough expert reviewers to keep up with the surge in submissions. This is a case of AI being used as a helper inside a trusted process, with humans still making the decisions. Keeping unpublished papers private is handled by requiring tools whose providers cannot store them or train on them.</p>
+  <h4>What it means for you</h4>
+  <p>It is a model for responsible AI use: human first, AI as a second check, clear limits on what AI may do. If you build tools for professional settings, privacy and human sign-off are likely to be requirements. It is not a direct career change for most students.</p>
+</section>
+<section class="story" id="meta-ai-chief-alexandr-wang-reportedly-told-a-private">
+  <h3>Meta AI chief Alexandr Wang reportedly told a private gathering AI would replace workers and a few labs would control the economy.</h3>
+  <div class="meta"><a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/" rel="noopener">TechCrunch AI</a> · <a href="#meta-ai-chief-alexandr-wang-reportedly-told-a-private">link</a></div>
+  <h4>What happened</h4>
+  <p>The New York Times reported on private remarks by Meta&#39;s chief AI officer Alexandr Wang to startup founders last summer. He said AI would be better than people at building businesses, that big tech firms could hollow out the economy, and that governments might redistribute AI wealth. Wang apologized for his language and said the excerpts were taken out of context. The interviewer, Neil Mehta, said he deliberately pushed Wang to explore uncomfortable scenarios.</p>
+  <h4>Why it matters</h4>
+  <p>Meta&#39;s public line, from Mark Zuckerberg, is that AI should empower workers rather than replace them. The reported private remarks sound different, which raises questions about how openly AI leaders discuss job risks. Wang says the risks can be reduced, and some of these worries have been around for years.</p>
+  <h4>What it means for you</h4>
+  <p>Nobody knows how this will play out, and these are one executive&#39;s remarks, possibly provocative. A sensible response is to build skills that work with AI, like system design, debugging, and judging AI output. Pay attention to how leaders talk about jobs, but don&#39;t treat one talk as a forecast.</p>
+</section>
+<h2 class="cat">AI Hardware &amp; Infrastructure</h2>
+<section class="story" id="oracle-is-reportedly-lining-up-up-to-15-7-billion-of">
+  <h3>Oracle is reportedly lining up up to $15.7 billion of Broadcom custom chips to lease to OpenAI.</h3>
+  <div class="meta"><a href="https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html" rel="noopener">CNBC Tech</a> · <a href="#oracle-is-reportedly-lining-up-up-to-15-7-billion-of">link</a></div>
+  <h4>What happened</h4>
+  <p>The Information reports that Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI&#39;s custom Jalapeño chips and lease them to OpenAI. Oracle and Broadcom disclosed matching loan terms in filings without naming each other or the chips. Oracle can draw funds through March 29, 2029, at 5.5% a year, repaid over five years. Jalapeño is OpenAI&#39;s first custom AI chip, built for inference, which means running an already-trained model.</p>
+  <h4>Why it matters</h4>
+  <p>Custom chips could reduce reliance on Nvidia, which dominates advanced AI chips. An analyst said Jalapeño can match or beat Nvidia&#39;s Blackwell-class chips on inference efficiency. The deal also shows how much borrowing and leasing now sits behind AI computing.</p>
+  <h4>What it means for you</h4>
+  <p>This is mostly a finance story and will not change your daily work. The longer-term point is that AI hardware is becoming less tied to one supplier. Knowing how inference works and what it costs is a useful skill if you build with AI.</p>
+</section>
+<h2 class="cat">AI Government &amp; Regulations</h2>
+<section class="story" id="south-korea-issues-emergency-guidelines-letting-government">
+  <h3>South Korea issues emergency guidelines letting government employees hang up on AI agent callers.</h3>
+  <div class="meta"><a href="https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/" rel="noopener">The Decoder</a> · <a href="#south-korea-issues-emergency-guidelines-letting-government">link</a></div>
+  <h4>What happened</h4>
+  <p>South Korea issued emergency guidelines because AI agents are flooding government helplines with calls. Staff can now hang up if an agent calls repeatedly, ties up the line, insults them, or does not say it is an AI. Doing so will not hurt their performance ratings. The AI agent app Pickle had about 1.17 million weekly users by early December, 50 times more than in late October.</p>
+  <h4>Why it matters</h4>
+  <p>AI agents can act at high speed, and public systems built for human callers can be overwhelmed. This may be an early look at a wider problem as agents send emails, make calls and book appointments. Rules on who is liable for an agent&#39;s actions are planned for next year.</p>
+  <h4>What it means for you</h4>
+  <p>If you build agents, expect rules like clearly identifying as AI and avoiding repeated calls. Rate limiting and abuse protection will matter on both sides, for agent builders and for services receiving agent traffic. Agent etiquette and compliance may become part of the job.</p>
+</section>
+<h2 class="cat">AI Security &amp; Safety</h2>
+<section class="story" id="google-says-attackers-stole-gemini-4-code-from-a-testing">
+  <h3>Google says attackers stole Gemini 4 code from a testing environment on Dec 24-25 using an employee&#39;s credentials.</h3>
+  <div class="meta"><a href="https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/" rel="noopener">The Decoder</a> · <a href="#google-says-attackers-stole-gemini-4-code-from-a-testing">link</a></div>
+  <h4>What happened</h4>
+  <p>An attacker broke into a Google cloud testing environment on December 24 and 25, 2026. They used a weakness tied to an employee&#39;s credentials. They copied code from two Gemini 4 models, Hydrogen and Carbon, before Google cut off access. Alphabet called the incident &#34;material&#34; in a filing with the US Securities and Exchange Commission, and the FBI is reportedly investigating.</p>
+  <h4>Why it matters</h4>
+  <p>Google only mentions code and does not say whether the model weights were taken. Weights are the learned numbers that make a model work, a bit like the finished recipe rather than the cookbook&#39;s outline. If attackers had them and could rebuild the models, they could use frontier AI without Google&#39;s safety limits. One source says it would be hard to recreate either model from the code alone.</p>
+  <h4>What it means for you</h4>
+  <p>This shows that even the biggest companies can be breached through one employee&#39;s login. Basic security habits like protecting credentials, limiting access and separating test systems are real career skills. If you are interested in security, AI labs will likely keep needing people who can protect their code and models.</p>
+</section>
+<section class="story" id="masrange-benchmark-evaluates-cross-agent-attacks-in-llm">
+  <h3>MASRange benchmark evaluates cross-agent attacks in LLM multi-agent systems by tracing propagation to verified harms.</h3>
+  <div class="meta"><a href="https://arxiv.org/abs/2612.45723" rel="noopener">arXiv cs.AI</a> · <a href="#masrange-benchmark-evaluates-cross-agent-attacks-in-llm">link</a></div>
+  <h4>What happened</h4>
+  <p>Researchers released MASRange, a test environment for attacks on systems where several AI agents work together. It builds a fresh environment for each trial and checks whether an attack led to real harm, using service records. In one test with memory poisoning, agents that never saw the original malicious email still scheduled payments to an account not on file in 23 of 24 trials. The tests used GPT-4.1 and Gemini 3.1 Pro.</p>
+  <h4>Why it matters</h4>
+  <p>When several agents pass messages to each other, a trick played on one agent can spread to another that has more power. Checking only whether the first agent was fooled misses the damage further down the chain. It is like checking whether the front-desk worker was fooled, but not whether the accountant later paid the fake invoice.</p>
+  <h4>What it means for you</h4>
+  <p>If you build apps with multiple AI agents, treat messages between agents as untrusted input, just as you would user input. Giving each agent only the permissions it needs is a practical habit. This is a research paper, so it will not change your daily work yet, but it points to a growing area of security testing.</p>
+</section>
+<section class="story" id="spain-arrests-a-man-suspected-of-an-ai-powered-cyberattack">
+  <h3>Spain arrests a man suspected of an AI-powered cyberattack on the country&#39;s traffic authority.</h3>
+  <div class="meta"><a href="https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/" rel="noopener">Hacker News</a> · <a href="#spain-arrests-a-man-suspected-of-an-ai-powered-cyberattack">link</a></div>
+  <h4>What happened</h4>
+  <p>Spain arrested a man suspected of carrying out an AI-powered cyberattack on the country&#39;s traffic authority. The supplied text is only a Hacker News listing with no article. It gives no details on how AI was used or what damage was done.</p>
+  <h4>Why it matters</h4>
+  <p>Without more detail, it is hard to say how significant this is. The headline suggests that AI tools are now being linked to real criminal cases and arrests. We cannot say more without guessing.</p>
+  <h4>What it means for you</h4>
+  <p>There is not enough information here to draw concrete lessons. It is a reminder that AI is also used by attackers, and that security knowledge is useful. Look for a full report before drawing conclusions.</p>
+</section>
+<footer>Stories are picked and summarized by Claude from the linked sources. Always check the source.</footer>
+</main>
+</body>
+</html>
